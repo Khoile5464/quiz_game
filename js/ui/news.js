@@ -37,6 +37,11 @@ const NEWS = [
     "Đúng thì nhảy qua, sai/hết giờ thì vấp ngã; có <b>khiên</b> thì chạy tiếp",
     "Sau 3–5 câu đúng có <b>hộp bí mật</b>: khiên, điểm ×2 hoặc một con thú Rừng nhiệt đới — đúng liên tiếp càng nhiều càng dễ ra thú hiếm",
     "Bấm <b>🏃 Chạy rừng</b> ở trang chủ hoặc tab 🌴 Rừng trong nông trại. Thú cũ của bạn giữ nguyên"]},
+  {id: "hod102", ic: "🎨", t: "Môn HOD102 · Lịch sử thiết kế đã có trong app", go: "hod", goText: "Thử HOD102 ngay ✦", li: [
+    "<b>296 câu</b> chia 5 chương theo dòng thời gian: Cổ đại – Phục hưng · Khai sáng & Cách mạng công nghiệp · Arts & Crafts, Art Nouveau · Bauhaus, De Stijl, Art Deco · Sau 1945",
+    "Mỗi câu có <b>bản dịch tiếng Việt</b> (nút 🇻🇳 Dịch) và khung <b>💡 Vì sao đúng?</b>; câu nhiều đáp án có thẻ ☑",
+    "Câu mà đáp án của đề có nghi vấn được gắn cảnh báo ⚠️ (8 câu). Chạy rừng dùng được cho cả HOD102",
+    "Tiến trình các môn cũ giữ nguyên; Giải đề và kho câu sai của HOD102 tách riêng"]},
 ];
 const newsUnseen = () => { const i = NEWS.findIndex(n => n.id === S.seenNews); return NEWS.slice(i + 1); }; // seenNews lạ hoặc rỗng → i = -1 → tất cả
 function closeNews(){ $("newsModal").classList.add("hidden"); S.seenNews = NEWS[NEWS.length - 1].id; save(); }

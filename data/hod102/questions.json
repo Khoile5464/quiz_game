@@ -1,0 +1,3864 @@
+[
+ {
+  "n": 1,
+  "q": "What year witnessed the arrival of the first US radio network, NBC?",
+  "o": [
+   "1927",
+   "1925",
+   "1945",
+   "1926"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 2,
+  "q": "What year was the advent of motion-picture \"talkies?",
+  "o": [
+   "1927",
+   "1926",
+   "1925",
+   "1945"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 3,
+  "q": "What movement must be seen as the first truly radical design movement, not only in Italy but anywhere in the world?",
+  "o": [
+   "Futurism",
+   "Novecento",
+   "Art Deco",
+   "Rationalism"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 4,
+  "q": "What style means \"Twentieth Century\", seeking to revitalize Classicism within a modern idiom?",
+  "o": [
+   "Futurism",
+   "Rationalism",
+   "Art Deco",
+   "Novecento"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 5,
+  "q": "What style demonstrates similar design principles as the Bauhaus?",
+  "o": [
+   "De Stil",
+   "Art and Craft.",
+   "Art Deco.",
+   "Art Nouveau."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 6,
+  "q": "What style appeared in fashion and music around 1974, and soon make the leap to graphic and product design?",
+  "o": [
+   "Retro.",
+   "Punk.",
+   "Pop art.",
+   "Memphis."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 7,
+  "q": "What style demonstrates the \"Visually appealing\" rather than functional?",
+  "o": [
+   "Art Nouveau.",
+   "Art and Craft.",
+   "Art Deco.",
+   "Bauhaus."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 8,
+  "q": "What was the lifestyle of young consumers which drive the rise of being inexpensive, easy to transport and reassemble fumiture in the 1960s?",
+  "o": [
+   "Alone.",
+   "Enjoy.",
+   "Nomadic.",
+   "Early marriage."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 9,
+  "q": "What is the field of design that William Morris most succeeded in?",
+  "o": [
+   "Architectural and interior decoration design.",
+   "Pattern design.",
+   "Fashion Designer.",
+   "Graphic design."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 10,
+  "q": "In 1973, what crisis prompted US carmakers to explore more \"compact\" fuel-efficient cars?",
+  "o": [
+   "Resources.",
+   "Oil crisis.",
+   "Economic crisis.",
+   "Labour resources."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 11,
+  "q": "In 1956, which graphic designer created a new logo specifically for IBM (International Business Machines) in 1956?",
+  "o": [
+   "Eliot Noyes",
+   "Paul Rand",
+   "Robin Day and Clive Latimer",
+   "Edgar Kaufmann|"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 12,
+  "q": "What are the characteristics of Memphis style?",
+  "o": [
+   "All of the above.",
+   "Capturing the optimism",
+   "Color combinations, bold overall forms.",
+   "Exuberantly playful,"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 13,
+  "q": "What were the ideals of the Aesthetic movement originating from the 19th century?",
+  "o": [
+   "Art for art's sake.",
+   "Craft for craft's sake.",
+   "Form and function of harmonious balance.",
+   "Art combines harmony with function."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 14,
+  "q": "Art Deco drew its references from:",
+  "o": [
+   "An eclectic range of historic sources, from African tribal art to ancient Egypt.",
+   "Influenced by contemporary artistic develop- ments.",
+   "Most notably French Cubism and Italian futurism.",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 15,
+  "q": "Fill in the blank: During the postwar years, another aspect of American design evolved out of wartime research into \"human factors\": called ....",
+  "o": [
+   "Designing for People",
+   "Anthropometric Design",
+   "Organic design",
+   "Italian design"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 16,
+  "q": "In the early 1970s, which company began experimenting with cellular radio technology, and the results of those tests went on to revolutionize communication devices? In 1973 the company tested the first portable radio phone\" in New York.",
+  "o": [
+   "Sony",
+   "Samsung",
+   "Apple",
+   "Motorola"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 17,
+  "q": "Streamlining has the meaning of modernity and speed, that is the symbol of which era? Check one option.",
+  "o": [
+   "Age of space.",
+   "Plastic age.",
+   "Machine age.",
+   "The era of popular arts."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 18,
+  "q": "Fill in the blank: In 1906, German Arts and Crafts Exhibition held in Dresden revealed a more formal language of design, placing the greater emphasis on functionality, displacing the emotional and artistic expressiveness of ...............",
+  "o": [
+   "Jugendstil.",
+   "Art Nouveau",
+   "Vienna Secession",
+   "Surrealism"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 19,
+  "q": "The humble potter's wheel was the very first machine to have been designed (from 6,000 to 4,000 BC) to enable the more efficient serial production of designed goods - making pot-throwing the earliest mechanized manufacturing process. Where did it come from? Check one option.",
+  "o": [
+   "Egypt.",
+   "Mesopotamia.",
+   "Greece.",
+   "China."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 20,
+  "q": "The term \"design\" was derived from the Latin word \"disegno\". When was it first mentioned? Check one option",
+  "o": [
+   "Medieval era",
+   "Renaissance",
+   "Industrial age",
+   "Modern era"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 21,
+  "q": "Which manufacturer was commissioned to make the colossal entrance gates to the 1851 Great Exhibition that brought the foundry greater international fame? Check one option.",
+  "o": [
+   "The Portsmouth Block Mills",
+   "Danhauser Furniture Factory",
+   "Wedgwood",
+   "Coalbrookdale"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 22,
+  "q": "Who was the most famous artist in the De Stijl movement? Check one option.",
+  "o": [
+   "Andy Warhol.",
+   "Piet Mondrian.",
+   "Pablo Picasso.",
+   "Henry Matisse."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 23,
+  "q": "Like De Stijl, Constructivism had distinctly utopian goals and sought to bring about new social order by introducing a fresh formal language in art and design. Where did \"Constructivism\" movement come from?",
+  "o": [
+   "Poland",
+   "Italy",
+   "Russia.",
+   "Germany."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 24,
+  "q": "What was the goal of the British \"Can Make It\" exhibition in 1946, at the Victoria and Albert Museum? Check two options.",
+  "o": [
+   "To establish foreign markets for well-designed British products.",
+   "To educate the public about the moral and aesthet- ic.",
+   "To educate the public about the moral and econom- ic benefits of Good Design.",
+   "All of the above."
+  ],
+  "a": [
+   0,
+   2
+  ]
+ },
+ {
+  "n": 25,
+  "q": "Art Nouveau style is considered the most similar to which of the following design styles? Check one option",
+  "o": [
+   "Rococo",
+   "Neo Classicism",
+   "Memphis style",
+   "Biomimicry"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 26,
+  "q": "Who initiated the Gothic revival movement Check one option.",
+  "o": [
+   "William Morris.",
+   "Walter Gropius.",
+   "Louis Sullivan.",
+   "A. W. N. Pugin."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 27,
+  "q": "During World War I, What kind of strategy did Japan use in order to build up an impressively strong naval industry? Check one option.",
+  "o": [
+   "Copy, innovate.",
+   "Copy, improve, innovate.",
+   "Improve, innovate.",
+   "Copy, innovate."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 28,
+  "q": "What is the role of the Biomimicry design?",
+  "o": [
+   "The utilitarian approach made sense commercially in a society where middle-class consumers preferred a stylish, sculptural look too bland rationalism.",
+   "Might offer design solutions to all sorts of ecolog- ical problems, from the development of sustainable water schemes to the construction of buildings that store carbon emissions.",
+   "The design solution is used to recycle scrap to cre- ate fashionable and functional artefacts for the home and office.",
+   "It has promoted the rise of biomorphism, which, rather than attempting to capture the abstracted essence of natural forms, distorted them for purely decorative purposes."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 29,
+  "q": "In 1949, it was the most famous house (1949) - now better known as the Eames House-in Pacific Palisades, the self-designed home of Charles and Ray Eames. What is the name of this house?",
+  "o": [
+   "Case Study House No. 6",
+   "Case Study House No. 7",
+   "Case Study House No. 8",
+   "Case Study House No. 9"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 30,
+  "q": "Fill in the blank: The Memphis Group went on to create furniture, fabrics, patterns, ceramics and other products in a distinctly Postmodern style that blended stylistic traits of 1950s kitsch, ..................",
+  "o": [
+   "Art Deco",
+   "Pop Art",
+   "Art Deco and Pop Art",
+   "None of the answer"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 31,
+  "q": "In 1981, which Italian designer founded a group of artists and designers called Memphis?",
+  "o": [
+   "Ettore Sottsass",
+   "Quasar Khanh",
+   "Ralph Nader",
+   "Edgar Kaufmann"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 32,
+  "q": "In 1959, the Left-leaning Nation magazine published an article named \"The Safe Car You Can't Buy\", in which the author stated the ethical issues surrounding design, manufacture, consumer protection & first attack on safety measures in car design and manufacturing. Who is the author of this article? Check one option.",
+  "o": [
+   "Joe Colombo.",
+   "Victor Papanek.",
+   "Ralph Nader.",
+   "Verner Panton."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 33,
+  "q": "The mass-production of weaponry perfected in American factories during the mid-nineteenth century changed the face of military conflict permanently. Which war was the first instance of this modern industrialized warfare?",
+  "o": [
+   "Civil War of 1861-65",
+   "World War I",
+   "World War II",
+   "None of the answer."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 34,
+  "q": "Fill in the blank The Italian modern design in 1920 and 1930 was the first cultural movement to distance itself from nature and instead glorify the energetic flux of the metropolis. To this end, ..... designers such as Fortunato Depero used fragmented cubistic forms as a means of evoking acceleration and speed. Check one option.",
+  "o": [
+   "Futurist",
+   "Art Deco",
+   "Bauhaus",
+   "Rococo"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 35,
+  "q": "Who was seen as a true Renaissance man or as innovative designer thinker who during his life time was admired as much for his work not only in fine art but also his ability to conceptualize revolutionary designs helped to raise the status of design practice? Check one option.",
+  "o": [
+   "Michelangelo.",
+   "Johann Gutenberg.",
+   "Leonardo da Vinci.",
+   "Hans Vredeman de Vries."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 36,
+  "q": "Among the great reformers during the period of the first industrial revolution, who was early identified the problems that many manufacturers saw design as the decoration of an object, rather than as an integral part of its conception, planning, and realization?",
+  "o": [
+   "Henry Cole",
+   "Joseph Paxton",
+   "Owen Jones",
+   "Augustus Welby Northmore Pugin"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 37,
+  "q": "Founded in 1861, Morris & Co sought not only to infuse design with art but also to revitalize the age-old craft traditions, which were by now under severe threat from industrialization and mechanized production. What kinds of products were produced by this above firm?",
+  "o": [
+   "Wallpaper, textiles.",
+   "Furniture, interior architectural elements.",
+   "Stained glass windows",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 38,
+  "q": "The Pope Manufacturing Company achieved impressive production rates in the late nineteenth century thanks to its adoption of armory practice? Which product was considered as iconic of this American firm?",
+  "o": [
+   "The Type writer",
+   "The Sewing machine",
+   "The Kodak Brownie camera",
+   "The bicycle"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 39,
+  "q": "What does the Anthropometric design refer to? Check one option.",
+  "o": [
+   "Aesthetics and function..",
+   "Functional.",
+   "Human factors.",
+   "Economic profit."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 40,
+  "q": "This picture shows an image of the interior of the Dana Thomas House in Springfield, Illinois, that the architect took an enormous care in the minute detailing of his building, and more than any other individual he bridged the transition between the Arts and Crafts movement and the later International Style through his unified architectural schemes. Who is the architect mentioned above?",
+  "o": [
+   "Ludwig Mies Van der Rohe",
+   "Frank Lloyd Wright",
+   "Le Corbusier",
+   "Walter Gropius"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 41,
+  "q": "What were the two great materials of the First Industrial Revolution in the 18th century? Check one option.",
+  "o": [
+   "Iron and steel.",
+   "Tubular metal and leather.",
+   "Cast iron and steel.",
+   "Steel and plastic"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 42,
+  "q": "Fill in the blank: The concept of ...............also permeated DANISH production in these years. To this day Denmark, more than any other nation, is associated with high-quality, well-designed products that have timeless appeal.",
+  "o": [
+   "Organic Design",
+   "Italian Design",
+   "Good Design",
+   "industrial design"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 43,
+  "q": "Many designers looked to the future optimistically and created products for a space age in which everything would be ................; the visions they conjured offered a much-needed respite from the Vietnam War and other earthbound troubles.",
+  "o": [
+   "shiny, clean, and bright",
+   "clean",
+   "clean and bright",
+   "None of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 44,
+  "q": "The first successful flight of Orville and Wilbur Wright in 1903 inaugurated a new era of air travel - and with it, globalization. In 1909, they began supplying US Army Model A. What is the biggest role of the Wright brothers designers? Check one option.",
+  "o": [
+   "They bring a rapid acceleration to research and development of military equipment.",
+   "Through their design approach, taught humans to fly and permanently change their way of life.",
+   "Their design has promoted tourism development worldwide.",
+   "They taught people to fly and their design became the basis for developing a series of military aircraft for war."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 45,
+  "q": "This is the B3 \"Wassily\" armchair, designed by Marcel Breuer, 1925. What are the common materials to manufacture this product?",
+  "o": [
+   "Modern tubular steel and leather.",
+   "Modern tubular steel and fabric.",
+   "Curling iron and fabric.",
+   "Curling iron and leather."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 46,
+  "q": "In what style was Eero Saarinen's TWA (Trans World Airlines) Terminal (1956-62) at New York's Idlewild Airport (now John F. Kennedy Airport) designed?",
+  "o": [
+   "Organic Design",
+   "Italian Design",
+   "Good Design",
+   "None of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 47,
+  "q": "What material had a great impact on human development towards creating civilization? Check one option.",
+  "o": [
+   "Concrete",
+   "Bricks",
+   "Steel",
+   "Glass"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 48,
+  "q": "What material was first applied in mass-production in ancient times?",
+  "o": [
+   "Iron.",
+   "Steel.",
+   "Concrete.",
+   "Brick."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 49,
+  "q": "The Crystal Palace where the first Great exhibition of all nations took place was an ingenious building design that seemed to encapsulate the future in its soaring construction of tiered girder-work, which covered the old elm trees of Hyde Park to such dramatic effect. What material was this structure built of?",
+  "o": [
+   "Brick and Timber",
+   "Concrete and Stone",
+   "Gold and Iron",
+   "Light cast iron and Glass"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 50,
+  "q": "When did the Pop art movement begin to thrive? Check one option.",
+  "o": [
+   "1960s.",
+   "1970s.",
+   "1980s.",
+   "1990s."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 51,
+  "q": "Why is Art Nouveau argued as the first modern style?",
+  "o": [
+   "Throwing off the historicizing, decorative shackles of the past",
+   "Decoration should always be informed by a design's construction rather than applied as surface ornamen- tation",
+   "Logical structure of products, uncompressing logic in the use of materials, proud and frank exhibition of working process",
+   "All of the above"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 52,
+  "q": "What is the other name for these design styles: Art Nouveau, Jugendstil, Vienna Secession, Modernism and Stile Liberty?",
+  "o": [
+   "New Art.",
+   "Art Decor.",
+   "Gothic Revival.",
+   "Good Design."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 53,
+  "q": "The flowering of the \"New Art\" in the 1890s was in international phenomenon that played a key role in the story of design, which went a number of names depending on where it occurred. What did they call the \"New Art\" in Austria?",
+  "o": [
+   "Art Nouveau",
+   "Jugendstil",
+   "Modernisimo",
+   "Vienna Secession"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 54,
+  "q": "Fill in the blank By the mid 19th century, industrial progress had come, but at a price, and the resulting social ills often seemed outweigh the social benefits that it brought. In fact, the Industrial Revolution made ...",
+  "o": [
+   "the century embraced National romanticism",
+   "the finance crisis",
+   "the rich richer and the poor poorer",
+   "about a new forward-looking cultural movement"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 55,
+  "q": "What is the style of the Teak ice-bucket designed by Jens Quistgard, 1960? Check one option.",
+  "o": [
+   "Good Design",
+   "Gute Form",
+   "Italian Design",
+   "Scandinavian Style"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 56,
+  "q": "What kind of technology used by the Romans to mass-produce high volumes of fired ceramics wares, most notably oil lamps? Check one option.",
+  "o": [
+   "Paddle-and-anvil method.",
+   "Molding",
+   "Standardization.",
+   "Interchangeability"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 57,
+  "q": "What was the purpose of building the Crystal Palace in England in 1851? Check one option.",
+  "o": [
+   "Playground of the royal family of England.",
+   "The venue for European glassware exhibitions.",
+   "The place for the feast of the British nobility.",
+   "Serving for international design exhibitions"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 58,
+  "q": "Where was the production of seamless tubular metal pioneered?",
+  "o": [
+   "Austria",
+   "France",
+   "Germany",
+   "Russia"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 59,
+  "q": "What style has found looking back at the classic past, seeking to reinterpret the classic rules of proportion into a graceful modern form?",
+  "o": [
+   "Classicism.",
+   "Romanticism.",
+   "Neoclassicism.",
+   "Art Decor."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 60,
+  "q": "What is the name of this architect? Check one option.",
+  "o": [
+   "Adolf Loos",
+   "A. W. N. Pugin.",
+   "Walter Gropius",
+   "Thomas Chippendale"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 61,
+  "q": "What was the purpose of the Great Exhibition of the Works of Industry of all Nations took place in Britain from May 1 to Oct. 11, 1851?",
+  "o": [
+   "Competition and encouragement for both art and industry.",
+   "Introduce and design houses for the middle class.",
+   "Encourage industrial development, put theory into practice.",
+   "Encourage the development of handmade arts."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 62,
+  "q": "For a period of roughly eighty years of seismic social and political change - from around 1750 to 1830, what style was dominant style in art, architecture and design?",
+  "o": [
+   "Art Deco",
+   "Art Nouveau",
+   "Baroque",
+   "Neoclassicism"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 63,
+  "q": "For a period of roughly eighty years of seismic social and political change - from around 1750- to 1830 - Neoclassism was the dominant style in art, architecture, and design. While in England it is most commonly referred to as Georgian or Regency, in France Neoclassism became known as Empire style. In America, what another name was Neoclassism called, thanks to its political connotation?",
+  "o": [
+   "Gustavian style",
+   "Directoire style",
+   "Mannerist style",
+   "Federal style"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 64,
+  "q": "This picture shows the Queen Marie Antoinette's Golden Room at Château de Versailles designed by Jean Henri Riesener in 1783? What style is it?",
+  "o": [
+   "Empire.",
+   "Neoclassicism",
+   "Art Nouveau.",
+   "Art Deco"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 65,
+  "q": "This picture shows an interior decoration. What style is it?",
+  "o": [
+   "The Aesthetic Movement.",
+   "De Sijl.",
+   "Constructivism.",
+   "Art Nouveau."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 66,
+  "q": "This picture shows an advertising poster by Alphonse Mucha. What style is it?",
+  "o": [
+   "Bauhaus.",
+   "De Sijl.",
+   "Constructivism.",
+   "Art Nouveau."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 67,
+  "q": "What did the Romans use to equip their vast army weapons to expand and defend their enormous empire?",
+  "o": [
+   "Systems of mass production.",
+   "Household production.",
+   "Import from China.",
+   "Imported from Egypt."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 68,
+  "q": "When was the blast furnace invented, which allowed iron ore to be smelted at high temperature, reducing impurities and producing stronger iron for the manufacture of higher-quality goods?",
+  "o": [
+   "9th century.",
+   "10th century.",
+   "11th century.",
+   "12th century."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 69,
+  "q": "What is the name of this product?",
+  "o": [
+   "Bluebird 566 radio designed by Walter Dorwin Teague for Sparton, 1935-36-with what Edgar Kauff- man, Jr., called its \"speed whiskers\".",
+   "T24 portable transistor radio designed by Dieter Rams for Braun, 1956.",
+   "SK4 record player designed by Dieter Rams and Hans Gugelot for Braun, 1957, nicknamed \"Snow White's Coffin\".",
+   "TP1 portable radio and phonograph designed by Dieter Rams for Braun, 1959."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 70,
+  "q": "The advent of the internal-combustion engine not only ushered in a transformative era of transportation but also opened a whole new field of design and manufacturing activity, in which Germany led the way. What was the world's first car powered by an internal-combustion engine?",
+  "o": [
+   "Motorwagen by Karl Benz.",
+   "Henry Ford's Model T automobile, 1908.",
+   "General Motors (GM)"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 71,
+  "q": "The Dresden Workshop's acceptance of ... was, however, an important move towards modernism, and its adoption of increasingly geometric forms was early manifestations of a new machine aesthetic.",
+  "o": [
+   "Standardization.",
+   "Mass-produced.",
+   "Mechanization.",
+   "Arts and crafts movement."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 72,
+  "q": "This is an amphora, a type of pottery of ancient Romans. What are the most striking features of this ceramic vase?",
+  "o": [
+   "Easy carrying and pouring, thanks to its looping handles and long",
+   "Large capacity, allowing to contain a large amount of olive oil, wine.",
+   "Thick ceramic material, the glossy glaze can be easily cleaned, good hygiene, quality assurance, taste for olive oil, wine and garum for a long time."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 73,
+  "q": "This is the oak bed carved with wooden boards called the Great Bed of Ware designed by Hans Vredeman de Vries. What period was this bed created in?",
+  "o": [
+   "Renaissance.",
+   "17th century.",
+   "18th century.",
+   "19th century."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 74,
+  "q": "What was the style of the Entrance to the Metropolitan Metro Station in Paris, designed by Guimard in 1898?",
+  "o": [
+   "Art Deco.",
+   "Art and Craft.",
+   "Art Nouveau.",
+   "Constructivism."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 75,
+  "q": "What kind of design works made Thomas Sheraton famous?",
+  "o": [
+   "An expert in tastes and trends based entirely on his design drawings.",
+   "Design and production of high-class interior prod- ucts.",
+   "Furniture manufacturer.",
+   "Design buildings for the elite."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 76,
+  "q": "What kind of manufacturing techniques developed by Michael Thonet, which facilitated the mass production of furniture?",
+  "o": [
+   "Bend wooden sticks with steam at high tempera- ture (the steam-bending of solid wood)",
+   "The inox plating technique creates a shiny surface.",
+   "Use plastic materials to shape interior products.",
+   "Application of metal shaping of interior products."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 77,
+  "q": "The book that fundamentally altered the design community's approach to the environment. Its authors, William McDonough and Michael Braungart highlighted the waste and destruction wrought when consumer products are made, used, and then discarded. What is the name of this book?",
+  "o": [
+   "Whole Earth Catalog, spring (1969).",
+   "Human Ecology and Social Change (1971)",
+   "Cradle to Cradle: Remaking the Way We Make Things (2002)",
+   "The Upcycle: Beyond Sustainability - Designing (2013)"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 78,
+  "q": "What are the characteristics of the Mannerist style?",
+  "o": [
+   "Mobility techniques need gravel lobby, try to make the mind sticking high. They worship bizarre beauty, shape language in an unusual way.",
+   "Heavy and floral, dramatic, full of emotion.",
+   "Elective, feminine, sumptuous, rich and decorative in Europe.",
+   "Ignoring the futility of Rococo, inspired by classi- cal Greek and Roman art, emphasizing simplicity and balance, is the bridge for the birth of the Industrial Revolution."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 79,
+  "q": "In the mid-19th century, why did Henry Cole and Adolf Loos consider the ornament as one of the basic factors hindering the development of industrial design?",
+  "o": [
+   "Waste of labor and time.",
+   "Impedes the intended function of an object.",
+   "Waste of materials and energy.",
+   "All of the above."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 80,
+  "q": "Which book has brought a new ecological awareness to public consciousness, indirectly influencing the design, making designers and consumers more aware of the potentially devastating impact of humans on the natural environment?",
+  "o": [
+   "Silent Spring (1962).",
+   "The Hidden Persuaders.",
+   "Penguin Books.",
+   "Arches Warenbüch."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 81,
+  "q": "In the early 20th century, why were German manufacturers reluctant to accept partial mechanization of certain production processes but still considered it a necessary evil?",
+  "o": [
+   "They believe that machines can produce low quality products at high prices..",
+   "They still hold the belief that machines are difficult to use.",
+   "They still hold the belief that machines take away people's jobs and that the products they make are bad.",
+   "They still kept the belief that the machine could not create high-quality products"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 82,
+  "q": "Besides the mighty and elite army, what were the reasons for Qin Shi Huang to succeed in the Warring States period? Check two options.",
+  "o": [
+   "The development of better quality materials en- abled the production of better performing designs.",
+   "Weapons have been imported in large quantities from the West.",
+   "Weapons were produced to such precise specifi- cations that their parts were completely interchange- able",
+   "Weapons have been handmade carefully, good quality."
+  ],
+  "a": [
+   0,
+   2
+  ]
+ },
+ {
+  "n": 83,
+  "q": "Who was the author of the book \"Principles Decorative Design\" published in 1873? Check one option.",
+  "o": [
+   "Christopher Dresser.",
+   "Adolf Loos.",
+   "Charles Locke Eastlake.",
+   "Gustav Stickley."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 84,
+  "q": "What did the advent of the Internet promote?",
+  "o": [
+   "The Internet facilitated the promotion of design on a number of levels: it allowed companies to market their products to a global audience easily, cheaply, and ef- fectively",
+   "The Internet allowed customers to make purchases designs online",
+   "The Internet also significantly accelerated the con- vergence of the creative disciplines, and art, music, fashion, and film were soon interwoven in both two-dimensional and three-dimensional design prac- tice.",
+   "All of the answer"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 85,
+  "q": "Art Nouveau designers took motifs directly from nature- a furling leaf, a peacock feather, a blossoming rose- and dramatically stylized them in designs that invoked dynamic, swirling growth. Which of the following designers are famous for the Art Nouveau style?",
+  "o": [
+   "Hector Guimard",
+   "Emile-Jacques Ruhlmann",
+   "Dieter Rams",
+   "Victor Horta"
+  ],
+  "a": [
+   0,
+   3
+  ]
+ },
+ {
+  "n": 86,
+  "q": "This picture demonstrates one of the most famous work of Benvenuto Cellini in the 16th century. What style was it designed?",
+  "o": [
+   "Mannerist.",
+   "Baroque.",
+   "Rococo.",
+   "Neoclassical."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 87,
+  "q": "What were the design trends with playful design languages attract optimism in the early 1980s Check one option.",
+  "o": [
+   "Art Deco.",
+   "Memphis",
+   "Op Art.",
+   "Pop Art."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 88,
+  "q": "What were the contributions of Bauhaus in the history of design? Check two options.",
+  "o": [
+   "Bauhaus has been a force of modernization: it has transformed the style towards industrialism in design and thus deeply influenced the story of design.",
+   "The Bauhaus had been a powerful modernizing force: it transformed design education and thereby profoundly influenced the story of design.",
+   "Bauhaus existed for a very short time, it changed the mind of the designer, but do not deeply influence the story of the design.",
+   "Bauhaus existed for a very short time but it brought about dramatic changes in the marketing of design products and thus profoundly influenced the design story."
+  ],
+  "a": [
+   0,
+   1
+  ]
+ },
+ {
+  "n": 89,
+  "q": "The implementation of innovating design standards from the Qin Dynasty reflected in which methods of producing products in the tomb of Qin Shi Huang?",
+  "o": [
+   "Using mass casting method to duplicate terracotta parts, arms, legs, and body.",
+   "Weapons are applied to specialized production methods and standardized production processes with specifications that are easy to assemble together or interchangeable for parts of other similar products.",
+   "The production process saves time, easily repli- cates.",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 90,
+  "q": "French-Vietnamese designer Nguyen Manh Khanh is also known by what name?",
+  "o": [
+   "Quasar",
+   "Leo",
+   "Piter",
+   "Michel"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 91,
+  "q": "As a fervent believer in what he saw as the true faith, A. W. N. Pugin felt that Gothic architecture was a transcendental expression of ____ Check one option.",
+  "o": [
+   "Buddhism",
+   "Catholicism",
+   "Islam",
+   "Confucius"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 92,
+  "q": "What method of production was used to make the most beautiful prehistoric ceramics come from Ban Chiang area in north-eastern Thailand?",
+  "o": [
+   "Paddle and anvil.",
+   "Turntable.",
+   "Molds made of bamboo.",
+   "Plaster molds."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 93,
+  "q": "In 1886, where was the Workshop of Precision Mechanics and Electromechanics founded by Robert Bosch?",
+  "o": [
+   "Austrian",
+   "Dresden, German",
+   "Stuttgart, German",
+   "Philadelphia, USA"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 94,
+  "q": "Who was the first design-reformer to highlight what he saw as the parasitic nature of the Victorian bourgeoisie, who profited from the abject drudgery of the working class? He asserted that the mindless production of useless luxuries, which he referred to as \"slave wares\", perpetuated the workers' bondage, and he proposed that all men should be allowed to work worthily.",
+  "o": [
+   "William Morris",
+   "William Arthur Smith Benson",
+   "William Godwin",
+   "Christopher Dresser"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 95,
+  "q": "While the kind of standardization, allowing a degree of interchangeability, had been used previously to make weapons in ancient China and during the Roman period, who was the first to employ it within the context of industrial mechanization?",
+  "o": [
+   "Eli Whitney",
+   "Samuel Colt",
+   "Thomas Blanchard",
+   "Alexander Graham Bell"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 96,
+  "q": "Fill in the blank: The American Dream was transformed into a familial vision of suburban homemaking, it reflected a widespread yearning for a lifestyle that involved .......... one championed by a highly sophisticated advertising industry that linked aspiration to a perpetual desire for new and seemingly improved goods",
+  "o": [
+   "unparalleled levels of consumption",
+   "high levels of frugal consumption",
+   "moderate consumption",
+   "relatively strong level of consumption"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 97,
+  "q": "This picture shows a red-blue chair designed by Gerrit Rietveld. What style is it?",
+  "o": [
+   "De Stijl.",
+   "Pop Art.",
+   "Art Nouveau.",
+   "Art and Craft."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 98,
+  "q": "This picture show an image of an adjustable chair designed by Philip Webb, c. 1870, upholstered in Bird woven textile. What style is this?",
+  "o": [
+   "Rocco style",
+   "High Victorian style",
+   "Art Nouveau style",
+   "Arts and Crafts movement"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 99,
+  "q": "This picture show an image of a research drawing into botanical structural form and the insightful understanding of the art of Japan. Who is the author of this sketch?",
+  "o": [
+   "Edward William Godwin",
+   "Christopher Dresser",
+   "A. W. N. Pugin",
+   "Edward Burne-Jones"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 100,
+  "q": "This is a World War I United States Army recruitment poster featuring a half-length portrait of Uncle Sam pointing at the viewer, with the legend \"I want you for U.S. Army\". What year was this poster released?",
+  "o": [
+   "1913",
+   "1914",
+   "1917",
+   "1919"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 101,
+  "q": "This picture shows an image of a well-known Model No.2274 lozenge-shape teapot, designed by Christopher Dresser and for James Dixon & Sons in 1879. Where was this object inspired?",
+  "o": [
+   "Queen Anne revival-style",
+   "Anglo-Japanese",
+   "Moorish-inspired furniture",
+   "The element geometric formalism found in Japan- ese design"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 102,
+  "q": "This picture shows an image of the interior of the Osterreichische Postparkasse (Austrian Postal Savings Bank) in Vienna designed by Otto Wagner, 1906. What style is this?",
+  "o": [
+   "Vienna Secession",
+   "Bauhaus",
+   "Destijl",
+   "Constructivism"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 103,
+  "q": "This picture shows an image of a sideboard created by William Godwin in accordance with fashionable taste which captured the spirit of Japan by referencing Japanese motifs and constructions while remaining at the same time very much British \"art furniture\". What style is this?",
+  "o": [
+   "Aesthetic movement",
+   "Arts and Crafts movement",
+   "Art Deco",
+   "The New Art"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 104,
+  "q": "Where is the Slit tapestry (Red/Green) woven by Gunta Stölzl in 1927-1928?",
+  "o": [
+   "Bauhaus Weaving Workshop",
+   "State Porcelain Factory in Petrograd",
+   "VkhUTEMAS - This art and technical institution, founded in Moscow in 1920",
+   "Nome of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 105,
+  "q": "What was one of the most profound effects that these early mechanized looms? Check one option.",
+  "o": [
+   "The change in working patterns, with workers, in- stead of individually laboring at home",
+   "Increase labor productivity.",
+   "Increase the number of products.",
+   "Reduce the cost of products."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 106,
+  "q": "During the eighteenth century, the Scottish architect Robert Adam essentially pioneered the \"total design look\" for his design works. What is the meaning of \"total design look\"?",
+  "o": [
+   "Simple interior design from wood.",
+   "Design from overall architecture to interior works unified in a style.",
+   "The architectural design combined with the gar- den.",
+   "Modern graphic design."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 107,
+  "q": "Fill in the blank:American culture was now heavily driven by mass consumption. One of the greatest symbols of America's new culture and its industrial ascendancy was General Motors (GM), which during the 1950s became the first corporation ever to gross .......... dollars a year.",
+  "o": [
+   "nine billion",
+   "ten billion",
+   "five hundred million",
+   "a billion"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 108,
+  "q": "In the 1920s, who realized that aesthetics would play an increasingly important role over the coming years in differentiating products?",
+  "o": [
+   "General Motors chairman Alfred Sloan",
+   "Adolf Loos",
+   "William Hogarth",
+   "Henry Cole"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 109,
+  "q": "What structure was built by the first bricks, made of sun-dried mud? Check one option.",
+  "o": [
+   "Walls of Jericho",
+   "Walls of Berlin",
+   "Colosseum arena",
+   "The Great wall in China"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 110,
+  "q": "Fill in the blank: The mid-to-late 1970s, most notably in the increasing use of ergonomics in design practice, with the goal of creating better performing, safer, and more user-friendly products, especially in the case of equipment destined for the..........",
+  "o": [
+   "work environment",
+   "study environment",
+   "life environment",
+   "All of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 111,
+  "q": "In what early years did technical developments within the plastics industry produced a host of new synthetic materials, from durable, colorful polypropylene to hard, glossy acrylonitrile butadiene styrene (ABS) ?",
+  "o": [
+   "1950s",
+   "1960s",
+   "1970s",
+   "1980s"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 112,
+  "q": "The Darby's Coalbrookdale Foundry was considered to be the earliest commercially manufactured industrial designs in Shropshire, England. What kind of product was manufactured by this factory?",
+  "o": [
+   "Bike.",
+   "The unpickable tumbler lock.",
+   "Cast iron cooking pot.",
+   "Pulley blocks."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 113,
+  "q": "In 1928, the furniture and interiors designer Pierre Chareau began building the extraordinary Maison de Verre (House of Glass) in Paris. Its use of industrial materials, including steel beams, translucent glass bricks, perforated sheet metal, and rubber flooring tiles. What is the layout of the building and all its fixtures and fittings designed for?",
+  "o": [
+   "health",
+   "hygiene",
+   "None of the answer",
+   "Health and hygiene"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 114,
+  "q": "Who took the most important role in building the Crystal Palace - an ingenious building design where the first Great Exhibition of all nations was took place, London, 1851?",
+  "o": [
+   "Joseph Paxton",
+   "Henry Cole",
+   "Owen Jones",
+   "Ludwig Mies Van de Rode"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 115,
+  "q": "This picture shows an image of the Salon of Victor Horta's house and studio in Brussels (now the Horta Museum), designed in 1898. What style is this?",
+  "o": [
+   "Aesthetic movement",
+   "Art Deco",
+   "High Victorian style",
+   "Art Nouveau"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 116,
+  "q": "Arranging the timeline corresponding to the launch of each following invention: 1. hourglass, 2. Blast furnace, 3. Improved water wheel, 4 Johannes Gutenberg Printing Press.",
+  "o": [
+   "7th century - 8th century - 12th century - 14th cen- tury",
+   "8th century - 7th century - 12th century - 14th cen- tury",
+   "8th century - 12th century - 7th century - 14th cen- tury",
+   "7th century - 14th century - 8th century - 12th cen- tury"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 117,
+  "q": "Who was one of the designer that developed the very first line of inflatable furniture, the Aerospace collection, 1967?",
+  "o": [
+   "French-Vietanmese Nguyen Manh Khanh known as Quasar.",
+   "Andy Warhol.",
+   "Alphonse Mucha.",
+   "Pablo Picasso."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 118,
+  "q": "During the design decade in the 1930s, what did design consultants do to increase profitability for manufacturers?",
+  "o": [
+   "Making a few seemingly insignificant changes in their redesigns. They also changed materials-say, from metal to plastic-which made products cheaper, more functional.",
+   "Design optimized for the industrial production process. They also changed materials-say, from metal to plastic-which made products cheaper, more func- tional.",
+   "Decreased functionality of the product to made products cheaper.",
+   "Making a few seemingly insignificant changes in their redesigns and remove all decorative motifs."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 119,
+  "q": "In the late 300 BC-200 BC, humans used simple ingot molds, posed by carving them directly into stone blocks. What was the most significant in using this kind of production method?",
+  "o": [
+   "Create many products to meet the growing needs of people.",
+   "The first time designs could be replicated more or less exactly, thereby making them easier and less time consuming to manufacture.",
+   "The products were more durable than previous pro- duction methods.",
+   "All of the above."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 120,
+  "q": "What is the style of the poster named \"Knigi\" was designed by Alexander Rodchenko for Gosizda in 1924?",
+  "o": [
+   "Bauhaus.",
+   "De Sijl.",
+   "Constructivism.",
+   "Cubism."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 121,
+  "q": "What was the contribution of William Morris in the realm of Arts and Crafts movement?",
+  "o": [
+   "He mastered the art of woodblock printing and cre- ated some of the most recognizable textile patterns of the 19th century.",
+   "He created products that gave meaningful and sat- isfying work to those who made them and joy through use to those who could afford to buy them.",
+   "He did infuse the design with art but also to revi- talize the age-old craft traditions, which were by now under severe threat from industrialization and mech- anized production.",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 122,
+  "q": "Which period of times when the \"Standardized\" method first used in mass-production?",
+  "o": [
+   "Ancient China and ancient Roman times.",
+   "The industrial revolution in Germany.",
+   "America.",
+   "France."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 123,
+  "q": "AEG was a German company that exploited the commercial benefits of modern design, a pioneer of electrical domestic appliances. How could AGE distinguish its products from its competitors?",
+  "o": [
+   "Promoting their products through posters and at- tractive packaging.",
+   "Good product.",
+   "The price is cheap.",
+   "Modern design."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 124,
+  "q": "From the 1760s to the 1780s, \"Adam style\" quickly became highly fashionable in Britain which demonstrated the height of refined taste and modernity. What were the characteristics of the \"Adam style\"?",
+  "o": [
+   "Streamline, elegant, nostalgic.",
+   "Dramatic, rich in emotion.",
+   "The graceful and feminine.",
+   "Picky, florid."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 125,
+  "q": "Thomas Chippendale was the British cabinetmaker and furniture designer, who piled his trade in London's fashionable Saint Martin's Lane. This picture visualizes one of his design works. What is the style of the chair?",
+  "o": [
+   "Mannerism.",
+   "Baroque.",
+   "Rococo.",
+   "Neoclassical."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 126,
+  "q": "This picture shows Early Lyre chair designed by Mark Brazier Jones, 1980. What style is it?",
+  "o": [
+   "Creative Salvage.",
+   "Good Design.",
+   "Radical design.",
+   "Craft Revival."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 127,
+  "q": "By whom was the \"Form follows function\" philosophy mentioned?",
+  "o": [
+   "Adolf Loos.",
+   "William Morris.",
+   "Walter Gropius.",
+   "Louis Sullivan."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 128,
+  "q": "Fill in the blank Fundamentally, ... was about fostering better functional, intellectual, and emotional connections between object and user through a more mindful, human-centric approach to problem-solving.",
+  "o": [
+   "Functionalism",
+   "Modernism",
+   "Organic design",
+   "Minimalism"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 129,
+  "q": "Which of the following represents the characteristics of Rococo style?",
+  "o": [
+   "Popular (designed for the majority)",
+   "Charming, delicate, overtly feminine, sumptuously opulent",
+   "Heavy, florid, dramatic.",
+   "Aesthetic, technical and cheap."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 130,
+  "q": "\"Many designers looked to the future optimistically and created products for an age in which everything would be shiny, clean, and bright; the visions they conjured offered a much-needed respite from the Vietnam War and other earthbound troubles\". What kind of design movement is mentioned above?",
+  "o": [
+   "Plastic age.",
+   "Design goes pop.",
+   "Space-Age visions.",
+   "Postmodernism."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 131,
+  "q": "In the US, during the 1920s, market saturation appeared. How did manufacturers make it easier for customers to remove old products and buy new ones?",
+  "o": [
+   "Constantly launching new products combined with headlining advertising.",
+   "Manufacturers have constantly launched promo- tions.",
+   "Support for new purchases by credit card.",
+   "Attractive promotions."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 132,
+  "q": "This is Niels Diffrient's Humanscale 1/2/3 manual, designed by Henry Dreyfuss Associates, 1974. What is the name of the design that applies this manual?",
+  "o": [
+   "Organic design.",
+   "Anthropometric.",
+   "Creative Salvage.",
+   "Ergonomics"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 133,
+  "q": "What are the characteristics of Good Design?",
+  "o": [
+   "Pure forms, Practical function, appropriate use of materials.",
+   "Restrained use of color, high-quality construction and good value for money.",
+   "To be synonymous with good taste.",
+   "Pure forms, practical function, appropriate use of materials, restrained use of color, high-quality con- struction and good value for money."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 134,
+  "q": "What are the characteristics of the Italian line?",
+  "o": [
+   "Harnessing the potential of mass production to create beautiful, useful.",
+   "To compensated for technical deficiencies with vi- sual charm, and helped give a product an emotionally compelling edge.",
+   "A return to beauty based on form and not on orna- mentation",
+   "The objects tended to rely more on \"eye appeal\" than function."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 135,
+  "q": "What was the most common material used during the time of Golden Age from 1963 to 1973?",
+  "o": [
+   "Artificial plastic.",
+   "Artificial material",
+   "Bending wood.",
+   "Glasses."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 136,
+  "q": "Fill in the blank ... - looked back to a classical past, it was essentially a forward-looking style that sought to reinterpret the classical rules of proportion into a graceful modern form.",
+  "o": [
+   "Renaissance",
+   "Neoclassicism",
+   "Gothic revival",
+   "Modernism"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 137,
+  "q": "What is the goal of Ergonomic design?",
+  "o": [
+   "Create better products.",
+   "Create safer products.",
+   "Create more user-friendly products.",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 138,
+  "q": "What kinds of tool were developed to support the construction of buildings in ancient Egypt, especially the ancient pyramids?",
+  "o": [
+   "Wheelbarrow",
+   "Ramps and levers.",
+   "Propeller.",
+   "Concrete."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 139,
+  "q": "Which parts of Qin Shi Huang's Terracotta Warrior were mass-produced?",
+  "o": [
+   "Arms, body.",
+   "Face.",
+   "Soles.",
+   "Head."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 140,
+  "q": "What was the first work printed on Johannes Gutenberg's printer?",
+  "o": [
+   "The Bible's Psalms in Latin.",
+   "A German History book.",
+   "Paleontological book.",
+   "Bay Psalm book."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 141,
+  "q": "This picture reveals an urban-planning proposal designed by Antonio Sant'Elia (1914), in which the author argued for the abolishment of decoration and for transcience in design and architecture. What style did he follow?",
+  "o": [
+   "The Aesthetic Movement",
+   "De Sijl.",
+   "Constructivism.",
+   "Futurism."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 142,
+  "q": "Who is the author of the book \"The Analysis of Beauty\" published in 1753, which led to an increasing understanding of the fundamental relationship between the purpose of an object and the way it looks, and how this knowledge should be applied to so-called \"art manufacture\"?",
+  "o": [
+   "Robert Adam.",
+   "Michael Thonet.",
+   "William Hogarth.",
+   "Adolf Loos."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 143,
+  "q": "Fill in the blank \" ... was one of the earliest American manufacturers to realize fully the potential of an effective marketing program that included sales promotion, publicity, product sampling, advertising, and public relations\"; and he helped to alter significantly the course of modern industrial design toward a much more commercial modus operandi.",
+  "o": [
+   "Samuel Colt.",
+   "Adolf Loos.",
+   "William Morris.",
+   "Walter Gropius."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 144,
+  "q": "Which country introduced the term Jugendstil as the meaning of \"youth style\"?",
+  "o": [
+   "Germany.",
+   "The UK.",
+   "America.",
+   "France."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 145,
+  "q": "The Michael Thonet's classic café chair, the Model No.14 (image below), with its double-looped back, was essentially a form that was stripped of all superfluous ornamentation. Every element of its steam-bent frame and its caned or molded plywood seat was essential for its function: no more, no less. What style was this chair designed?",
+  "o": [
+   "Minimalism",
+   "Modernism",
+   "Classicism",
+   "Biedermeier"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 146,
+  "q": "This picture shows an artwork designed by Rene Lalique. What style is it?",
+  "o": [
+   "Art Nouveau.",
+   "Art and Craft.",
+   "Art Deco.",
+   "Constructivism."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 147,
+  "q": "Fill in the blank \"... design clearly had roots in social ideas related to health and inclusivity, but it was also a manifestation of the wider return to rationalism in design. Trimmed of all decoration, these items were pure expressions of function, shaped by the data rather than creative intuition. The only drawback was that, for all their enhanced performance, they were rarely what might be considered visually exciting\".",
+  "o": [
+   "Space-Age visions.",
+   "The Ergonomic",
+   "Good Design",
+   "The Biomimicry"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 148,
+  "q": "What is the De Stijl?",
+  "o": [
+   "The international phenomenon that played a key role in the story of design.",
+   "The art and design reform movement, in that it sought divine meaning within the mysteries of the universe through the purification of form.",
+   "The style that looked optimistically to the future rather than nostalgically to the past, using as its pri- mary source of inspiration the visually seductive and tactile forms of the natural world.",
+   "The style found its most sublime expression, with examples including the extraordinary Gesamtkunst- werk (meaning \"total work of art\")"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 149,
+  "q": "What was the reason for the Pop Art movement thriving in the 1960s?",
+  "o": [
+   "Meet the needs of enjoying the diverse arts of pop- ular people.",
+   "Meet the novelty of commodity models in a highly competitive market.",
+   "The development of new materials and manufac- turing techniques, allowing machines to create richer shapes and colours.",
+   "All three reasons above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 150,
+  "q": "What is the inspiration of Memphis structure?",
+  "o": [
+   "The insect.",
+   "The smiotics, the study of language and symbols",
+   "The flora and fauna",
+   "The animal."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 151,
+  "q": "What does it mean for the term \"Italian Line\"?",
+  "o": [
+   "Focus on styling rather than technology.",
+   "Focus on technology rather than styling.",
+   "Focus only on the function of the designs .",
+   "Focus on the manufacture of the designs."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 152,
+  "q": "Creative Salvage helped to revolutionize the design in much the same way that Punk changed music and fashion. Also, it was significant to the subsequent development of avant-garde design because it helped to break down traditional barriers between art, craft, and design. What is the key to Creative Salvage's success?",
+  "o": [
+   "The recycling of scrap to form stylish and functional artefacts for the home and office.",
+   "The aesthetic and emotional values, use of natural materials.",
+   "Prioritizing the use of natural materials scrap to form stylish and functional artefacts for the home and office.",
+   "The exuberantly playful, capturing the optimism, color combinations, bold overall forms."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 153,
+  "q": "Fill in the blank \"The Der Kuss (The Kiss), a woodcut created by Peter Behrens in 1898 reflected the inherent erotic sensuality of...\".",
+  "o": [
+   "Mannerist.",
+   "Rococo.",
+   "Art Decor.",
+   "Jugendstil."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 154,
+  "q": "Which building interior was described as \"the starting point for all modern interior design\"?",
+  "o": [
+   "Bruno Taut's Glass Pavilion at the Deutsche Werk- bund exhibition, 1914.",
+   "Café Museum with the nickname Café Nihilismus",
+   "Walter Gropius and Adolf Meyer's model factory at the Deutsche Werkbund exhibition in Cologne, 1914.",
+   "Henry van de Velde's Werkbund Theatre"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 155,
+  "q": "What kind of materials did British designers and engineers use when facing difficulties due to the scarcity of raw materials in postwar Britain?",
+  "o": [
+   "Any material they can find.",
+   "Plastic.",
+   "Wood.",
+   "Steel."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 156,
+  "q": "Fill in the blank The 1967 \"Summer of Love,\" ... revolution burst onto the streets of the Haight-Ashbury district in San Francisco, made bohemian counterculture a major international force-one that would alter, among other things, ideas about the very purpose of design.",
+  "o": [
+   "The Punk.",
+   "The Hippie.",
+   "The Independent Group.",
+   "The rock and roll."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 157,
+  "q": "What are the characteristics of High Victorian style?",
+  "o": [
+   "Boasting a dramatic grid-like construction of strong vertical and horizontal elements inspired by Japanese screens.",
+   "The designs were emblazoned with autograph-a very early example of an artistic signature used to sell a designed product.",
+   "Harnessing the potential of mass production to create beautiful, useful",
+   "Heavy ornamentation was, for the most part, the order of the day, especially in goods destined for the consumer market."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 158,
+  "q": "What are the principles of timeless beauty established by William Hogarth? Check two options.",
+  "o": [
+   "In relation to designing practice, the notions of fit- ness - \"the first fundamental law in nature with regard to beauty\".",
+   "Simplicity is the most important.",
+   "The proportion \"a just symmetry and harmony of parts with respect to the whole\".",
+   "Beauty comes from the harmonious ratio of mea- surements."
+  ],
+  "a": [
+   0,
+   2
+  ]
+ },
+ {
+  "n": 159,
+  "q": "What are the main causes of German industry development? Check two options.",
+  "o": [
+   "Aesthetic response to the Industrial Revolution.",
+   "Germany yearned for a strong and powerful state.",
+   "The level of educational attainment among citizens is high.",
+   "Advertising boomed."
+  ],
+  "a": [
+   1,
+   2
+  ]
+ },
+ {
+  "n": 160,
+  "q": "Which manufacturer pioneered the mass production of consumer goods, invented the first railroad tracks for railroads, the first iron boat and the first iron bridge during the Industrial Revolution?",
+  "o": [
+   "Coalbrookdale.",
+   "Portsmouth Block Mills.",
+   "Wedgwood.",
+   "Whitneyville."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 161,
+  "q": "Which designer chose to use the poppy as a recurring motif in Art Nouveau graphic design?",
+  "o": [
+   "René Lalique.",
+   "Alphonse Mucha.",
+   "Antoni Gaudí.",
+   "Hector Guimard."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 162,
+  "q": "In design, what does Gesamtkunstwerk mean?",
+  "o": [
+   "Total work of art.",
+   "The simplicity and functionality as the most impor- tant aspects of life-enhancing design.",
+   "The use of strong vertical and horizontal lines and plain, often unadorned surfaces.",
+   "Restore building, decoration, glass-painting, pot- tery, wood-carving and metal to their rightful places beside painting and sculpture."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 163,
+  "q": "What are the criteria (or characteristics) of Good Design?",
+  "o": [
+   "Pure forms, practical function, appropriate use of materials, restrained use of color, high-quality con- struction, good value for money",
+   "Pure forms, practical function, appropriate use of materials, restrained use of color and emotional con- nections.",
+   "Based on decorative details, focusing on per- formance, high-quality construction, good value for money",
+   "Based on aesthetic value and functional use of the product, high-quality construction, good value for money"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 164,
+  "q": "What are the characteristics of the Aesthetic Movement? Check two options.",
+  "o": [
+   "Essentially a cult of beauty, it was culturally aspira- tional and international.",
+   "Function and underlying symbolism.",
+   "Design optimized for industrial production process.",
+   "Remove all decorative motifs."
+  ],
+  "a": [
+   0,
+   1
+  ]
+ },
+ {
+  "n": 165,
+  "q": "Why did plastic become the design material that designers liked most from 1963 to 1973?",
+  "o": [
+   "Plastics democraticized avant-garde design, mak- ing it so affordable that for the first time in history it became part of the mass market.",
+   "Plastic is a limited material in color, but it is cheap, easy to mass produce, it becomes part of the mass market.",
+   "Plastic is a relatively expensive material but is easy to manufacture according to the standard process, so the product is affordable, it becomes part of the mass market.",
+   "Plastic is a relatively inexpensive but colorful mate- rial that attracts young people, so it easily sells to the market at a high price, with great profits."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 166,
+  "q": "In 1873 the Remington factory produced the world's first commercial machines, which was designed by Christopher Latham Sholes and introduced the qwerty keyboard layout that is still in use today. What is the product?",
+  "o": [
+   "Selectric electric typewiter.",
+   "Typewriter.",
+   "Printing presses.",
+   "Apple Macintosh."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 167,
+  "q": "What are the characteristics of the Postmodern design?",
+  "o": [
+   "Exuberantly playful, capturing the optimism, color combinations, bold overall forms.",
+   "Exuberantly playful, capturing the optimism, bold overall forms.",
+   "It had roots in social ideas related to health and inclusivity.",
+   "It was far playful in its use of coded meanings and mixed messages."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 168,
+  "q": "Who created the icons of Mac's revolutionary graphical interface such as the trashcan, the bomb, the smiling monitor?",
+  "o": [
+   "Susan Kare.",
+   "Rudy VanderLans.",
+   "Zuzana Licko.",
+   "Jonathar Ive."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 169,
+  "q": "Who is generally regarded as \"The father of industrial design\"?",
+  "o": [
+   "Muthesius.",
+   "Christopher Dresser.",
+   "William Morris.",
+   "A. W. N. Pugin."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 170,
+  "q": "Which factory revealed the logical division and specialization of labor which included an assembly-line type of manufacturing system in order to increase its input-output efficiency and so extracted surplus value?",
+  "o": [
+   "Wedgwood.",
+   "Danhauser furniture.",
+   "I. M. Singer & Co.",
+   "Darby's Coalbrookdale."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 171,
+  "q": "What work of Adolf Loos has marked an intellectual turning point that led to a complete rejection of decorative motifs and towards a purely functional style?",
+  "o": [
+   "Studies in Design.",
+   "Ornament and Crime.",
+   "Arches Warenbüch.",
+   "Principles Decorative Design."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 172,
+  "q": "Fill in the blank:By the late of nineteenth century, Germany had become a significant industrial powerhouse. However, most of this part was based on the processes that had been borrowed from British. The products was ....with ....quality.",
+  "o": [
+   "Cheap ... low",
+   "Cheap ....good",
+   "Expensive....low",
+   "Expensive...good"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 173,
+  "q": "Who made the following statement? \"There must be a new approach that was more scientific than artistic approach and that identified the most logical forms, materials and manufacturing processes with which to realize designs that could be produced entirely by machine.\"",
+  "o": [
+   "Adolf Loos",
+   "William Hogarth",
+   "Henry Cole",
+   "Michael Thonet"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 174,
+  "q": "Fill in the blank:Adolf Loos argued that the ornament accelerated the aesthetic development, but in economic respects it is a crime, in that it leads to the waste of ..................: wasted capital.",
+  "o": [
+   "Human labor",
+   "Money",
+   "Materials",
+   "All of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 175,
+  "q": "Which German company pioneered the electrical-transmission system and was an early manufacturer of electric domestic appliances?",
+  "o": [
+   "Allgemeine Elektricitäts-Gesellschaft (AEG)",
+   "Edison General Electric Company",
+   "Workshop for Precision Mechanics and Electrical Enginerring",
+   "None of the answer."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 176,
+  "q": "Fill in the blank: The numerous products Behrens designed for AEG incorporating.........parts that were often interchangeable between product; this rationalized production methods and optimized economic efficiency.",
+  "o": [
+   "Standardized",
+   "Mass production",
+   "Luxury materials",
+   "Craftsmanship"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 177,
+  "q": "In 1879, which product unleashed a new electric age across the world?",
+  "o": [
+   "Wireless telegraph",
+   "Improved carbon-button telephone transmitter",
+   "Phonograph",
+   "Incandescent electric lightbulb"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 178,
+  "q": "Fill in the blank: Orville and Wilbur Wright's first successful airplane flight in....... inaugurated a new epoch of air travel-and with it, globalization.",
+  "o": [
+   "1902",
+   "1903",
+   "1905",
+   "1909"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 179,
+  "q": "Fill in the blank: Henry Ford established the world's first factory moving-assembly line in 1913. It brilliantly used pulleys and conveyors to apply the power of electricity to established armory. The assembly time of a Model T car's chassis was reduced from ...... hours in October 1913 to .......... minutes the following year.",
+  "o": [
+   "nine and a half ...... ninety-three",
+   "twelve and a half ...... ninety",
+   "twelve ...... ninety-three",
+   "twelve and a half...... ninety-three"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 180,
+  "q": "What were the first military designs that appeared during World War I?",
+  "o": [
+   "chemical weapons such as mustard gas,",
+   "biplanes used for bombing",
+   "aerial reconnaissance, submarines, and tanks",
+   "All of the answer."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 181,
+  "q": "What is the purpose of the Deutscher Werkbund?",
+  "o": [
+   "Bring art to industry and industry to art.",
+   "Bring art to industry",
+   "Bring industry to art.",
+   "None of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 182,
+  "q": "In the end of 1885, who patented the four-wheeled automobile?",
+  "o": [
+   "Gottlieb Daimler",
+   "Wilhelm Maybach",
+   "Henry Ford",
+   "Werner von Siemens"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 183,
+  "q": "Fill in the blank: During the 1910s, members of the Russian avant-garde were influenced by the abstraction of French .......as well as by the dynamic forcefulness of Italian .................and its glorification of the machine. The war forced many Russian artists to return home, where, culturally isolated by the conflict, they went on to form their own movement in fine art, architecture, and design, which was based on non-figurative representation and geometric abstraction.",
+  "o": [
+   "Art Nouveau - Futurism",
+   "Cubism - Futurism",
+   "Art Nouveau - Italian Line",
+   "Cubism - Italian Line"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 184,
+  "q": "What is the name of the school founded by Constructivists in Moscow in 1920?",
+  "o": [
+   "Bauhaus Weimar",
+   "Bauhaus Dessau",
+   "Deutscher Werkbund",
+   "Vkhutemas"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 185,
+  "q": "Fill in the blank: Gropius now believed that the industrial capitalism pioneered by ...............could actually benefit workers, and that it was the only approach that might ensure the Bauhaus's economic survival.",
+  "o": [
+   "Ludwig Mies van der Rodhe in the United States",
+   "Hannes Meyer in Switzerland",
+   "Henry Ford in the United States",
+   "Thomas Edison in the United States"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 186,
+  "q": "What is the decorative style of this ceramic product?",
+  "o": [
+   "Constructivist",
+   "Abstraction",
+   "De Stijl",
+   "Art Deco"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 187,
+  "q": "What graphic design style is innovative in its use of collage that incorporated striking black-and-white photographs taken from unconventional angles?",
+  "o": [
+   "Constructivist",
+   "De Stijl",
+   "Art Deco",
+   "Art Nouveau"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 188,
+  "q": "Fill in the blank Bauhaus School was established by Walter Gropius (1883-1969) in Weimar, Germany. The Bauhaus, meaning \"Building house\", sought to reform the teaching of the various creative disciplines and thereby bring an unprecedented ..........to the arts.",
+  "o": [
+   "unity",
+   "uniqueness",
+   "novelty",
+   "grandeur"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 189,
+  "q": "Which school has been a powerful modernizing force: it transformed design education and thereby profoundly influenced the story of design?",
+  "o": [
+   "Vkhutemas",
+   "Bauhaus",
+   "Staatliche Akademie der Bildenden Künste Stuttgart",
+   "Ludwig Maximilian"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 190,
+  "q": "The German Pavilion at the 1929 Barcelona International Exposition by Ludwig Mies van der Rohe was one of the great landmark buildings of 20th-century architecture, harmoniously blending radically modern elemental forms and industrial materials such as steel and glass with materials more traditionally associated with luxury, namely:",
+  "o": [
+   "marble, red onyx, and travertine",
+   "marble, red onyx",
+   "red onyx and travertine",
+   "Marble and travertine"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 191,
+  "q": "Fill in the blank: The .......... designers such as Fortunato Depero used fragmented cubistic forms as a means of evoking acceleration and speed.",
+  "o": [
+   "Futurist",
+   "Art Deco",
+   "Bauhaus",
+   "Rococo"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 192,
+  "q": "Fill in the blank: By the mid-to-late 1920s, in the manufacturers, especially in the automotive industry, ___ as a business asset, since it allowed them to offer more purchasing options to potential customers.",
+  "o": [
+   "color",
+   "luxury styling",
+   "premium materials",
+   "modern design"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 193,
+  "q": "Fill in the blank: Postwar modernism was markedly different from: materials and technologies, more emotionally engaging language of organic form. This freer interpretation of modernism, which became known as............., more aligned to movements within contemporary fine art.",
+  "o": [
+   "Organic design",
+   "Anthropometric Design",
+   "Italian design",
+   "Good design"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 194,
+  "q": "Fill in the blank: Vespa 150 scooter designed by Corradino D'Ascanio for......, 1955.",
+  "o": [
+   "Turin joinery shop of Apelli and Varesio",
+   "Piaggio",
+   "IBM (International Business Machines)",
+   "General Motors (GM)"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 195,
+  "q": "In 1958, General Motors produced a short documentary, American Look. What was the film intended to honor?",
+  "o": [
+   "American manufacturers",
+   "Stylists of America",
+   "America's wealthy clients",
+   "Collaboration between American designers and manufacturers"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 196,
+  "q": "During the early 1950s, a host of Italian products exemplified contemporary, fashionable look. What products are those?",
+  "o": [
+   "Corradino D'Ascanio's Vespa 125 motor scooter (1951)",
+   "Arcello Nizzoli's Lettera 22 typewriter (1950) 1957)",
+   "None of the answer",
+   "Corradino D'Ascanio's Vespa 125 motor scoot- er (1951) and Arcello Nizzoli's Lettera 22 typewriter (1950) 1957)"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 197,
+  "q": "Fill in the blank: West Germany looked to build a better future once it became politically independent, in 1949. By putting its faith in the transformative power of ..., West Germany eventually became a major exporter of beautifully designed and engineered products that brought about the Wirtschaftswunder-the economic miracle of the mid-1950s.",
+  "o": [
+   "Gute Form",
+   "Good Design",
+   "constructivism",
+   "biomorphism"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 198,
+  "q": "Fill in the blank: The 1951 Festival of Britain, which marked the centenary of the famous Great Exhibition by celebrating national accomplishment in the sciences and arts. An avowed aim of the Festival of Britain is to show a high standard of ................",
+  "o": [
+   "traditional design",
+   "modern machinery",
+   "hand-made products and modern machinery",
+   "industrial design"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 199,
+  "q": "Fill in the blank: In 1960s, plastics democratized avant-garde design, making it so affordable that for the first time in history it became part of the ..........",
+  "o": [
+   "mass market.",
+   "industrial production",
+   "industrial design",
+   "All of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 200,
+  "q": "Vietnamese-French designer Nguyen Manh Khanh, who known as Quasar, developed the first inflatable furniture product line, in 1967. What is the name of this collection?",
+  "o": [
+   "None of the answer",
+   "The Fiction collection,",
+   "The Future Astronaut collection",
+   "The Aerospace collection"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 201,
+  "q": "Fill in the blank: The origins of Pop as a cultural phenomenon can be traced to the formation of the ...............Group in London in 1952, to examine the technical achievements of American industrial production and its by-product, popular consumerist culture.",
+  "o": [
+   "Peace",
+   "Independent",
+   "Democratic",
+   "Fine Arts Academy"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 202,
+  "q": "Fill in the blank: Most of the designs emerging from Italy during the Pop era, which spanned a period of roughly ten years between 1963 and 1973, were highly futuristic, and were directly inspired by the age's cultural fixation on space travel and ..........research.",
+  "o": [
+   "sun",
+   "lunar",
+   "Mars",
+   "Venus"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 203,
+  "q": "What are the roots of Ergonomic design?",
+  "o": [
+   "Social ideas related to health and inclusivity",
+   "A manifestation of the wider return to rationalism in design",
+   "The social ideas related to health and inclusivity, but it was also a manifestation of the wider return to rationalism in design.",
+   "None of the answer"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 204,
+  "q": "In what year did Sony launch the first recorder, or VCR (a videocassette recorder)?",
+  "o": [
+   "1970",
+   "1971",
+   "1972",
+   "1975"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 205,
+  "q": "Which video game by US game developer Atari has opened up a whole new set of design efforts and spawned an industry, will compete with the old entertainment markets for movies and TV?",
+  "o": [
+   "Pong",
+   "Space Invaders",
+   "All of the answer",
+   "None of the answer"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 206,
+  "q": "Fill the blank The shrinking of the world through the increasingly global reach of the media-catalyzed by the launches of CNN and MTV in............. This cross-pollination of ideas contributed to a growing understanding and acceptance of postmodernism throughout the international design community.",
+  "o": [
+   "1970 and 1981",
+   "1980 and 1985",
+   "1980 and 1981",
+   "1960 and 1961"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 207,
+  "q": "Creative Salvage had an anarchic aesthetic and an anti-mainstream agenda. What is the key to Creative Salvage success?",
+  "o": [
+   "The recycling of scrap to form stylish and functional artifacts for the home and office.",
+   "The use of expensive materials to form stylish and functional artifacts for the home and office.",
+   "The use of plastic raw materials to form stylish and functional artifacts for the home and office.",
+   "The emphasis on design to form stylish and func- tional artifacts for the home and office."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 208,
+  "q": "Fill in the blank: As part of the wider postmodern movement, Creative Salvage helped to revolutionize design in much the same way that Punk changed music and fashion. Also, it was significant to the subsequent development of avant-garde design because it helped to break down traditional barriers between ....",
+  "o": [
+   "Art and craft",
+   "Craft and design",
+   "Art, craft, and design",
+   "None of the answer"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 209,
+  "q": "Who launched i-D magazine in 1980?",
+  "o": [
+   "Art director Terry Jones",
+   "Art director of The Face magazine",
+   "Tom Dixon",
+   "Ron Arad"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 210,
+  "q": "When did the digital era had truly begun with the release of the original Apple Macintosh desktop computer, conceived by a youthful Steve Jobs as a $500 product?",
+  "o": [
+   "January 1983",
+   "January 1984",
+   "January 1985",
+   "January 1990"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 211,
+  "q": "Fill in the blank: The icons of the Mac's revolutionary graphical interface-............., and so on-were devised by one of the great unsung design heroes of the computer revolution, Susan Kare.",
+  "o": [
+   "the trashcan",
+   "the bomb",
+   "the smiling monitor",
+   "All of the answer"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 212,
+  "q": "In 1980s, which device began to replace designers' and engineers' centuries-old drafting and modeling with two-dimensional, vector-based drafting systems and three-dimensional solid- and surface-modeling software programs?",
+  "o": [
+   "typewriter",
+   "laptop",
+   "iPad",
+   "personal computer"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 213,
+  "q": "In 1982, who launched a large-format graphic magazine, Emigre, which disseminated the ideas behind this new movement in graphic design to a much wider international audience?",
+  "o": [
+   "Rudy VanderLans",
+   "Zuzana Licko",
+   "None of the answer",
+   "Rudy VanderLans and Zuzana Licko"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 214,
+  "q": "Whose hypertext system allowed different operating systems to run across the Internet, which gave rise to the World Wide Web?",
+  "o": [
+   "Rudy VanderLans",
+   "Zuzana Licko",
+   "None of the answer",
+   "Tim Berners-Lee"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 215,
+  "q": "In 1989, which British computer scientist - created a new computer language-Hypertext Transfer Protocol (HTTP)-that enabled documents to be communicated over the Internet?",
+  "o": [
+   "Rudy VanderLans",
+   "Zuzana Licko",
+   "Tim Berners-Lee",
+   "None of the answer"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 216,
+  "q": "Fill in the blank: In New York, the Smart Design consultancy was starting revolution in the realm of housewares. This extensive line of kitchen tools, which includes numerous easy to-use products, from......to...., was the brainchild of Sam Farber.",
+  "o": [
+   "vegetable peelers - dustpans and brushes",
+   "vegetable peelers - brushes",
+   "vegetable peelers - knife and scissors",
+   "cast iron pot - dustpans and brushes"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 217,
+  "q": "Fill in the blank: During the mid-2000s laser stereolithography, now better known as .......... essentially grew prototypes in layers from vats of liquid photopolymer resin that was cured using ultraviolet beams of light.",
+  "o": [
+   "Wall mural printer",
+   "Digital printer",
+   "Laser printers",
+   "3D printing"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 218,
+  "q": "Who pioneered the \"design botany\" of the 19th century?",
+  "o": [
+   "Christopher Dresser",
+   "Marc Newson",
+   "Bouroullec brothers",
+   "Henry Cole"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 219,
+  "q": "What kind of technique that represented for the first-time designs could be replicated more or less exactly, thereby making them easier and less-time consuming to manufacture?",
+  "o": [
+   "Paddle-and-anvil method",
+   "Simple ingot molds",
+   "Standardization",
+   "Interchangeability"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 220,
+  "q": "What designs could be viewed as an early example of design being used as metaphor, or an authoritative symbol, not only of the emperor's domination but also of the empire's might power?",
+  "o": [
+   "The Roman oil lamps",
+   "The Roman Amphora",
+   "The Roman coins with the image of Caesar",
+   "The Roman Gladius sword"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 221,
+  "q": "What were the groundbreaking inventions designed or refined during the Middle Ages or medieval period that irrevocably changed the course of human history?",
+  "o": [
+   "Water wheel",
+   "Mechanical clock",
+   "Blast furnace",
+   "Both of them"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 222,
+  "q": "The expansion of trade and its ensuing commercial opportunities created an increasingly competitive marketplace in which technological advancement was necessary in order to keep up with growing demand. How can medieval Craftsmen protect their interests?",
+  "o": [
+   "The formation of craft guilds",
+   "Intellectual property",
+   "Law",
+   "Both of them"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 223,
+  "q": "What was the most significant invention to be deigned during the Renaissance that led to the mass production of books, enabling thoughts and ideas to be disseminated widely for the first time in history?",
+  "o": [
+   "Johannes Gutenberg's printing press",
+   "The Remington Typewriter",
+   "The Computer",
+   "Both of them"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 224,
+  "q": "Who was one of the greatest proponents of the Rococo style, who published a book entitled \"The Gentleman and Cabinet Maker's Director\", which was lavishly illustrated with 161 engraved plates showing \"elegant and useful designs of household furniture in the Gothic, Chinese and modern taste\"?",
+  "o": [
+   "Thomas Chippendale",
+   "Jean-Francois Leleu",
+   "Thomas Sheraton",
+   "Robert Adam"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 225,
+  "q": "During the eighteenth century, a well-known Scottish architect developed his own approach to Neoclassic by rejecting the robust neo-Palladianism and promoted a more delicate style that was based on the studies of surviving examples of actual Greek architecture. Who is he?",
+  "o": [
+   "Thomas Chippendale",
+   "Jean-Francois Leleu",
+   "Thomas Sheraton",
+   "Robert Adam"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 226,
+  "q": "By the eighteenth century, what kind of program had become a de rigueur rite of passage that helped to promote the belief that a fundamental understanding of design both past and present was a necessary aspect of a young gentlemen's fully rounded education?",
+  "o": [
+   "Grand Tour",
+   "The British social agenda",
+   "The Marshall plan",
+   "The Paris Exposition"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 227,
+  "q": "Who was one of the great pioneers of industrialized manufacturing understood the commercial necessity of being constantly à la mode and was one of the very first manufacturers to have the cultural wherewithal to employ some of the period's best artists and craftsmen to create designs for industrial production?",
+  "o": [
+   "Sir Samuel Bentham",
+   "Josiah Wedgwood",
+   "Thomas Hope",
+   "Michael Thonet"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 228,
+  "q": "Who took the Biedermeier style's simplification of form and construction to an even greater reductivist level with laminated wood, using thin veneers that were glued together, placed into molds, and then cured into the required form?",
+  "o": [
+   "Robert Adam",
+   "Thomas Sheraton",
+   "William Morris",
+   "Michael Thonet"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 229,
+  "q": "During the 17th and 18th centuries an intellectually led secularism arose, bringing about a new forward-looking, cultural movement. It not only challenged age-old religious dogma but also promoted scientific knowledge and, accordingly industrial progress. What is the name of this movement?",
+  "o": [
+   "Arts and Crafts movement",
+   "The Enlightenment",
+   "Aesthetic movement",
+   "The New art"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 230,
+  "q": "This picture shows an image of the \"Klismos\" chair (designed by Nicolai Abraham) which based on ancient Greek precedents, had an outstanding, almost modern structural simplicity. What style was it designed?",
+  "o": [
+   "Baroque",
+   "Rococo",
+   "Renaissance",
+   "Neo-classicism"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 231,
+  "q": "Which manufacturer demonstrated for the first time that machinery and its logical implementation could unequivocally make designs that were not only better in quality but also capable of being produced on a much larger scale and much more cheaply - a winning outcome not only for the Royal Navy but indeed for any canny manufacturer of goods interest in turning a larger profit?",
+  "o": [
+   "Coalbrookdale",
+   "Wedgwood",
+   "Portsmouth Block Mills",
+   "Danhauser Furniture Factory"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 232,
+  "q": "What laws were adopted in the United States that led to the rapid industrialization of the United States that occurred during the nineteenth century, especially after the Civil War? Check two options.",
+  "o": [
+   "Low wage",
+   "The Patent Act of 1836",
+   "The federal Law which increased import duties",
+   "Public Investment Policy"
+  ],
+  "a": [
+   1,
+   2
+  ]
+ },
+ {
+  "n": 233,
+  "q": "Before being known as the first to standardize the manufacturing process of weapons, what industrial invention did Eli Whitney become famous for?",
+  "o": [
+   "The ingenious cotton gin",
+   "The Spinning jenny",
+   "The Singer machine",
+   "The Typewriter"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 234,
+  "q": "Which class benefited the most from the first industrial revolution whose found prosperity in the growing cities through a mercantile endeavor or civil services, or by being engaged in a profession, such as medicine and law?",
+  "o": [
+   "The Upper Class",
+   "The Middle Class",
+   "The Lower Class",
+   "The Royal Class"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 235,
+  "q": "This picture shows an image of the objects produced and exhibited at the Great Exhibition of all Nations, 1851. This so called \"fancy goods\" were for the most part revivalist wares whose decoration teemed with references to every previous style in history, from Rococo, Baroque, and Neoclassical, to the more unusual Assyrian, Eritrean, and Celtic. What is the name of this style?",
+  "o": [
+   "Mannerist style",
+   "High Victorian style",
+   "Empire style",
+   "Queen Anne revival style"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 236,
+  "q": "Aesthetic movement was a branch of design reform that stemmed from the Gothic revival and the Pre-Raphaelite Brotherhood which was spurred on the idea of \"art for art sake\" rather than \"craft for craft sake\", and also looked further afield for decidedly more exotic inspirations instead of looking for to national vernacular precedents for design archetypes. Which was the country that influenced the most for the Aesthetes and gave the British designers, artist and architects the first taste of a design culture that had evolved along very different lines from those in Europe?",
+  "o": [
+   "China",
+   "Arabic",
+   "Turkey",
+   "Japan"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 237,
+  "q": "Among the Gothic Revival reformers, which of the following promoted a far more fanciful, almost fairy tale-esque interpretation of the Gothic style: his work captured the dreamlike world of the Pre-Raphaelites while also anticipating the work of the Arts and Crafts movement?",
+  "o": [
+   "A. W. N. Pugin",
+   "George Edmund Street",
+   "William Burges",
+   "Emmanuel Viollet-le-Duc"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 238,
+  "q": "Among the Gothic Revival reformers, which of the following was inspired by the plainer early English building of the 12th and 13th centuries that was characterized by the rudimentary and furniture design was less decoratively fussy and more modern looking, with simple, no-nonsense construction?",
+  "o": [
+   "A. W. N. Pugin",
+   "George Edmund Street",
+   "William Burges",
+   "Emmanuel Viollet-le-Duc"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 239,
+  "q": "In the 19th century, what design reform movement sought not only to infuse design with art but also to revitalize the age-old craft traditions, which were by now under severe threat from industrialization and mechanized production? (p.141)",
+  "o": [
+   "Aesthetic movement",
+   "Arts and Crafts movement",
+   "National Romanticism",
+   "The New Art"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 240,
+  "q": "During the late 1870s, which city became the creative crucible of Aesthetic movement?",
+  "o": [
+   "NewYork",
+   "Paris",
+   "London",
+   "Milan"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 241,
+  "q": "In addition to the Japanese influence, what other decorative motifs have been recurred in Aesthetic movement style interiors?",
+  "o": [
+   "Magnolia",
+   "Sea anemones",
+   "Dragon",
+   "Sunflowers and peacock feathers"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 242,
+  "q": "The arts and crafts of Japan were a revelation to European designers and artists, who found them highly refined, both technically and aesthetically, and admired the fact that even the humblest of objects harmoniously balanced from and function. Who was the first Western designer to visit Japan officially in order to study its arts and manufacturing?",
+  "o": [
+   "Christopher Dresser",
+   "William Morris",
+   "Henry Cole",
+   "A. W. N. Pugin"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 243,
+  "q": "Who laid the theoretical foundations for National Romanticism in the sense that the present a continuation of the past as well as a bridge to the future, and the importance of ancestry as well as the need for an identifiable sense of character within a nation's culture?",
+  "o": [
+   "Baruch Spinoza",
+   "John Locke",
+   "Johann Gottfried von Herder",
+   "Voltaire"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 244,
+  "q": "This picture shows an image of the Finnish Pavilion designed by the architect Eliel Saarinen, perhaps Finland's greatest exponent of National Romanticism, who pioneered a style of architecture and design that alluded to his country's ancient Karelian culture. Where the motifs on this building inspired?",
+  "o": [
+   "Viking-revival style",
+   "Dragon motifs",
+   "Nature",
+   "Nordic folk art and vernacular architecture"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 245,
+  "q": "This picture shows an image of the Viking-revival armchair designed by Lars Kinsarvik that revealed a romantic notion of Norway's past with the motif of Dragon. What style was it designed?",
+  "o": [
+   "Classicism",
+   "Neo-Classicism",
+   "Modernism",
+   "National Romanticism"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 246,
+  "q": "What was another name for the second phase of the Arts and Crafts movement in Britain?",
+  "o": [
+   "Aesthetic movement",
+   "The New Art movement",
+   "Modernism",
+   "Post-modernism"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 247,
+  "q": "What was the significant difference between the second phase of the British Arts and Crafts movement and Morris's time?",
+  "o": [
+   "Ornament was integral to the overall form of the design",
+   "Using floral patterns that swirled harmoniously across printed cottons and velvets",
+   "Employed highly stylized floral motifs based on an- cient Celtic patterns",
+   "Harness the power of the machine, rather than to reject it"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 248,
+  "q": "What was the difference between the Arts and Crafts movement in America and Britain?",
+  "o": [
+   "American Arts and Crafts designers focused more on function than decoration",
+   "American Arts and Crafts designers preferred to use strong vertical and horizontal lines and plain",
+   "American Arts and Crafts designers produced work that was more muscular and elemental than that cre- ated by European exponents",
+   "All of the above"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 249,
+  "q": "What was the approach most used by American Arts and Crafts designers in expressing the rustic, unusual style of decoration and the use of simple elemental shapes?",
+  "o": [
+   "Rough-and-ready approach",
+   "Human-centered approach",
+   "Co-design approach",
+   "All of the above"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 250,
+  "q": "This picture shows an image of the side chair designed by Harvey Ellis for Gustav Stickley, c. 1903. What style is this ?",
+  "o": [
+   "Neoclassicism",
+   "Bauhaus",
+   "Arts and Crafts movement in Britain",
+   "Arts and Crafts movement in American"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 251,
+  "q": "This picture shows an image of a highly innovative chair designed by Arthur Heygate Mackmurdo for the guild's dining hall that featured a back splat incorporating an asymmetrical motif of swirling foliage stems. What style was it designed?",
+  "o": [
+   "Arts and Crafts movement in Britain",
+   "Arts and Crafts movement in America",
+   "Aesthetic movement",
+   "Neo-classicism"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 252,
+  "q": "This picture show an image of the first true Art Nouveau building that the interior was groundbreaking in its use of a steel-and-glass roof that bathed its stairwell core in warm, golden light and the writhing, decorative floral motifs in its staircases, which incorporated structural columns and integrated lighting fixtures to dramatic effect. Who is the author of this work?",
+  "o": [
+   "Hector Guimard",
+   "Rene Lalique",
+   "Antonio Gaudi",
+   "Victor Horta"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 253,
+  "q": "This picture shows an image of the Sagrada Familia church, a very famous Art Nouveau building in Barcelona. The architect borrowed motifs from Gothic and Moorish architecture and then transformed them into exotic melting forms that made it looks like a fanciful fairy-tale castle out of sand. Who is the author of this work?",
+  "o": [
+   "Hector Guidmard",
+   "Henry van de Velde",
+   "Frank Lloyd Wright",
+   "Antonio Gaudi"
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 254,
+  "q": "It was a style that looked optimistically to the future rather than nostalgically to the past, using as its primary source of inspiration the visually seductive and tactile forms of the natural world. It was also a truly international style that was adopted comprehensively across all realms of the applied arts: from glassware, furniture, and lighting to jewelry, graphic design, and typography. What is this style?",
+  "o": [
+   "Neo Classicism",
+   "De Stijl",
+   "Art Nouveau",
+   "Organic design"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 255,
+  "q": "This picture shows an image of the Casa Batllo in Barcelona, redesigned by Antonio Gaudi, 1904-06. What style is this? Check one option",
+  "o": [
+   "Art Nouveau",
+   "Neo classicism",
+   "Memphis style",
+   "Pop art"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 256,
+  "q": "What is the history of design?",
+  "o": [
+   "The history of objects and their shapes",
+   "History, culture, aesthetic ideology, interest and be- haviour in the relationship between people and ob- jects are reflected in the history of culture and civiliza- tion from the beginning until the 20th century.",
+   "History of scientific and technical developments, mentality, environment...",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 257,
+  "q": "Driven by the tastes of the youth, manufacturers now began to produce a steady stream of inexpensive, expendable products that suited their customers' more casual lifestyles, focus on the bold patterns and shiny, brightly coloured designs. What kind of style is described above? Check one option.",
+  "o": [
+   "Functionalism.",
+   "Minimalism.",
+   "De Stijl.",
+   "Pop design."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 258,
+  "q": "What are the characteristics of De Stijl movement? Check one option.",
+  "o": [
+   "Considering ornament is a crime.",
+   "A rational new world would emerge from geomet- rically symbolic art.",
+   "Art must be associated with function.",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 259,
+  "q": "Who was established the Staatliches Bauhaus in 1916 by merging the two Weimar art schools into a single interdisciplinary school of craft and design? Check one option.",
+  "o": [
+   "Franks Lloyd Wright.",
+   "Walter Gropius.",
+   "Louis Sullivan.",
+   "Michael Thonet."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 260,
+  "q": "From the mid-1930s onwards, a vast number of modern landmark designs made from plastic, were produced for the US market. What are these products? Check one option.",
+  "o": [
+   "Miniature Baby Brownie Camera.",
+   "Operating desk lamp (Model No. 114).",
+   "Refrigerator Coldspot.",
+   "All of the above."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 261,
+  "q": "What design movement means \"Twentieth Century\", seeking to revitalize Classicism within a modern idiom? Check one option.",
+  "o": [
+   "Futurism",
+   "Novecento",
+   "Rationalism",
+   "Art Deco"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 262,
+  "q": "In 1955, a highly influential book on the subject \"Designing for People\", which introduced \"Joe and Josephine\", the two diagrammatic characters based on the concept of the \"average Joe\". Who is the author of the book? Check one option.",
+  "o": [
+   "Henry Dreyfuss",
+   "Peter Behrens",
+   "Robert Bosch",
+   "Adolf Loos"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 263,
+  "q": "During the First Industrial Revolution, what was one of the most profound effects of these early mechanized looms? Check one option.",
+  "o": [
+   "The change in working patterns, with workers, in- stead of individually labouring at home.",
+   "Increase labour productivity.",
+   "Increase the number of products.",
+   "Reduce the cost of products."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 264,
+  "q": "Which of the following designers epitomized the French Art Nouveau style better than any other who created cast-iron entrances to the Paris Metro, designed for the Compagnie du Metropolitan in 1898, that brought him widespread acclaim? Check one option",
+  "o": [
+   "Hector Guidmard",
+   "Emile-Jacques Ruhlmann",
+   "Piere Chareau",
+   "Rene Lalique"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 265,
+  "q": "What method of production has been used to make the most beautiful prehistoric ceramics come from Ban Chiang area in north-eastern Thailand?",
+  "o": [
+   "Paddle and anvil.",
+   "Turntable.",
+   "Molds made of bamboo.",
+   "Plaster molds."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 266,
+  "q": "In ancient Rome, the practice of featuring portraits on coins was popularized under: ...",
+  "o": [
+   "Julius Caesar to promote trade.",
+   "Augustus Caesar to display wealth.",
+   "Julius Caesar for propaganda value.",
+   "Nero to fund his artistic endeavors."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 267,
+  "q": "In the ___ century, the improved water wheel allowed water power to be harnessed into energy to mill flour, saw wood, and cleanse woolen cloth of impurities.",
+  "o": [
+   "9th",
+   "10th",
+   "7th",
+   "8th"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 268,
+  "q": "What was the main function of the improved water wheel during the Middle Ages?",
+  "o": [
+   "To provide irrigation for agriculture",
+   "To mill flour, saw wood, and cleanse wool",
+   "To generate electrical power",
+   "To drive textile machinery"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 269,
+  "q": "What are the enlightenments?",
+  "o": [
+   "The age of reason",
+   "A cultural movement of intellectuals in 16th century in Europe",
+   "Mobilize the power of reason to reform society and advance knowledge",
+   "Challenged age-old religious dogma and promoted scientific knowledge, industrial progress."
+  ],
+  "a": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "n": 270,
+  "q": "Which social class particularly benefited from the Industrial Revolution? Check one option.",
+  "o": [
+   "The lower class",
+   "The middle class",
+   "The aristocracy",
+   "The peasantry"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 271,
+  "q": "Who was Henry Cole and what was his contribution to the field of industrial design? Check one option.",
+  "o": [
+   "A manufacturer who resisted design changes",
+   "A politician who promoted industrial interests",
+   "An industrial designer who put theory into practice",
+   "A social reformer who opposed industrialization"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 272,
+  "q": "What principle was fundamental to William Morris's practice of design?",
+  "o": [
+   "Mechanization and industrial production",
+   "The idea of fellowship and sharing of interests among people",
+   "Minimalism and simplicity",
+   "Gothic Revival architecture"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 273,
+  "q": "Which statement is correct?",
+  "o": [
+   "The aesthetic movement appeared before the arts and crafts movement.",
+   "The aesthetic movement appeared same time the arts and crafts movement",
+   "The aesthetic movement appeared after the arts and crafts movement",
+   "All is incorrect"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 274,
+  "q": "What was the outcome of the Dresden Exhibition for the German Arts and Crafts movement?",
+  "o": [
+   "It led to the discontinuation of the movement",
+   "It showcased a shift towards functionality in design over artistic expressiveness",
+   "It focused on reintroducing historical art styles",
+   "It emphasized the need for more ornamental arts education"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 275,
+  "q": "Which designer's work at the 1925 Paris exhibition epitomized the luxurious and decorative nature of Art Deco?",
+  "o": [
+   "Le Corbusier",
+   "Emile-Jacques Ruhlmann",
+   "Marcel Breuer",
+   "Walter Gropius"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 276,
+  "q": "Fill in the blank: The success of Organic Design, meanwhile, prompted the rise of........., which, rather than attempting to capture the abstracted essence of natural forms, distorted them for purely decorative purposes.",
+  "o": [
+   "constructivism",
+   "biomorphism",
+   "theory of speed",
+   "rationalism"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 277,
+  "q": "What is the meaning of the word \"Pop\" in the name of Pop Art style?",
+  "o": [
+   "Modern and trendy.",
+   "Nostalgia.",
+   "Traditional.",
+   "Popular (designed for a mass audience)."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 278,
+  "q": "In the late of 1960s and 1970s, many designers looked to the future optimistically and created products for an age in which everything would be shiny, clean, and bright; the visions they conjured offered a much-needed respite from the Vietnam War and other earthbound troubles. What kind of design movement is mentioned above?",
+  "o": [
+   "Plastic age.",
+   "Design goes pop.",
+   "Space-Age visions",
+   "Postmodernism."
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 279,
+  "q": "Where did Thomas Edison establish his \"invention factory\"? Check one option.",
+  "o": [
+   "Menlo Park, New Jersey",
+   "Detroit, Michigan",
+   "Philadelphia, Pennsylvania",
+   "Chicago, Illinois"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 280,
+  "q": "What were a number of other military designs first appeared during World War I?",
+  "o": [
+   "chemical weapons such as mustard gas, biplanes used for bombing",
+   "aerial reconnaissance, submarines",
+   "tanks",
+   "All of the answers."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 281,
+  "q": "What were the design trends with playful design languages attract optimism in the early 1980s? Check one option.",
+  "o": [
+   "Art Deco",
+   "Memphis",
+   "Art Nouveau",
+   "Pop Art."
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 282,
+  "q": "Which artistic group was founded in the Dutch city of Leiden in 1917? Check one option.",
+  "o": [
+   "The Bauhaus",
+   "De Stijl",
+   "Constructivism",
+   "The Arts and Crafts Movement"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 283,
+  "q": "In ancient China, the ___ plow, crossbow, propeller, and magnetic compass were invented.",
+  "o": [
+   "bronze",
+   "iron",
+   "silver",
+   "steel"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 284,
+  "q": "What immutable principles were laid down by the British artist William Hogarth in his book The Analysis of Beauty (published in 1753)? Check all that apply",
+  "o": [
+   "simplicity",
+   "harmony",
+   "nature",
+   "proportion",
+   "fitness"
+  ],
+  "a": [
+   0,
+   3,
+   4
+  ]
+ },
+ {
+  "n": 285,
+  "q": "Which country's designers have thoroughly applied the streamlining form less for functional reasons and more to make household products look sleeker and thereby more tempting to the customer?",
+  "o": [
+   "England.",
+   "Germany.",
+   "France.",
+   "America."
+  ],
+  "a": [
+   3
+  ]
+ },
+ {
+  "n": 286,
+  "q": "How many ages in the history of development of human beings in prehistoric periods?",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 287,
+  "q": "What did Augustus Welby Northmore Pugin (A.W.N. Pugin) design in Westminster, London?",
+  "o": [
+   "Buckingham Palace",
+   "Westminster Abbey",
+   "The interiors of Westminster Palace",
+   "The Tower of London"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 288,
+  "q": "Which event in 1925 helped solidify the prominence of Art Deco? Check one option.",
+  "o": [
+   "Exposition Universelle",
+   "International Hygiene Exhibition",
+   "Exposition Internationale des Arts Décoratifs et In- dustriels Modernes",
+   "Weissenhof Housing Exhibition"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 289,
+  "q": "Who were the founders of Britain's first important Arts and Crafts group, the Century Guild of...",
+  "o": [
+   "William Morris and Charles Voysey",
+   "Arthur Heygate Mackmurdo and Selwyn Image",
+   "Eliel Saarinen and Charles Rennie Mackintosh",
+   "Elias Lönnot and Holm Hansen Munthe"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 290,
+  "q": "How did the designs in the Art Joumal Illustrated Catalogue typically appear?",
+  "o": [
+   "Minimalist and simple",
+   "Heavily decorated and overly ornate.",
+   "Modern and abstract",
+   "Unadorned and functional"
+  ],
+  "a": [
+   1
+  ]
+ },
+ {
+  "n": 291,
+  "q": "What institution did the Constructivists establish as a state-sponsored school of design?",
+  "o": [
+   "VKhUTEMAS",
+   "Bauhaus",
+   "Svomas",
+   "Free State Art Studios"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 292,
+  "q": "Which avant-garde building, designed by Le Corbusier, reflected modernism's obsession with hygiene? Check one option.",
+  "o": [
+   "Pavillon de l'Esprit Nouveau",
+   "Pavillon du Collectionneur",
+   "Maison de Verre",
+   "Citta Nuova"
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 294,
+  "q": "Who was a great early reformer in design practice and one of the first industrial designers?",
+  "o": [
+   "William Morris",
+   "Charles Rennie Mackintosh",
+   "Henry Cole",
+   "Christopher Dresser"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 295,
+  "q": "Which style does this design belong to?",
+  "o": [
+   "Art and Crafl",
+   "Modern Art",
+   "Art Nouveau",
+   "Aesthetic"
+  ],
+  "a": [
+   2
+  ]
+ },
+ {
+  "n": 296,
+  "q": "In ancient societies, the design of tools and implements was primarily influenced by:.. Check one option.",
+  "o": [
+   "Functional requirements and raw material availabil- ity.",
+   "Artistic trends of the era.",
+   "The personal preference of the ruling class.",
+   "Religious and ceremonial needs."
+  ],
+  "a": [
+   0
+  ]
+ },
+ {
+  "n": 297,
+  "q": "Who became Renaissance men? (Check all that apply).",
+  "o": [
+   "Leonardo di Caprio",
+   "Johann Rupert",
+   "Benvenuto Cellini",
+   "Leonardo da Vinci",
+   "Johannes Gutenberg"
+  ],
+  "a": [
+   2,
+   3,
+   4
+  ]
+ }
+]
