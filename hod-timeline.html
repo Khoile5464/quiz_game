@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HOD102 Timeline</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="css/hod-timeline.css?v=5">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html">HOD102<small>Lịch sử thiết kế</small></a>
+  <a class="pill" href="study-guide-hod102.html">Bảng tóm tắt</a>
+  <button class="pill" id="themeBtn" type="button">Chế độ tối</button>
+  <a class="pill solid" href="index.html" id="topQuiz">Về quiz</a>
+</div></header>
+<nav class="rail" aria-label="Đường thời gian"><div class="rail-in"><div class="rail-scroll" id="rail" role="tablist"></div></div></nav>
+<main><div class="stage" id="stage" aria-live="polite"></div></main>
+<p class="foot">Ảnh và mô tả tác phẩm lấy từ Wikipedia và Wikimedia Commons; mỗi tác phẩm có liên kết về trang nguồn và giấy phép. Cần mạng để hiện ảnh. Phím mũi tên trái, phải để đổi mốc.</p>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="dName">
+  <div class="dh"><div><h3 id="dName"></h3><div class="r" id="dRole"></div></div><button class="x" id="dClose" type="button" aria-label="Đóng">&times;</button></div>
+  <div class="db" id="dBody"></div>
+  <div class="df"><button class="pill" id="dPrev" type="button">Người trước</button><button class="pill" id="dNext" type="button">Người sau</button></div>
+</aside>
+<div class="zoom" id="zoom" role="presentation"></div>
+<script src="js/hod/timeline-data.js?v=5"></script>
+<script src="js/hod/timeline.js?v=5"></script>
+</body>
+</html>

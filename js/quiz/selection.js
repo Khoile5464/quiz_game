@@ -87,6 +87,8 @@ function renderScope(){
   $("giaideSub").textContent = g ? `câu ${g.i + 1}/${g.ids.length} · ${scopeLabel(g.sc)}` : `${n} câu · ${(subject === "ipr" || subject === "hod") ? "kèm bản dịch tiếng Việt" : "kèm trích Study Guide"}`;
   $("giaideBtn").disabled = !g && !n;
   $("storyBtn").classList.toggle("hidden", subject !== "122");
+  $("hodSumBtn").classList.toggle("hidden", subject !== "hod");
+  $("hodTlBtn").classList.toggle("hidden", subject !== "hod");
   $("giaideReset").classList.toggle("hidden", !g);
   const qids = new Set(Q.map(q => q.id)); D.onsai.ids = D.onsai.ids.filter(id => qids.has(id)); // bỏ câu đã bị xoá khỏi ngân hàng đề
   const o = onsaiLeft(), on = D.onsai.ids.length; // kho câu sai không theo phạm vi: hiện khi có câu sai từ Giải đề
