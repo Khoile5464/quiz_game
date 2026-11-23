@@ -22,103 +22,132 @@ mark{background:var(--hl);color:inherit;padding:0 3px;border-radius:4px}
 ul{margin:6px 0;padding-left:20px}li{margin:3px 0}
 .tip{border:2px dashed var(--pink);background:var(--card);border-radius:10px;padding:8px 12px;margin:10px 0}
 a{color:var(--ink2)}
-@media print{body{background:#fff;color:#000}h2{background:#ddd}}
+:root[data-theme="dark"]{--bg:#150f2c;--card:#241a52;--ink:#f1e8ff;--ink2:#b9a4e6;--line:#3b2d78;--pink:#ff3fa4;--lav:#8f5cff;--lemon:#ffcf5c;--hl:#6b4d00}
+:root[data-theme="dark"] h2{color:#fff;background:#6a3fd6}
+:root[data-theme="dark"] .bar button[aria-pressed="true"]{background:#c4adff;border-color:#c4adff;color:#1d0f3a}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:8px;justify-content:flex-end;align-items:center;padding:10px 0;background:var(--bg)}
+.bar a{margin-right:auto}
+.bar button{font:inherit;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.bar button:hover{border-color:var(--ink2)}
+.bar button[aria-pressed="true"]{background:var(--lav);color:#2a1448;border-color:var(--lav)}
+@media print{.bar{display:none}body{background:#fff;color:#000}h2{background:#ddd}}
 </style>
 </head>
 <body>
 <main>
-<p><a href="index.html">← Về Thành Quiz Game</a></p>
-<h1>🎨 HOD102 · Lịch sử thiết kế — tóm tắt 1 trang</h1>
-<p class="sub">Tóm tắt theo nội dung bộ câu hỏi trong app (không phải toàn bộ giáo trình). Học bảng này trước, rồi làm quiz từng chương; câu nào sai thì đọc 💡.</p>
+<div class="bar"><a href="index.html" data-en="← Back to Thành Quiz Game">← Về Thành Quiz Game</a><button type="button" id="langVi" aria-pressed="true">Tiếng Việt</button><button type="button" id="langEn" aria-pressed="false">English</button><button type="button" id="themeBtn">Chế độ tối</button></div>
+<h1 data-en="🎨 HOD102 · History of Design: one-page summary">🎨 HOD102 · Lịch sử thiết kế — tóm tắt 1 trang</h1>
+<p class="sub" data-en="Summary of the content of the question bank in the app (not the whole textbook). Study these tables first, then take the quiz chapter by chapter; when you miss a question, read its 💡 explanation.">Tóm tắt theo nội dung bộ câu hỏi trong app (không phải toàn bộ giáo trình). Học bảng này trước, rồi làm quiz từng chương; câu nào sai thì đọc 💡.</p>
 
-<h2>1 · Mốc thời gian (nhớ theo thứ tự)</h2>
+<h2 data-en="1 · Timeline (remember the order)">1 · Mốc thời gian (nhớ theo thứ tự)</h2>
 <div class="card"><table>
-<tr><th>Thời kỳ</th><th>Mốc cần nhớ</th></tr>
-<tr><td>Cổ đại</td><td>Bánh xe gốm (Mesopotamia, 6000–4000 TCN) · gạch bùn (Jericho) · khuôn đúc (La Mã, <mark>standardization</mark> ở Trung Quốc & La Mã) · nhà Tần: vũ khí chuẩn hóa, thay thế lẫn nhau; tượng đất nung đúc khuôn tay, thân · tiền xu in Caesar = tuyên truyền</td></tr>
-<tr><td>Trung cổ</td><td>Bánh xe nước cải tiến (thế kỷ 7) · đồng hồ cát (8) · lò cao (12) · phường hội (craft guilds) bảo vệ thợ thủ công</td></tr>
-<tr><td>Phục hưng</td><td>“Disegno” → <mark>design</mark> · Leonardo da Vinci = “Renaissance man” · máy in Gutenberg (sách đầu tiên: Thánh vịnh Latin) · Mannerism (Cellini)</td></tr>
-<tr><td>1750–1830</td><td>Khai sáng (lý trí) · <mark>Neoclassicism</mark> (Georgian/Regency – Anh; Empire – Pháp; Federal – Mỹ) · Rococo (Chippendale) · Robert Adam: “total design look”</td></tr>
-<tr><td>1851</td><td>Đại Triển lãm, Crystal Palace (Paxton; gang + kính); tổ chức: Henry Cole; cổng: Coalbrookdale; hàng trưng bày = <mark>High Victorian</mark> (trang trí nặng)</td></tr>
-<tr><td>1861–1900</td><td>Morris & Co (1861) · Gothic Revival (Pugin) · Aesthetic (London, cuối 1870s) · Arts & Crafts · Art Nouveau (1890s) · Edison: bóng đèn 1879, Menlo Park · Benz: ô tô đầu tiên</td></tr>
-<tr><td>1900–1914</td><td>Wright bay 1903 · Dresden 1906 (chuyển sang chức năng) · Werkbund 1907 · AEG + Behrens · Ford: dây chuyền 1913 (12,5 giờ → 93 phút) · Futurism (1909) · Sant’Elia 1914</td></tr>
-<tr><td>1917–1939</td><td>De Stijl (Leiden 1917) · Constructivism (Nga) · VKhUTEMAS 1920 · Bauhaus (Gropius, Weimar) · NBC 1926 · phim nói 1927 · Barcelona Pavilion 1929 · triển lãm Paris 1925 (Art Deco) · streamlining = Machine Age (Mỹ)</td></tr>
-<tr><td>1945–1960</td><td>Good Design · Gute Form (Tây Đức) · Organic Design (Eames House 1949 = CSH No. 8; Saarinen TWA) · Italian Line (Vespa 1951, Lettera 22) · Festival of Britain 1951 · Independent Group 1952 · “Designing for People” 1955 (Dreyfuss) · Nader 1959</td></tr>
-<tr><td>1960–1980</td><td>Pop (1960s, nhựa ABS/polypropylene) · Space-Age · Quasar: nội thất bơm hơi “Aerospace” 1967 · Hippie 1967 · khủng hoảng dầu 1973 · Motorola 1973 · Punk 1974 · VCR Sony 1971 · Humanscale 1974 (ergonomics)</td></tr>
-<tr><td>1980–nay</td><td>CNN 1980, MTV 1981 · Memphis 1981 (Sottsass) · Creative Salvage · i-D 1980 · Emigre 1982 · Mac 1/1984 (Susan Kare) · HTTP/Web 1989 (Berners-Lee) · 3D printing 2000s · Cradle to Cradle 2002</td></tr>
+<tr><th data-en="Period">Thời kỳ</th><th data-en="Key points">Mốc cần nhớ</th></tr>
+<tr><td data-en="Ancient times">Cổ đại</td><td data-en="Potter&#x27;s wheel (Mesopotamia, 6000-4000 BC) · mud brick (Jericho) · casting molds (Rome; &lt;mark&gt;standardization&lt;/mark&gt; in China and Rome) · Qin dynasty: standardized weapons with interchangeable parts; terracotta warriors with molded arms and bodies · coins with Caesar&#x27;s portrait = propaganda">Bánh xe gốm (Mesopotamia, 6000–4000 TCN) · gạch bùn (Jericho) · khuôn đúc (La Mã, <mark>standardization</mark> ở Trung Quốc & La Mã) · nhà Tần: vũ khí chuẩn hóa, thay thế lẫn nhau; tượng đất nung đúc khuôn tay, thân · tiền xu in Caesar = tuyên truyền</td></tr>
+<tr><td data-en="Middle Ages">Trung cổ</td><td data-en="Improved water wheel (7th c.) · hourglass (8th) · blast furnace (12th) · craft guilds protected artisans&#x27; interests">Bánh xe nước cải tiến (thế kỷ 7) · đồng hồ cát (8) · lò cao (12) · phường hội (craft guilds) bảo vệ thợ thủ công</td></tr>
+<tr><td data-en="Renaissance">Phục hưng</td><td data-en="“Disegno” → &lt;mark&gt;design&lt;/mark&gt; · Leonardo da Vinci = “Renaissance man” · Gutenberg&#x27;s printing press (first work printed: Latin Psalms) · Mannerism (Cellini)">“Disegno” → <mark>design</mark> · Leonardo da Vinci = “Renaissance man” · máy in Gutenberg (sách đầu tiên: Thánh vịnh Latin) · Mannerism (Cellini)</td></tr>
+<tr><td data-en="1750-1830">1750–1830</td><td data-en="Enlightenment (reason) · &lt;mark&gt;Neoclassicism&lt;/mark&gt; (Georgian/Regency in Britain; Empire in France; Federal in the US) · Rococo (Chippendale) · Robert Adam: “total design look”">Khai sáng (lý trí) · <mark>Neoclassicism</mark> (Georgian/Regency – Anh; Empire – Pháp; Federal – Mỹ) · Rococo (Chippendale) · Robert Adam: “total design look”</td></tr>
+<tr><td data-en="1851">1851</td><td data-en="Great Exhibition, Crystal Palace (Paxton; cast iron + glass); organizer: Henry Cole; entrance gates: Coalbrookdale; exhibits = &lt;mark&gt;High Victorian&lt;/mark&gt; (heavy ornament)">Đại Triển lãm, Crystal Palace (Paxton; gang + kính); tổ chức: Henry Cole; cổng: Coalbrookdale; hàng trưng bày = <mark>High Victorian</mark> (trang trí nặng)</td></tr>
+<tr><td data-en="1861-1900">1861–1900</td><td data-en="Morris &amp; Co (1861) · Gothic Revival (Pugin) · Aesthetic movement (London, late 1870s) · Arts &amp; Crafts · Art Nouveau (1890s) · Edison: light bulb 1879, Menlo Park · Benz: first automobile">Morris & Co (1861) · Gothic Revival (Pugin) · Aesthetic (London, cuối 1870s) · Arts & Crafts · Art Nouveau (1890s) · Edison: bóng đèn 1879, Menlo Park · Benz: ô tô đầu tiên</td></tr>
+<tr><td data-en="1900-1914">1900–1914</td><td data-en="Wright brothers fly 1903 · Dresden 1906 (shift to function) · Werkbund 1907 · AEG + Behrens · Ford: assembly line 1913 (12.5 hours → 93 minutes) · Futurism (1909) · Sant&#x27;Elia 1914">Wright bay 1903 · Dresden 1906 (chuyển sang chức năng) · Werkbund 1907 · AEG + Behrens · Ford: dây chuyền 1913 (12,5 giờ → 93 phút) · Futurism (1909) · Sant’Elia 1914</td></tr>
+<tr><td data-en="1917-1939">1917–1939</td><td data-en="De Stijl (Leiden 1917) · Constructivism (Russia) · VKhUTEMAS 1920 · Bauhaus (Gropius, Weimar) · NBC 1926 · talkies 1927 · Barcelona Pavilion 1929 · Paris exhibition 1925 (Art Deco) · streamlining = Machine Age (US)">De Stijl (Leiden 1917) · Constructivism (Nga) · VKhUTEMAS 1920 · Bauhaus (Gropius, Weimar) · NBC 1926 · phim nói 1927 · Barcelona Pavilion 1929 · triển lãm Paris 1925 (Art Deco) · streamlining = Machine Age (Mỹ)</td></tr>
+<tr><td data-en="1945-1960">1945–1960</td><td data-en="Good Design · Gute Form (West Germany) · Organic Design (Eames House 1949 = CSH No. 8; Saarinen&#x27;s TWA) · Italian Line (Vespa 1951, Lettera 22) · Festival of Britain 1951 · Independent Group 1952 · “Designing for People” 1955 (Dreyfuss) · Nader 1959">Good Design · Gute Form (Tây Đức) · Organic Design (Eames House 1949 = CSH No. 8; Saarinen TWA) · Italian Line (Vespa 1951, Lettera 22) · Festival of Britain 1951 · Independent Group 1952 · “Designing for People” 1955 (Dreyfuss) · Nader 1959</td></tr>
+<tr><td data-en="1960-1980">1960–1980</td><td data-en="Pop (1960s, ABS/polypropylene plastics) · Space-Age · Quasar: inflatable furniture “Aerospace” 1967 · Hippie 1967 · oil crisis 1973 · Motorola 1973 · Punk 1974 · Sony VCR 1971 · Humanscale 1974 (ergonomics)">Pop (1960s, nhựa ABS/polypropylene) · Space-Age · Quasar: nội thất bơm hơi “Aerospace” 1967 · Hippie 1967 · khủng hoảng dầu 1973 · Motorola 1973 · Punk 1974 · VCR Sony 1971 · Humanscale 1974 (ergonomics)</td></tr>
+<tr><td data-en="1980-present">1980–nay</td><td data-en="CNN 1980, MTV 1981 · Memphis 1981 (Sottsass) · Creative Salvage · i-D 1980 · Emigre 1982 · Mac Jan 1984 (Susan Kare) · HTTP/Web 1989 (Berners-Lee) · 3D printing 2000s · Cradle to Cradle 2002">CNN 1980, MTV 1981 · Memphis 1981 (Sottsass) · Creative Salvage · i-D 1980 · Emigre 1982 · Mac 1/1984 (Susan Kare) · HTTP/Web 1989 (Berners-Lee) · 3D printing 2000s · Cradle to Cradle 2002</td></tr>
 </table></div>
 
-<h2>2 · Bảng phong cách</h2>
+<h2 data-en="2 · Style table">2 · Bảng phong cách</h2>
 <div class="card"><table>
-<tr><th>Phong cách</th><th>Ở đâu / khi nào</th><th>Đặc điểm</th><th>Người / ví dụ</th></tr>
-<tr><td>Neoclassicism</td><td>1750–1830</td><td>Nhìn về Hy Lạp – La Mã; duyên dáng, tỉ lệ cổ điển</td><td>Adam, Klismos, Phòng Vàng Versailles</td></tr>
-<tr><td>Rococo</td><td>Thế kỷ 18</td><td>Duyên dáng, tinh tế, nữ tính, xa hoa</td><td>Chippendale (“Director”)</td></tr>
-<tr><td>Biedermeier</td><td>Đức/Áo, đầu 19</td><td>Giản dị, bỏ trang trí thừa</td><td>Thonet ghế số 14 (gỗ uốn hơi nước)</td></tr>
-<tr><td>High Victorian</td><td>Anh, ~1851</td><td>Trang trí nặng, phục cổ đủ kiểu</td><td>Hàng “fancy goods”, Art Journal Catalogue</td></tr>
-<tr><td>Gothic Revival</td><td>Anh, 19</td><td>Kiến trúc Gothic như biểu hiện đức tin</td><td>Pugin (Westminster), Street (Early English)</td></tr>
-<tr><td>Aesthetic</td><td>London, 1870s</td><td>“Art for art’s sake”; ảnh hưởng <mark>Nhật</mark>; hoa hướng dương, lông công</td><td>Godwin, Dresser</td></tr>
-<tr><td>Arts & Crafts</td><td>Anh 1860s → Mỹ</td><td>Hồi sinh thủ công, chống công nghiệp hóa; giai đoạn 2 (New Art) chấp nhận máy móc; Mỹ: mộc mạc, chức năng</td><td>Morris, Webb, Mackmurdo (Century Guild), Stickley</td></tr>
-<tr><td>Art Nouveau (“New Art”)</td><td>Pháp/Bỉ 1890s; Jugendstil – Đức; Secession – Áo; Modernisme – Tây Ban Nha; Liberty – Ý</td><td>Cảm hứng thiên nhiên, đường cong; hiện đại đầu tiên; giống Rococo</td><td>Guimard (Métro), Horta (Hôtel Tassel), Mucha, Lalique, Gaudí, Wagner</td></tr>
-<tr><td>National Romanticism</td><td>Bắc Âu</td><td>Bản sắc dân tộc, dân gian; lý thuyết: Herder</td><td>Eliel Saarinen (Phần Lan), Kinsarvik (Na Uy)</td></tr>
-<tr><td>Futurism</td><td>Ý, 1909–</td><td>Tốc độ, máy móc, hình khối lập thể phân mảnh; phong trào cấp tiến đầu tiên</td><td>Depero, Sant’Elia</td></tr>
-<tr><td>Novecento</td><td>Ý, 1920s</td><td>“Thế kỷ 20”; làm mới Cổ điển</td><td>—</td></tr>
-<tr><td>De Stijl</td><td>Hà Lan, 1917</td><td>Đường thẳng, màu cơ bản, thanh lọc hình thức; giống Bauhaus</td><td>Mondrian, Rietveld (ghế Red-Blue)</td></tr>
-<tr><td>Constructivism</td><td>Nga, 1910s–20s</td><td>Không tưởng xã hội; photomontage; từ Cubism + Futurism</td><td>Rodchenko (“Knigi”), VKhUTEMAS</td></tr>
-<tr><td>Bauhaus</td><td>Weimar 1919 → Dessau</td><td>Cải cách giáo dục thiết kế; hiện đại hóa theo hướng công nghiệp</td><td>Gropius, Breuer (Wassily, thép ống + da), Stölzl (dệt), Mies (Barcelona)</td></tr>
-<tr><td>Art Deco</td><td>Paris 1925</td><td>“Bắt mắt” hơn chức năng; vay Ai Cập, châu Phi, Cubism, Futurism</td><td>Ruhlmann</td></tr>
-<tr><td>Streamlining</td><td>Mỹ, 1930s</td><td>Dáng khí động; Machine Age; làm đồ gia dụng “mượt” để dễ bán</td><td>Loewy, Teague, Dreyfuss</td></tr>
-<tr><td>Good Design / Gute Form</td><td>Scandinavia, Anh, Tây Đức; 1950s</td><td>Hình khối thuần túy, chức năng thực tế, vật liệu phù hợp, ít màu, chất lượng cao, đáng đồng tiền</td><td>Quistgaard (xô đá), Braun (Rams, SK4)</td></tr>
-<tr><td>Organic Design</td><td>Mỹ hậu chiến</td><td>Hình khối hữu cơ, gần mỹ thuật; sinh ra biomorphism (bóp méo để trang trí)</td><td>Eames, Saarinen (TWA)</td></tr>
-<tr><td>Italian Line</td><td>Ý, 1950s</td><td>Kiểu dáng hơn công nghệ; “eye appeal”</td><td>Vespa (D’Ascanio, Piaggio), Lettera 22 (Nizzoli)</td></tr>
-<tr><td>Pop design</td><td>1960s, 1963–73</td><td>Rẻ, dùng một lần, màu rực, nhựa; sống “du mục” của giới trẻ; Pop = Popular</td><td>Independent Group (1952), Quasar</td></tr>
-<tr><td>Space-Age</td><td>Cuối 1960s–70s</td><td>Bóng, sạch, sáng; mê du hành vũ trụ (lunar)</td><td>Thiết kế Ý thời Pop</td></tr>
-<tr><td>Ergonomics</td><td>Từ nhân trắc học 1950s → cuối 1970s</td><td>Sức khỏe, hòa nhập, duy lý, dữ liệu; hay dành cho môi trường làm việc</td><td>Dreyfuss (Joe & Josephine, Humanscale)</td></tr>
-<tr><td>Memphis / Postmodern</td><td>Milan, 1981</td><td>Vui nhộn, lạc quan, màu & hình táo bạo; cảm hứng <mark>ký hiệu học</mark>; pha kitsch 1950s + Art Deco + Pop</td><td>Sottsass</td></tr>
-<tr><td>Creative Salvage</td><td>Đầu 1980s</td><td>Tái chế phế liệu thành đồ đẹp, dùng được; phá ranh giới nghệ thuật – thủ công – thiết kế (tinh thần Punk)</td><td>Brazier-Jones (ghế Lyre)</td></tr>
-<tr><td>Biomimicry</td><td>Hiện nay</td><td>Giải pháp cho vấn đề sinh thái (nước, công trình giữ carbon)</td><td>—</td></tr>
+<tr><th data-en="Style">Phong cách</th><th data-en="Where / when">Ở đâu / khi nào</th><th data-en="Characteristics">Đặc điểm</th><th data-en="People / examples">Người / ví dụ</th></tr>
+<tr><td data-en="Neoclassicism">Neoclassicism</td><td data-en="1750-1830">1750–1830</td><td data-en="Looks to Greece and Rome; graceful, classical proportions">Nhìn về Hy Lạp – La Mã; duyên dáng, tỉ lệ cổ điển</td><td data-en="Adam, Klismos, Gold Room at Versailles">Adam, Klismos, Phòng Vàng Versailles</td></tr>
+<tr><td data-en="Rococo">Rococo</td><td data-en="18th century">Thế kỷ 18</td><td data-en="Graceful, refined, feminine, opulent">Duyên dáng, tinh tế, nữ tính, xa hoa</td><td data-en="Chippendale (“Director”)">Chippendale (“Director”)</td></tr>
+<tr><td data-en="Biedermeier">Biedermeier</td><td data-en="Germany/Austria, early 19th c.">Đức/Áo, đầu 19</td><td data-en="Plain, no superfluous ornament">Giản dị, bỏ trang trí thừa</td><td data-en="Thonet chair No. 14 (steam-bent wood)">Thonet ghế số 14 (gỗ uốn hơi nước)</td></tr>
+<tr><td data-en="High Victorian">High Victorian</td><td data-en="Britain, ~1851">Anh, ~1851</td><td data-en="Heavy ornament, revival styles of every kind">Trang trí nặng, phục cổ đủ kiểu</td><td data-en="“Fancy goods”, Art Journal Catalogue">Hàng “fancy goods”, Art Journal Catalogue</td></tr>
+<tr><td data-en="Gothic Revival">Gothic Revival</td><td data-en="Britain, 19th c.">Anh, 19</td><td data-en="Gothic architecture as an expression of faith">Kiến trúc Gothic như biểu hiện đức tin</td><td data-en="Pugin (Westminster), Street (Early English)">Pugin (Westminster), Street (Early English)</td></tr>
+<tr><td data-en="Aesthetic">Aesthetic</td><td data-en="London, 1870s">London, 1870s</td><td data-en="“Art for art&#x27;s sake”; &lt;mark&gt;Japanese&lt;/mark&gt; influence; sunflowers, peacock feathers">“Art for art’s sake”; ảnh hưởng <mark>Nhật</mark>; hoa hướng dương, lông công</td><td data-en="Godwin, Dresser">Godwin, Dresser</td></tr>
+<tr><td data-en="Arts &amp; Crafts">Arts & Crafts</td><td data-en="Britain 1860s → US">Anh 1860s → Mỹ</td><td data-en="Revives handcraft, opposes industrialization; phase 2 (New Art) accepts machines; American version: rustic, functional">Hồi sinh thủ công, chống công nghiệp hóa; giai đoạn 2 (New Art) chấp nhận máy móc; Mỹ: mộc mạc, chức năng</td><td data-en="Morris, Webb, Mackmurdo (Century Guild), Stickley">Morris, Webb, Mackmurdo (Century Guild), Stickley</td></tr>
+<tr><td data-en="Art Nouveau (“New Art”)">Art Nouveau (“New Art”)</td><td data-en="France/Belgium 1890s; Jugendstil: Germany; Secession: Austria; Modernisme: Spain; Liberty: Italy">Pháp/Bỉ 1890s; Jugendstil – Đức; Secession – Áo; Modernisme – Tây Ban Nha; Liberty – Ý</td><td data-en="Nature-inspired, curved lines; first modern style; similar to Rococo">Cảm hứng thiên nhiên, đường cong; hiện đại đầu tiên; giống Rococo</td><td data-en="Guimard (Métro), Horta (Hôtel Tassel), Mucha, Lalique, Gaudí, Wagner">Guimard (Métro), Horta (Hôtel Tassel), Mucha, Lalique, Gaudí, Wagner</td></tr>
+<tr><td data-en="National Romanticism">National Romanticism</td><td data-en="Northern Europe">Bắc Âu</td><td data-en="National identity, folk art; theory: Herder">Bản sắc dân tộc, dân gian; lý thuyết: Herder</td><td data-en="Eliel Saarinen (Finland), Kinsarvik (Norway)">Eliel Saarinen (Phần Lan), Kinsarvik (Na Uy)</td></tr>
+<tr><td data-en="Futurism">Futurism</td><td data-en="Italy, 1909-">Ý, 1909–</td><td data-en="Speed, machines, fragmented cubist forms; first radical design movement">Tốc độ, máy móc, hình khối lập thể phân mảnh; phong trào cấp tiến đầu tiên</td><td data-en="Depero, Sant&#x27;Elia">Depero, Sant’Elia</td></tr>
+<tr><td data-en="Novecento">Novecento</td><td data-en="Italy, 1920s">Ý, 1920s</td><td data-en="“Twentieth century”; renews Classicism">“Thế kỷ 20”; làm mới Cổ điển</td><td data-en="-">—</td></tr>
+<tr><td data-en="De Stijl">De Stijl</td><td data-en="Netherlands, 1917">Hà Lan, 1917</td><td data-en="Straight lines, primary colors, purified form; similar to Bauhaus">Đường thẳng, màu cơ bản, thanh lọc hình thức; giống Bauhaus</td><td data-en="Mondrian, Rietveld (Red-Blue chair)">Mondrian, Rietveld (ghế Red-Blue)</td></tr>
+<tr><td data-en="Constructivism">Constructivism</td><td data-en="Russia, 1910s-20s">Nga, 1910s–20s</td><td data-en="Social utopia; photomontage; from Cubism + Futurism">Không tưởng xã hội; photomontage; từ Cubism + Futurism</td><td data-en="Rodchenko (“Knigi”), VKhUTEMAS">Rodchenko (“Knigi”), VKhUTEMAS</td></tr>
+<tr><td data-en="Bauhaus">Bauhaus</td><td data-en="Weimar 1919 → Dessau">Weimar 1919 → Dessau</td><td data-en="Reformed design education; modernization toward industry">Cải cách giáo dục thiết kế; hiện đại hóa theo hướng công nghiệp</td><td data-en="Gropius, Breuer (Wassily, tubular steel + leather), Stölzl (weaving), Mies (Barcelona)">Gropius, Breuer (Wassily, thép ống + da), Stölzl (dệt), Mies (Barcelona)</td></tr>
+<tr><td data-en="Art Deco">Art Deco</td><td data-en="Paris 1925">Paris 1925</td><td data-en="“Eye appeal” over function; borrows from Egypt, Africa, Cubism, Futurism">“Bắt mắt” hơn chức năng; vay Ai Cập, châu Phi, Cubism, Futurism</td><td data-en="Ruhlmann">Ruhlmann</td></tr>
+<tr><td data-en="Streamlining">Streamlining</td><td data-en="USA, 1930s">Mỹ, 1930s</td><td data-en="Aerodynamic shapes; Machine Age; makes household goods look “sleek” to sell better">Dáng khí động; Machine Age; làm đồ gia dụng “mượt” để dễ bán</td><td data-en="Loewy, Teague, Dreyfuss">Loewy, Teague, Dreyfuss</td></tr>
+<tr><td data-en="Good Design / Gute Form">Good Design / Gute Form</td><td data-en="Scandinavia, Britain, West Germany; 1950s">Scandinavia, Anh, Tây Đức; 1950s</td><td data-en="Pure forms, practical function, appropriate materials, restrained color, high-quality construction, good value">Hình khối thuần túy, chức năng thực tế, vật liệu phù hợp, ít màu, chất lượng cao, đáng đồng tiền</td><td data-en="Quistgaard (ice bucket), Braun (Rams, SK4)">Quistgaard (xô đá), Braun (Rams, SK4)</td></tr>
+<tr><td data-en="Organic Design">Organic Design</td><td data-en="Postwar USA">Mỹ hậu chiến</td><td data-en="Organic forms, close to fine art; gave rise to biomorphism (distortion for decoration)">Hình khối hữu cơ, gần mỹ thuật; sinh ra biomorphism (bóp méo để trang trí)</td><td data-en="Eames, Saarinen (TWA)">Eames, Saarinen (TWA)</td></tr>
+<tr><td data-en="Italian Line">Italian Line</td><td data-en="Italy, 1950s">Ý, 1950s</td><td data-en="Styling over technology; “eye appeal”">Kiểu dáng hơn công nghệ; “eye appeal”</td><td data-en="Vespa (D&#x27;Ascanio, Piaggio), Lettera 22 (Nizzoli)">Vespa (D’Ascanio, Piaggio), Lettera 22 (Nizzoli)</td></tr>
+<tr><td data-en="Pop design">Pop design</td><td data-en="1960s, 1963-73">1960s, 1963–73</td><td data-en="Cheap, disposable, bright, plastic; “nomadic” youth lifestyle; Pop = Popular">Rẻ, dùng một lần, màu rực, nhựa; sống “du mục” của giới trẻ; Pop = Popular</td><td data-en="Independent Group (1952), Quasar">Independent Group (1952), Quasar</td></tr>
+<tr><td data-en="Space-Age">Space-Age</td><td data-en="Late 1960s-70s">Cuối 1960s–70s</td><td data-en="Shiny, clean, bright; fascination with space travel (lunar)">Bóng, sạch, sáng; mê du hành vũ trụ (lunar)</td><td data-en="Italian design of the Pop era">Thiết kế Ý thời Pop</td></tr>
+<tr><td data-en="Ergonomics">Ergonomics</td><td data-en="From 1950s anthropometrics → late 1970s">Từ nhân trắc học 1950s → cuối 1970s</td><td data-en="Health, inclusivity, rationalism, data; often for the work environment">Sức khỏe, hòa nhập, duy lý, dữ liệu; hay dành cho môi trường làm việc</td><td data-en="Dreyfuss (Joe &amp; Josephine, Humanscale)">Dreyfuss (Joe & Josephine, Humanscale)</td></tr>
+<tr><td data-en="Memphis / Postmodern">Memphis / Postmodern</td><td data-en="Milan, 1981">Milan, 1981</td><td data-en="Playful, optimistic, bold colors and forms; inspired by &lt;mark&gt;semiotics&lt;/mark&gt;; mixes 1950s kitsch + Art Deco + Pop">Vui nhộn, lạc quan, màu & hình táo bạo; cảm hứng <mark>ký hiệu học</mark>; pha kitsch 1950s + Art Deco + Pop</td><td data-en="Sottsass">Sottsass</td></tr>
+<tr><td data-en="Creative Salvage">Creative Salvage</td><td data-en="Early 1980s">Đầu 1980s</td><td data-en="Recycles scrap into stylish, usable objects; breaks barriers between art, craft and design (Punk spirit)">Tái chế phế liệu thành đồ đẹp, dùng được; phá ranh giới nghệ thuật – thủ công – thiết kế (tinh thần Punk)</td><td data-en="Brazier-Jones (Lyre chair)">Brazier-Jones (ghế Lyre)</td></tr>
+<tr><td data-en="Biomimicry">Biomimicry</td><td data-en="Present day">Hiện nay</td><td data-en="Solutions to ecological problems (water, carbon-storing buildings)">Giải pháp cho vấn đề sinh thái (nước, công trình giữ carbon)</td><td data-en="-">—</td></tr>
 </table></div>
 
-<h2>3 · Ai – làm gì</h2>
+<h2 data-en="3 · Who did what">3 · Ai – làm gì</h2>
 <div class="card"><table>
-<tr><th>Người</th><th>Gắn với</th></tr>
-<tr><td>Henry Cole</td><td>Nhà cải cách / nhà thiết kế công nghiệp đầu tiên; thấy thiết kế bị coi là trang trí; Đại Triển lãm 1851</td></tr>
-<tr><td>Joseph Paxton</td><td>Crystal Palace</td></tr>
-<tr><td>A. W. N. Pugin</td><td>Khởi xướng Gothic Revival; nội thất Cung điện Westminster</td></tr>
-<tr><td>William Morris</td><td>Arts & Crafts; Morris & Co 1861 (giấy dán tường, vải, nội thất, kính màu); “slave wares”; fellowship; niềm vui lao động</td></tr>
-<tr><td>Christopher Dresser</td><td>“Cha đẻ thiết kế công nghiệp”; design botany; <em>Principles of Decorative Design</em> (1873); đến Nhật chính thức; ấm trà 1879</td></tr>
-<tr><td>William Hogarth</td><td><em>The Analysis of Beauty</em> (1753): fitness, proportion, simplicity</td></tr>
-<tr><td>Robert Adam</td><td>Scotland, Neoclassic tinh tế, “total design look”</td></tr>
-<tr><td>Thomas Chippendale / Sheraton</td><td>Rococo + sách “Director” / nổi tiếng nhờ bản vẽ</td></tr>
-<tr><td>Josiah Wedgwood</td><td>Thuê nghệ sĩ giỏi; phân công, chuyên môn hóa lao động</td></tr>
-<tr><td>Michael Thonet</td><td>Uốn gỗ bằng hơi nước → sản xuất hàng loạt ghế</td></tr>
-<tr><td>Eli Whitney</td><td>Máy tỉa bông → bộ phận thay thế lẫn nhau trong sản xuất cơ giới</td></tr>
-<tr><td>Samuel Colt</td><td>Tiếp thị, quảng cáo sớm</td></tr>
-<tr><td>Adolf Loos</td><td><em>Ornament and Crime</em>; trang trí = lãng phí lao động; Café Museum</td></tr>
-<tr><td>Louis Sullivan</td><td>“Form follows function”</td></tr>
-<tr><td>Peter Behrens / AEG</td><td>Thiết kế toàn diện, bộ phận tiêu chuẩn hóa, áp phích, bao bì; <em>Der Kuss</em> 1898 (Jugendstil)</td></tr>
-<tr><td>Walter Gropius</td><td>Bauhaus; tin vào chủ nghĩa tư bản công nghiệp kiểu Ford</td></tr>
-<tr><td>Henry Ford</td><td>Dây chuyền chuyển động 1913</td></tr>
-<tr><td>Alfred Sloan</td><td>Chủ tịch GM, nhận ra thẩm mỹ phân biệt sản phẩm</td></tr>
-<tr><td>Henry Dreyfuss</td><td><em>Designing for People</em> (1955), Humanscale</td></tr>
-<tr><td>Ralph Nader</td><td>“The Safe Car You Can’t Buy” (1959)</td></tr>
-<tr><td>Quasar (Nguyễn Mạnh Khánh)</td><td>Nội thất bơm hơi Aerospace 1967</td></tr>
-<tr><td>Ettore Sottsass</td><td>Sáng lập Memphis 1981</td></tr>
-<tr><td>Susan Kare / Berners-Lee</td><td>Biểu tượng Mac / World Wide Web, HTTP</td></tr>
-<tr><td>Paul Rand</td><td>Logo IBM 1956</td></tr>
+<tr><th data-en="Person">Người</th><th data-en="Associated with">Gắn với</th></tr>
+<tr><td data-en="Henry Cole">Henry Cole</td><td data-en="Reformer / first industrial designer; saw that design was treated as decoration; Great Exhibition 1851">Nhà cải cách / nhà thiết kế công nghiệp đầu tiên; thấy thiết kế bị coi là trang trí; Đại Triển lãm 1851</td></tr>
+<tr><td data-en="Joseph Paxton">Joseph Paxton</td><td data-en="Crystal Palace">Crystal Palace</td></tr>
+<tr><td data-en="A. W. N. Pugin">A. W. N. Pugin</td><td data-en="Initiated Gothic Revival; interiors of the Palace of Westminster">Khởi xướng Gothic Revival; nội thất Cung điện Westminster</td></tr>
+<tr><td data-en="William Morris">William Morris</td><td data-en="Arts &amp; Crafts; Morris &amp; Co 1861 (wallpaper, textiles, furniture, stained glass); “slave wares”; fellowship; joy in work">Arts & Crafts; Morris & Co 1861 (giấy dán tường, vải, nội thất, kính màu); “slave wares”; fellowship; niềm vui lao động</td></tr>
+<tr><td data-en="Christopher Dresser">Christopher Dresser</td><td data-en="“Father of industrial design”; design botany; &lt;em&gt;Principles of Decorative Design&lt;/em&gt; (1873); first official Western designer in Japan; teapot 1879">“Cha đẻ thiết kế công nghiệp”; design botany; <em>Principles of Decorative Design</em> (1873); đến Nhật chính thức; ấm trà 1879</td></tr>
+<tr><td data-en="William Hogarth">William Hogarth</td><td data-en="&lt;em&gt;The Analysis of Beauty&lt;/em&gt; (1753): fitness, proportion, simplicity"><em>The Analysis of Beauty</em> (1753): fitness, proportion, simplicity</td></tr>
+<tr><td data-en="Robert Adam">Robert Adam</td><td data-en="Scottish, refined Neoclassic, “total design look”">Scotland, Neoclassic tinh tế, “total design look”</td></tr>
+<tr><td data-en="Thomas Chippendale / Sheraton">Thomas Chippendale / Sheraton</td><td data-en="Rococo + the “Director” book / famous for his drawings">Rococo + sách “Director” / nổi tiếng nhờ bản vẽ</td></tr>
+<tr><td data-en="Josiah Wedgwood">Josiah Wedgwood</td><td data-en="Hired top artists; division and specialization of labor">Thuê nghệ sĩ giỏi; phân công, chuyên môn hóa lao động</td></tr>
+<tr><td data-en="Michael Thonet">Michael Thonet</td><td data-en="Steam-bent wood → mass-produced chairs">Uốn gỗ bằng hơi nước → sản xuất hàng loạt ghế</td></tr>
+<tr><td data-en="Eli Whitney">Eli Whitney</td><td data-en="Cotton gin → interchangeable parts in mechanized production">Máy tỉa bông → bộ phận thay thế lẫn nhau trong sản xuất cơ giới</td></tr>
+<tr><td data-en="Samuel Colt">Samuel Colt</td><td data-en="Early marketing and advertising">Tiếp thị, quảng cáo sớm</td></tr>
+<tr><td data-en="Adolf Loos">Adolf Loos</td><td data-en="&lt;em&gt;Ornament and Crime&lt;/em&gt;; ornament = wasted labor; Café Museum"><em>Ornament and Crime</em>; trang trí = lãng phí lao động; Café Museum</td></tr>
+<tr><td data-en="Louis Sullivan">Louis Sullivan</td><td data-en="“Form follows function”">“Form follows function”</td></tr>
+<tr><td data-en="Peter Behrens / AEG">Peter Behrens / AEG</td><td data-en="Total design, standardized parts, posters, packaging; &lt;em&gt;Der Kuss&lt;/em&gt; 1898 (Jugendstil)">Thiết kế toàn diện, bộ phận tiêu chuẩn hóa, áp phích, bao bì; <em>Der Kuss</em> 1898 (Jugendstil)</td></tr>
+<tr><td data-en="Walter Gropius">Walter Gropius</td><td data-en="Bauhaus; believed in Ford-style industrial capitalism">Bauhaus; tin vào chủ nghĩa tư bản công nghiệp kiểu Ford</td></tr>
+<tr><td data-en="Henry Ford">Henry Ford</td><td data-en="Moving assembly line 1913">Dây chuyền chuyển động 1913</td></tr>
+<tr><td data-en="Alfred Sloan">Alfred Sloan</td><td data-en="GM chairman, realized aesthetics differentiate products">Chủ tịch GM, nhận ra thẩm mỹ phân biệt sản phẩm</td></tr>
+<tr><td data-en="Henry Dreyfuss">Henry Dreyfuss</td><td data-en="&lt;em&gt;Designing for People&lt;/em&gt; (1955), Humanscale"><em>Designing for People</em> (1955), Humanscale</td></tr>
+<tr><td data-en="Ralph Nader">Ralph Nader</td><td data-en="“The Safe Car You Can&#x27;t Buy” (1959)">“The Safe Car You Can’t Buy” (1959)</td></tr>
+<tr><td data-en="Quasar (Nguyen Manh Khanh)">Quasar (Nguyễn Mạnh Khánh)</td><td data-en="Inflatable furniture Aerospace 1967">Nội thất bơm hơi Aerospace 1967</td></tr>
+<tr><td data-en="Ettore Sottsass">Ettore Sottsass</td><td data-en="Founded Memphis 1981">Sáng lập Memphis 1981</td></tr>
+<tr><td data-en="Susan Kare / Berners-Lee">Susan Kare / Berners-Lee</td><td data-en="Mac icons / World Wide Web, HTTP">Biểu tượng Mac / World Wide Web, HTTP</td></tr>
+<tr><td data-en="Paul Rand">Paul Rand</td><td data-en="IBM logo 1956">Logo IBM 1956</td></tr>
 </table></div>
 
-<h2>4 · Câu “chốt” hay gặp</h2>
+<h2 data-en="4 · Frequent “key” answers">4 · Câu “chốt” hay gặp</h2>
 <ul>
-<li><b>Nguyên nhân Cách mạng công nghiệp</b>: giàu giàu hơn, nghèo nghèo hơn → phong trào cải cách thiết kế. Tầng lớp hưởng lợi: <mark>trung lưu</mark>.</li>
-<li><b>Sản xuất hàng loạt ngày xưa</b>: Roman molding (đèn dầu) · Trung Quốc: tiêu chuẩn hóa · Whitney: lần đầu trong cơ giới hóa công nghiệp.</li>
-<li><b>Good Design</b> = hình khối thuần túy + chức năng thực tế + vật liệu phù hợp + ít màu + chất lượng cao + đáng đồng tiền (phương án đầy đủ nhất luôn đúng).</li>
-<li><b>Hai ý chính Bauhaus</b>: hiện đại hóa theo hướng công nghiệp + cách mạng giáo dục thiết kế.</li>
-<li><b>Mỹ 1920s</b>: bão hòa thị trường → liên tục ra sản phẩm mới + quảng cáo; màu sắc là tài sản kinh doanh (Duco của GM).</li>
-<li><b>Thập niên 1930</b>: nhà tư vấn thiết kế chỉ sửa nhỏ + đổi vật liệu (kim loại → nhựa) để tăng lợi nhuận.</li>
-<li><b>Nhựa 1960s</b>: “dân chủ hóa” thiết kế tiên phong, vào thị trường đại chúng.</li>
-<li><b>Maison de Verre</b> (Chareau): sức khỏe + vệ sinh; <b>Pavillon de l’Esprit Nouveau</b> (Le Corbusier): vệ sinh.</li>
-<li><b>Ba nhóm</b> “Art Nouveau / Jugendstil / Vienna Secession” đều là “New Art”.</li>
+<li data-en="&lt;b&gt;Cause of the Industrial Revolution&#x27;s reforms&lt;/b&gt;: the rich got richer, the poor poorer → design reform movements. Class that benefited: the &lt;mark&gt;middle class&lt;/mark&gt;."><b>Nguyên nhân Cách mạng công nghiệp</b>: giàu giàu hơn, nghèo nghèo hơn → phong trào cải cách thiết kế. Tầng lớp hưởng lợi: <mark>trung lưu</mark>.</li>
+<li data-en="&lt;b&gt;Early mass production&lt;/b&gt;: Roman molding (oil lamps) · China: standardization · Whitney: first in industrial mechanization."><b>Sản xuất hàng loạt ngày xưa</b>: Roman molding (đèn dầu) · Trung Quốc: tiêu chuẩn hóa · Whitney: lần đầu trong cơ giới hóa công nghiệp.</li>
+<li data-en="&lt;b&gt;Good Design&lt;/b&gt; = pure forms + practical function + appropriate materials + restrained color + high-quality construction + good value (the most complete option is always correct)."><b>Good Design</b> = hình khối thuần túy + chức năng thực tế + vật liệu phù hợp + ít màu + chất lượng cao + đáng đồng tiền (phương án đầy đủ nhất luôn đúng).</li>
+<li data-en="&lt;b&gt;Two main points on Bauhaus&lt;/b&gt;: modernization toward industry + a revolution in design education."><b>Hai ý chính Bauhaus</b>: hiện đại hóa theo hướng công nghiệp + cách mạng giáo dục thiết kế.</li>
+<li data-en="&lt;b&gt;USA 1920s&lt;/b&gt;: market saturation → constant new products + advertising; color as a business asset (GM&#x27;s Duco)."><b>Mỹ 1920s</b>: bão hòa thị trường → liên tục ra sản phẩm mới + quảng cáo; màu sắc là tài sản kinh doanh (Duco của GM).</li>
+<li data-en="&lt;b&gt;The 1930s&lt;/b&gt;: design consultants only made small changes + switched materials (metal → plastic) to raise profit."><b>Thập niên 1930</b>: nhà tư vấn thiết kế chỉ sửa nhỏ + đổi vật liệu (kim loại → nhựa) để tăng lợi nhuận.</li>
+<li data-en="&lt;b&gt;Plastics in the 1960s&lt;/b&gt;: “democratized” avant-garde design, reaching the mass market."><b>Nhựa 1960s</b>: “dân chủ hóa” thiết kế tiên phong, vào thị trường đại chúng.</li>
+<li data-en="&lt;b&gt;Maison de Verre&lt;/b&gt; (Chareau): health + hygiene; &lt;b&gt;Pavillon de l&#x27;Esprit Nouveau&lt;/b&gt; (Le Corbusier): hygiene."><b>Maison de Verre</b> (Chareau): sức khỏe + vệ sinh; <b>Pavillon de l’Esprit Nouveau</b> (Le Corbusier): vệ sinh.</li>
+<li data-en="&lt;b&gt;Three names&lt;/b&gt; “Art Nouveau / Jugendstil / Vienna Secession” are all “New Art”."><b>Ba nhóm</b> “Art Nouveau / Jugendstil / Vienna Secession” đều là “New Art”.</li>
 </ul>
-<div class="tip"><b>Mẹo thi:</b> khi một câu liệt kê nhiều ý và có phương án “All of the above”/“Tất cả”, thường chọn nó; câu “Check two options” = hai ý chính của chủ đề. Câu có ⚠️ trong app: đáp án đề có thể sai, nhưng khi thi vẫn chọn theo đề.</div>
+<div class="tip" data-en="&lt;b&gt;Exam tip:&lt;/b&gt; when a question lists several ideas and there is an “All of the above” option, it is usually the answer; a “Check two options” question = the two main ideas of the topic. A ⚠️ question in the app: the key may be wrong, but in the exam still choose the exam&#x27;s answer."><b>Mẹo thi:</b> khi một câu liệt kê nhiều ý và có phương án “All of the above”/“Tất cả”, thường chọn nó; câu “Check two options” = hai ý chính của chủ đề. Câu có ⚠️ trong app: đáp án đề có thể sai, nhưng khi thi vẫn chọn theo đề.</div>
 </main>
+<script>
+(() => {
+  const store = {get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }, set(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }};
+  const root = document.documentElement, els = [...document.querySelectorAll("[data-en]")];
+  els.forEach(e => e.dataset.vi = e.innerHTML);
+  const T = {vi: {dark: "Chế độ tối", light: "Chế độ sáng", title: "HOD102 · Tóm tắt 1 trang"}, en: {dark: "Dark mode", light: "Light mode", title: "HOD102 · One-page summary"}};
+  let lang = store.get("hod_lang") === "en" ? "en" : "vi";
+  let theme = store.get("hod_tl_theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  function paint(){
+    els.forEach(e => e.innerHTML = lang === "en" ? e.dataset.en : e.dataset.vi);
+    root.lang = lang; root.dataset.theme = theme; document.title = T[lang].title;
+    document.getElementById("langVi").setAttribute("aria-pressed", lang === "vi");
+    document.getElementById("langEn").setAttribute("aria-pressed", lang === "en");
+    document.getElementById("themeBtn").textContent = theme === "dark" ? T[lang].light : T[lang].dark;
+  }
+  document.getElementById("langVi").onclick = () => { lang = "vi"; store.set("hod_lang", lang); paint(); };
+  document.getElementById("langEn").onclick = () => { lang = "en"; store.set("hod_lang", lang); paint(); };
+  document.getElementById("themeBtn").onclick = () => { theme = theme === "dark" ? "light" : "dark"; store.set("hod_tl_theme", theme); paint(); };
+  paint();
+})();
+</script>
 </body>
 </html>
