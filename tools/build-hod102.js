@@ -12,6 +12,8 @@ for (const f of fs.readdirSync(viDir).filter(f => /^p\d+\.jsonl$/.test(f)).sort(
   for (const l of fs.readFileSync(path.join(viDir, f), "utf8").split("\n").filter(l => l.trim())) {
     const r = JSON.parse(l); if (vi.has(r.n)) throw new Error("trùng bản dịch #" + r.n); vi.set(r.n, r);
   }
+const IMG = fs.existsSync(path.join(root, "data/hod102/images.json")) ? JSON.parse(fs.readFileSync(path.join(root, "data/hod102/images.json"), "utf8")) : {}; // n -> ảnh trích từ PDF (assets/hod/q<n>.jpg)
+for (const [n, f] of Object.entries(IMG)) if (!fs.existsSync(path.join(root, f))) { console.error("thiếu file ảnh " + f); process.exit(1); }
 const CH = {1: "Cổ đại, Trung cổ & Phục hưng", 2: "Thế kỷ 17–19: Khai sáng & Cách mạng công nghiệp", 3: "Cuối thế kỷ 19: Gothic Revival, Aesthetic, Arts & Crafts, Art Nouveau",
   4: "Đầu thế kỷ 20: Werkbund, Bauhaus, De Stijl, Constructivism, Art Deco", 5: "Sau 1945: Good Design, Pop, Hậu hiện đại & thiết kế số"};
 const L = "ABCDEF", errs = [], seen = new Set();
@@ -28,7 +30,7 @@ const rows = src.map(r => {
   for (const [nm, tx] of [["e", v.e], ["k", v.k]]) for (const m of String(tx || "").matchAll(/\{([A-F])\}/g)) if (L.indexOf(m[1]) >= r.o.length) errs.push(`${tag}: tham số {${m[1]}} trong ${nm} vượt số phương án`);
   if (v.o.length !== r.o.length || v.o.some(x => !x)) errs.push(tag + `: bản dịch có ${v.o.length} phương án, đề gốc ${r.o.length}`);
   const f = v.f || r.o.some(o => CROSS.test(o)) || v.o.some(o => /^tất cả|^cả hai|^không đáp án/i.test(o)) ? 1 : 0;
-  return {id: "hod-" + r.n, q: r.q, o: r.o, a: r.a, m: "hod", c: v.c, n: r.n, ...(f ? {f: 1} : {}), e: v.e, vi: {q: v.q, o: v.o}, ...(v.k ? {k: v.k} : {})};
+  return {id: "hod-" + r.n, q: r.q, o: r.o, a: r.a, m: "hod", c: v.c, n: r.n, ...(f ? {f: 1} : {}), e: v.e, vi: {q: v.q, o: v.o}, ...(IMG[r.n] ? {img: IMG[r.n]} : {}), ...(v.k ? {k: v.k} : {})};
 });
 for (const n of vi.keys()) if (!src.some(r => r.n === n)) errs.push(`bản dịch #${n}: không có câu`);
 if (errs.length) { console.error(errs.join("\n")); process.exit(1); }
@@ -44,10 +46,10 @@ const md = ["# QUIZ HOD102 – LỊCH SỬ THIẾT KẾ (BẢN DỊCH TIẾNG VI
 for (const c of Object.keys(CH)) { const ns = rows.filter(r => r.c == c).map(r => r.n); md.push(`| Ch.${c} | ${CH[c]} | ${ns.length} | ${ranges(ns)} |`); }
 md.push("", "---", "");
 for (const r of rows) {
-  md.push(`**${r.n}. ${r.vi.q}**`, ...r.vi.o.map((t, j) => `- ${L[j]}. ${t}`), `- **Đáp án: ${r.a.map(j => `${L[j]}. ${r.vi.o[j]}`).join(" | ")}**`);
+  md.push(`**${r.n}. ${r.vi.q}**`, ...(r.img ? [`![hình câu ${r.n}](../../${r.img})`] : []), ...r.vi.o.map((t, j) => `- ${L[j]}. ${t}`), `- **Đáp án: ${r.a.map(j => `${L[j]}. ${r.vi.o[j]}`).join(" | ")}**`);
   const plain = t => t.replace(/\{([A-F])\}/g, "$1");
   md.push("", `> 💡 ${plain(r.e)}`); if (r.k) md.push("", `> ⚠️ ${plain(r.k)}`); md.push("");
 }
 fs.writeFileSync(path.join(root, "data/hod102/HOD102_VI.md"), md.join("\n"));
 const per = Object.keys(CH).map(c => `Ch.${c}: ${rows.filter(r => r.c == c).length}`);
-console.log(`OK ${rows.length} câu · ${per.join(" · ")} · ${rows.filter(r => r.f).length} câu giữ thứ tự · ${rows.filter(r => r.a.length > 1).length} câu nhiều đáp án · ${rows.filter(r => r.k).length} câu có lưu ý đáp án`);
+console.log(`OK ${rows.length} câu · ${per.join(" · ")} · ${rows.filter(r => r.f).length} câu giữ thứ tự · ${rows.filter(r => r.a.length > 1).length} câu nhiều đáp án · ${rows.filter(r => r.k).length} câu có lưu ý đáp án · ${rows.filter(r => r.img).length} câu có hình`);

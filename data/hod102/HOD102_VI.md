@@ -270,6 +270,7 @@
 > 💡 Biomimicry (bắt chước tự nhiên) đưa giải pháp cho các vấn đề sinh thái: nước bền vững, công trình lưu giữ carbon… Các phương án còn lại mô tả Organic design/Creative Salvage/biomorphism.
 
 **29. Năm 1949, ngôi nhà nổi tiếng nhất – nay được biết đến là Eames House ở Pacific Palisades, nhà tự thiết kế của Charles và Ray Eames. Tên ngôi nhà này là gì?**
+![hình câu 29](../../assets/hod/q29.jpg)
 - A. Case Study House số 6
 - B. Case Study House số 7
 - C. Case Study House số 8
@@ -368,7 +369,8 @@
 
 > 💡 Anthropometric design dựa trên các yếu tố con người (human factors): kích thước, tỉ lệ cơ thể người để thiết kế sản phẩm vừa vặn.
 
-**40. (Câu gốc kèm hình) Hình ảnh nội thất Dana Thomas House ở Springfield, Illinois, nơi kiến trúc sư chăm chút cực kỳ tỉ mỉ từng chi tiết; hơn bất kỳ ai khác, ông là cầu nối giữa phong trào Arts and Crafts và Phong cách Quốc tế sau này qua các giải pháp kiến trúc thống nhất. Kiến trúc sư đó là ai?**
+**40. Hình ảnh nội thất Dana Thomas House ở Springfield, Illinois, nơi kiến trúc sư chăm chút cực kỳ tỉ mỉ từng chi tiết; hơn bất kỳ ai khác, ông là cầu nối giữa phong trào Arts and Crafts và Phong cách Quốc tế sau này qua các giải pháp kiến trúc thống nhất. Kiến trúc sư đó là ai?**
+![hình câu 40](../../assets/hod/q40.jpg)
 - A. Ludwig Mies van der Rohe
 - B. Frank Lloyd Wright
 - C. Le Corbusier
@@ -413,7 +415,8 @@
 
 > 💡 Anh em Wright, qua cách tiếp cận thiết kế, đã dạy con người bay và thay đổi vĩnh viễn lối sống.
 
-**45. (Câu gốc kèm hình) Đây là ghế bành B3 ‘Wassily’ do Marcel Breuer thiết kế năm 1925. Vật liệu thông dụng để chế tạo sản phẩm này là gì?**
+**45. Đây là ghế bành B3 ‘Wassily’ do Marcel Breuer thiết kế năm 1925. Vật liệu thông dụng để chế tạo sản phẩm này là gì?**
+![hình câu 45](../../assets/hod/q45.jpg)
 - A. Thép ống hiện đại và da
 - B. Thép ống hiện đại và vải
 - C. Sắt uốn và vải
@@ -504,6 +507,7 @@
 > 💡 Cái giá xã hội của Cách mạng công nghiệp: giàu – nghèo phân cực («rich richer, poor poorer»), dẫn đến các phong trào cải cách thiết kế như Arts and Crafts.
 
 **55. Chiếc xô đá bằng gỗ tếch do Jens Quistgaard thiết kế năm 1960 thuộc phong cách nào?**
+![hình câu 55](../../assets/hod/q55.jpg)
 - A. Good Design
 - B. Gute Form
 - C. Thiết kế Ý
@@ -548,14 +552,15 @@
 
 > 💡 Neoclassicism (khoảng 1750–1830) nhìn lại Hy Lạp – La Mã cổ nhưng là phong cách hướng tới tương lai, diễn giải lại tỉ lệ cổ điển.
 
-**60. (Câu gốc kèm hình) Tên của kiến trúc sư này là gì?**
+**60. Tên của kiến trúc sư này là gì?**
+![hình câu 60](../../assets/hod/q60.jpg)
 - A. Adolf Loos
 - B. A. W. N. Pugin
 - C. Walter Gropius
 - D. Thomas Chippendale
 - **Đáp án: A. Adolf Loos**
 
-> 💡 Theo đề: Adolf Loos – kiến trúc sư Áo, tác giả «Ornament and Crime» (1908), chủ trương bỏ trang trí. (Câu gốc có hình, không kèm trong đề.)
+> 💡 Theo đề: Adolf Loos – kiến trúc sư Áo, tác giả «Ornament and Crime» (1908), chủ trương bỏ trang trí.
 
 **61. Mục đích của Đại Triển lãm Sản phẩm Công nghiệp các Quốc gia diễn ra ở Anh từ 1/5 đến 11/10/1851 là gì?**
 - A. Cạnh tranh và khuyến khích cả nghệ thuật lẫn công nghiệp
@@ -584,7 +589,8 @@
 
 > 💡 Ở Mỹ, Neoclassicism gọi là Federal style, gắn với nền cộng hòa liên bang mới lập.
 
-**64. (Câu gốc kèm hình) Phòng Vàng của Hoàng hậu Marie Antoinette ở Cung điện Versailles do Jean Henri Riesener thiết kế năm 1783. Đó là phong cách nào?**
+**64. Phòng Vàng của Hoàng hậu Marie Antoinette ở Cung điện Versailles do Jean Henri Riesener thiết kế năm 1783. Đó là phong cách nào?**
+![hình câu 64](../../assets/hod/q64.jpg)
 - A. Empire
 - B. Tân cổ điển (Neoclassicism)
 - C. Art Nouveau
@@ -593,16 +599,18 @@
 
 > 💡 Phòng Vàng (1783) ở Versailles thuộc Neoclassicism – giai đoạn 1750–1830.
 
-**65. (Câu gốc kèm hình) Hình ảnh một nội thất trang trí. Đó là phong cách nào?**
+**65. Hình ảnh một nội thất trang trí. Đó là phong cách nào?**
+![hình câu 65](../../assets/hod/q65.jpg)
 - A. Phong trào Aesthetic
 - B. De Stijl
 - C. Constructivism
 - D. Art Nouveau
 - **Đáp án: A. Phong trào Aesthetic**
 
-> 💡 Theo đề: phong trào Aesthetic (nội thất tinh tế, ảnh hưởng Nhật Bản, hoa hướng dương, lông công…). (Câu gốc có hình, không kèm trong đề.)
+> 💡 Theo đề: phong trào Aesthetic (nội thất tinh tế, ảnh hưởng Nhật Bản, hoa hướng dương, lông công…).
 
-**66. (Câu gốc kèm hình) Tranh áp phích quảng cáo của Alphonse Mucha. Đó là phong cách nào?**
+**66. Tranh áp phích quảng cáo của Alphonse Mucha. Đó là phong cách nào?**
+![hình câu 66](../../assets/hod/q66.jpg)
 - A. Bauhaus
 - B. De Stijl
 - C. Constructivism
@@ -629,14 +637,15 @@
 
 > 💡 Theo giáo trình, lò cao ra đời ở thế kỷ 12 (Trung cổ).
 
-**69. (Câu gốc kèm hình) Tên của sản phẩm này là gì?**
+**69. Tên của sản phẩm này là gì?**
+![hình câu 69](../../assets/hod/q69.jpg)
 - A. Radio Bluebird 566 do Walter Dorwin Teague thiết kế cho Sparton, 1935–36 (‘bộ râu tốc độ’)
 - B. Radio bán dẫn xách tay T24 do Dieter Rams thiết kế cho Braun, 1956
 - C. Máy hát đĩa SK4 do Dieter Rams và Hans Gugelot thiết kế cho Braun, 1957, biệt danh ‘Quan tài Bạch Tuyết’
 - D. Radio – máy hát xách tay TP1 do Dieter Rams thiết kế cho Braun, 1959
 - **Đáp án: C. Máy hát đĩa SK4 do Dieter Rams và Hans Gugelot thiết kế cho Braun, 1957, biệt danh ‘Quan tài Bạch Tuyết’**
 
-> 💡 Theo đề: SK4 (Rams & Gugelot, Braun 1957), biệt danh ‘Snow White’s Coffin’ vì nắp acrylic trong suốt – biểu tượng của Gute Form tối giản. (Câu gốc có hình.)
+> 💡 Theo đề: SK4 (Rams & Gugelot, Braun 1957), biệt danh ‘Snow White’s Coffin’ vì nắp acrylic trong suốt – biểu tượng của Gute Form tối giản.
 
 **70. Sự ra đời của động cơ đốt trong mở ra kỷ nguyên giao thông mới và lĩnh vực thiết kế – sản xuất mới, trong đó Đức dẫn đầu. Chiếc xe đầu tiên trên thế giới chạy bằng động cơ đốt trong là gì?**
 - A. Motorwagen của Karl Benz
@@ -655,7 +664,8 @@
 
 > 💡 Dresdner Werkstätten chấp nhận cơ giới hóa (mechanization), mở đường cho thẩm mỹ máy móc và chủ nghĩa hiện đại Đức.
 
-**72. (Câu gốc kèm hình) Đây là chiếc amphora, một loại gốm của người La Mã cổ. Đặc điểm nổi bật nhất của bình gốm này là gì?**
+**72. Đây là chiếc amphora, một loại gốm của người La Mã cổ. Đặc điểm nổi bật nhất của bình gốm này là gì?**
+![hình câu 72](../../assets/hod/q72.jpg)
 - A. Dễ mang và rót nhờ quai cong và thân dài
 - B. Dung tích lớn, chứa được nhiều dầu ôliu, rượu
 - C. Vật liệu gốm dày, men bóng dễ lau chùi, hợp vệ sinh, bảo quản lâu dầu ôliu, rượu và garum
@@ -663,7 +673,8 @@
 
 > 💡 Theo đề, đặc điểm nổi bật là dễ mang và rót nhờ các quai uốn và thân dài. (Phương án A trong đề bị cắt cụt cuối câu.)
 
-**73. (Câu gốc kèm hình) Đây là chiếc giường gỗ sồi chạm khắc gọi là Great Bed of Ware, do Hans Vredeman de Vries thiết kế. Giường được tạo ra vào thời kỳ nào?**
+**73. Đây là chiếc giường gỗ sồi chạm khắc gọi là Great Bed of Ware, do Hans Vredeman de Vries thiết kế. Giường được tạo ra vào thời kỳ nào?**
+![hình câu 73](../../assets/hod/q73.jpg)
 - A. Phục hưng
 - B. Thế kỷ 17
 - C. Thế kỷ 18
@@ -673,6 +684,7 @@
 > 💡 Great Bed of Ware (khoảng 1590) thuộc thời Phục hưng (Renaissance).
 
 **74. Lối vào ga tàu điện Metropolitan ở Paris do Guimard thiết kế năm 1898 thuộc phong cách nào?**
+![hình câu 74](../../assets/hod/q74.jpg)
 - A. Art Deco
 - B. Art and Craft
 - C. Art Nouveau
@@ -782,7 +794,8 @@
 
 > 💡 Hector Guimard và Victor Horta là hai tên tuổi hàng đầu của Art Nouveau. Ruhlmann thuộc Art Deco; Dieter Rams thuộc thiết kế chức năng Braun.
 
-**86. (Câu gốc kèm hình) Hình tác phẩm nổi tiếng nhất của Benvenuto Cellini ở thế kỷ 16. Nó được thiết kế theo phong cách nào?**
+**86. Hình tác phẩm nổi tiếng nhất của Benvenuto Cellini ở thế kỷ 16. Nó được thiết kế theo phong cách nào?**
+![hình câu 86](../../assets/hod/q86.jpg)
 - A. Mannerist
 - B. Baroque
 - C. Rococo
@@ -883,7 +896,8 @@
 
 > 💡 Văn hóa tiêu dùng Mỹ thập niên 1950: lối sống gắn với mức tiêu dùng chưa từng có (unparalleled levels of consumption).
 
-**97. (Câu gốc kèm hình) Chiếc ghế đỏ – xanh do Gerrit Rietveld thiết kế. Đó là phong cách nào?**
+**97. Chiếc ghế đỏ – xanh do Gerrit Rietveld thiết kế. Đó là phong cách nào?**
+![hình câu 97](../../assets/hod/q97.jpg)
 - A. De Stijl
 - B. Pop Art
 - C. Art Nouveau
@@ -892,7 +906,8 @@
 
 > 💡 Ghế Red and Blue (Rietveld, 1917–18) là biểu tượng De Stijl: các mặt phẳng, màu cơ bản và đường thẳng.
 
-**98. (Câu gốc kèm hình) Chiếc ghế điều chỉnh được do Philip Webb thiết kế, khoảng 1870, bọc vải dệt hoa văn chim. Đó là phong cách nào?**
+**98. Chiếc ghế điều chỉnh được do Philip Webb thiết kế, khoảng 1870, bọc vải dệt hoa văn chim. Đó là phong cách nào?**
+![hình câu 98](../../assets/hod/q98.jpg)
 - A. Phong cách Rococo
 - B. Phong cách High Victorian
 - C. Phong cách Art Nouveau
@@ -901,7 +916,7 @@
 
 > 💡 Philip Webb là cộng sự của William Morris; ghế điều chỉnh (Morris chair, khoảng 1870) thuộc phong trào Arts and Crafts.
 
-**99. (Câu gốc kèm hình) Bản vẽ nghiên cứu cấu trúc thực vật học, thể hiện sự thấu hiểu nghệ thuật Nhật Bản. Tác giả của bản phác thảo này là ai?**
+**99. (Câu gốc có hình, đề không kèm) Bản vẽ nghiên cứu cấu trúc thực vật học, thể hiện sự thấu hiểu nghệ thuật Nhật Bản. Tác giả của bản phác thảo này là ai?**
 - A. Edward William Godwin
 - B. Christopher Dresser
 - C. A. W. N. Pugin
@@ -910,7 +925,8 @@
 
 > 💡 Christopher Dresser – tiên phong ‘design botany’ (thiết kế dựa trên cấu trúc thực vật) và hiểu sâu nghệ thuật Nhật Bản.
 
-**100. (Câu gốc kèm hình) Áp phích tuyển quân của Quân đội Mỹ trong Thế chiến I với chân dung nửa người Uncle Sam chỉ tay vào người xem, dòng chữ ‘I want you for U.S. Army’. Áp phích này phát hành năm nào?**
+**100. Áp phích tuyển quân của Quân đội Mỹ trong Thế chiến I với chân dung nửa người Uncle Sam chỉ tay vào người xem, dòng chữ ‘I want you for U.S. Army’. Áp phích này phát hành năm nào?**
+![hình câu 100](../../assets/hod/q100.jpg)
 - A. 1913
 - B. 1914
 - C. 1917
@@ -919,7 +935,8 @@
 
 > 💡 Áp phích Uncle Sam ‘I Want YOU’ do James Montgomery Flagg vẽ, phát hành năm 1917 khi Mỹ tham chiến.
 
-**101. (Câu gốc kèm hình) Ấm trà hình thoi mẫu số 2274 nổi tiếng do Christopher Dresser thiết kế cho James Dixon & Sons năm 1879. Đồ vật này lấy cảm hứng từ đâu?**
+**101. Ấm trà hình thoi mẫu số 2274 nổi tiếng do Christopher Dresser thiết kế cho James Dixon & Sons năm 1879. Đồ vật này lấy cảm hứng từ đâu?**
+![hình câu 101](../../assets/hod/q101.jpg)
 - A. Phong cách phục hưng Queen Anne
 - B. Phong cách Anh – Nhật
 - C. Nội thất lấy cảm hứng Moorish
@@ -928,7 +945,8 @@
 
 > 💡 Dresser đến Nhật năm 1876 và lấy cảm hứng từ chủ nghĩa hình học (geometric formalism) của thiết kế Nhật để làm ấm trà hình thoi tối giản.
 
-**102. (Câu gốc kèm hình) Nội thất Ngân hàng Tiết kiệm Bưu điện Áo (Österreichische Postsparkasse) ở Vienna do Otto Wagner thiết kế, 1906. Đó là phong cách nào?**
+**102. Nội thất Ngân hàng Tiết kiệm Bưu điện Áo (Österreichische Postsparkasse) ở Vienna do Otto Wagner thiết kế, 1906. Đó là phong cách nào?**
+![hình câu 102](../../assets/hod/q102.jpg)
 - A. Vienna Secession
 - B. Bauhaus
 - C. De Stijl
@@ -937,7 +955,7 @@
 
 > 💡 Otto Wagner là kiến trúc sư của Vienna Secession; Ngân hàng Bưu điện (1904–06) là công trình hiện đại hóa đầu tiên với sắt, kính, nhôm.
 
-**103. (Câu gốc kèm hình) Tủ búp-phê do William Godwin tạo ra theo thị hiếu thời thượng, nắm bắt tinh thần Nhật Bản bằng cách dùng mô-típ và cấu trúc Nhật nhưng vẫn rất Anh – ‘nội thất nghệ thuật’. Đó là phong cách nào?**
+**103. (Câu gốc có hình, đề không kèm) Tủ búp-phê do William Godwin tạo ra theo thị hiếu thời thượng, nắm bắt tinh thần Nhật Bản bằng cách dùng mô-típ và cấu trúc Nhật nhưng vẫn rất Anh – ‘nội thất nghệ thuật’. Đó là phong cách nào?**
 - A. Phong trào Aesthetic
 - B. Phong trào Arts and Crafts
 - C. Art Deco
@@ -946,7 +964,8 @@
 
 > 💡 Edward William Godwin là tên tuổi hàng đầu của Aesthetic movement (kiểu Anglo-Japanese).
 
-**104. (Câu gốc kèm hình) Tấm thảm ‘Slit tapestry (Red/Green)’ của Gunta Stölzl, 1927–1928, được dệt ở đâu?**
+**104. Tấm thảm ‘Slit tapestry (Red/Green)’ của Gunta Stölzl, 1927–1928, được dệt ở đâu?**
+![hình câu 104](../../assets/hod/q104.jpg)
 - A. Xưởng Dệt Bauhaus
 - B. Nhà máy sứ nhà nước ở Petrograd
 - C. VKhUTEMAS – học viện nghệ thuật và kỹ thuật thành lập ở Moscow năm 1920
@@ -1045,7 +1064,8 @@
 
 > 💡 Joseph Paxton – nhà làm vườn/kỹ sư – thiết kế Crystal Palace bằng khung gang – kính tiền chế.
 
-**115. (Câu gốc kèm hình) Phòng khách nhà kiêm xưởng của Victor Horta ở Brussels (nay là Bảo tàng Horta), thiết kế năm 1898. Đó là phong cách nào?**
+**115. Phòng khách nhà kiêm xưởng của Victor Horta ở Brussels (nay là Bảo tàng Horta), thiết kế năm 1898. Đó là phong cách nào?**
+![hình câu 115](../../assets/hod/q115.jpg)
 - A. Phong trào Aesthetic
 - B. Art Deco
 - C. Phong cách High Victorian
@@ -1093,6 +1113,7 @@
 > 💡 Khuôn đúc thỏi đơn giản lần đầu cho phép nhân bản thiết kế gần như chính xác, dễ và nhanh hơn.
 
 **120. Áp phích tên ‘Knigi’ do Alexander Rodchenko thiết kế cho Gosizdat năm 1924 thuộc phong cách nào?**
+![hình câu 120](../../assets/hod/q120.jpg)
 - A. Bauhaus
 - B. De Stijl
 - C. Constructivism
@@ -1146,7 +1167,8 @@
 
 > 💡 Chippendale là đại diện Rococo ở Anh (sách ‘The Gentleman and Cabinet-Maker’s Director’).
 
-**126. (Câu gốc kèm hình) Ghế Early Lyre do Mark Brazier-Jones thiết kế, 1980. Đó là phong cách nào?**
+**126. Ghế Early Lyre do Mark Brazier-Jones thiết kế, 1980. Đó là phong cách nào?**
+![hình câu 126](../../assets/hod/q126.jpg)
 - A. Creative Salvage (Tái chế sáng tạo)
 - B. Good Design
 - C. Radical design
@@ -1200,7 +1222,8 @@
 
 > 💡 Giải pháp: liên tục tung sản phẩm mới (obsolescence theo kiểu dáng) cùng quảng cáo rầm rộ để kích thích thay thế.
 
-**132. (Câu gốc kèm hình) Sổ tay Humanscale 1/2/3 của Niels Diffrient do Henry Dreyfuss Associates thiết kế, 1974. Tên của lĩnh vực thiết kế ứng dụng sổ tay này là gì?**
+**132. Sổ tay Humanscale 1/2/3 của Niels Diffrient do Henry Dreyfuss Associates thiết kế, 1974. Tên của lĩnh vực thiết kế ứng dụng sổ tay này là gì?**
+![hình câu 132](../../assets/hod/q132.jpg)
 - A. Thiết kế hữu cơ
 - B. Nhân trắc học
 - C. Creative Salvage
@@ -1283,7 +1306,7 @@
 
 > 💡 Theo giáo trình, tác phẩm đầu tiên in là Thánh vịnh bằng tiếng Latin; sau đó là Kinh Thánh Gutenberg.
 
-**141. (Câu gốc kèm hình) Đề án quy hoạch đô thị do Antonio Sant’Elia thiết kế (1914), ông chủ trương bỏ trang trí và đề cao tính nhất thời trong thiết kế, kiến trúc. Ông theo phong cách nào?**
+**141. (Câu gốc có hình, đề không kèm) Đề án quy hoạch đô thị do Antonio Sant’Elia thiết kế (1914), ông chủ trương bỏ trang trí và đề cao tính nhất thời trong thiết kế, kiến trúc. Ông theo phong cách nào?**
 - A. Phong trào Aesthetic
 - B. De Stijl
 - C. Constructivism
@@ -1328,7 +1351,8 @@
 
 > 💡 Ghế số 14 (1859) của Thonet thuộc phong cách Biedermeier – giản dị, bỏ trang trí thừa.
 
-**146. (Câu gốc kèm hình) Tác phẩm do René Lalique thiết kế. Đó là phong cách nào?**
+**146. Tác phẩm do René Lalique thiết kế. Đó là phong cách nào?**
+![hình câu 146](../../assets/hod/q146.jpg)
 - A. Art Nouveau
 - B. Art and Craft
 - C. Art Deco
@@ -1392,6 +1416,7 @@
 > 💡 Chìa khóa của Creative Salvage là tái chế phế liệu (scrap) thành đồ vật đẹp, dùng được cho nhà và văn phòng. Phương án cuối mô tả Memphis.
 
 **153. Điền vào chỗ trống: ‘Der Kuss (Nụ hôn)’, bản khắc gỗ do Peter Behrens tạo năm 1898, phản ánh nét gợi cảm vốn có của …**
+![hình câu 153](../../assets/hod/q153.jpg)
 - A. Mannerist
 - B. Rococo
 - C. Art Decor
@@ -1688,14 +1713,15 @@
 
 > 💡 Gropius tin rằng chủ nghĩa tư bản công nghiệp do Henry Ford tiên phong (sản xuất hàng loạt, lương cao) có thể có lợi cho công nhân.
 
-**186. (Câu gốc kèm hình) Phong cách trang trí của sản phẩm gốm này là gì?**
+**186. Phong cách trang trí của sản phẩm gốm này là gì?**
+![hình câu 186](../../assets/hod/q186.jpg)
 - A. Constructivist
 - B. Abstraction (trừu tượng)
 - C. De Stijl
 - D. Art Deco
 - **Đáp án: A. Constructivist**
 
-> 💡 Theo đề: Constructivist – gốm Nga thập niên 1920 (Nhà máy sứ nhà nước Petrograd) với hình khối hình học và khẩu hiệu cách mạng. (Câu gốc có hình.)
+> 💡 Theo đề: Constructivist – gốm Nga thập niên 1920 (Nhà máy sứ nhà nước Petrograd) với hình khối hình học và khẩu hiệu cách mạng.
 
 **187. Phong cách đồ họa nào đổi mới nhờ dùng collage kết hợp ảnh đen trắng chụp từ góc độ khác thường?**
 - A. Constructivist
@@ -1896,6 +1922,7 @@
 > 💡 Creative Salvage phá vỡ rào cản truyền thống giữa nghệ thuật, thủ công và thiết kế – cả ba.
 
 **209. Ai ra mắt tạp chí i-D năm 1980?**
+![hình câu 209](../../assets/hod/q209.jpg)
 - A. Giám đốc nghệ thuật Terry Jones
 - B. Giám đốc nghệ thuật của tạp chí The Face
 - C. Tom Dixon
@@ -2084,7 +2111,8 @@
 
 > 💡 Thời kỳ Khai sáng (Enlightenment) – thế kỷ 17–18: đề cao lý trí, khoa học, tiến bộ công nghiệp.
 
-**230. (Câu gốc kèm hình) Ghế ‘Klismos’ (do Nicolai Abraham thiết kế) dựa trên tiền lệ Hy Lạp cổ, có cấu trúc đơn giản hầu như hiện đại. Nó được thiết kế theo phong cách nào?**
+**230. Ghế ‘Klismos’ (do Nicolai Abraham thiết kế) dựa trên tiền lệ Hy Lạp cổ, có cấu trúc đơn giản hầu như hiện đại. Nó được thiết kế theo phong cách nào?**
+![hình câu 230](../../assets/hod/q230.jpg)
 - A. Baroque
 - B. Rococo
 - C. Phục hưng
@@ -2129,7 +2157,7 @@
 
 > 💡 Tầng lớp trung lưu (middle class) hưởng lợi nhiều nhất từ Cách mạng công nghiệp.
 
-**235. (Câu gốc kèm hình) Các đồ vật sản xuất và trưng bày tại Đại Triển lãm 1851 – gọi là ‘fancy goods’ – phần lớn là hàng phục cổ với trang trí đầy tham chiếu mọi phong cách lịch sử, từ Rococo, Baroque, Neoclassical đến Assyria, Eritrea, Celtic. Tên phong cách này là gì?**
+**235. (Câu gốc có hình, đề không kèm) Các đồ vật sản xuất và trưng bày tại Đại Triển lãm 1851 – gọi là ‘fancy goods’ – phần lớn là hàng phục cổ với trang trí đầy tham chiếu mọi phong cách lịch sử, từ Rococo, Baroque, Neoclassical đến Assyria, Eritrea, Celtic. Tên phong cách này là gì?**
 - A. Phong cách Mannerist
 - B. Phong cách High Victorian
 - C. Phong cách Empire
@@ -2212,7 +2240,8 @@
 
 > 💡 Johann Gottfried von Herder đặt nền tảng lý thuyết cho National Romanticism.
 
-**244. (Câu gốc kèm hình) Gian trưng bày Phần Lan do kiến trúc sư Eliel Saarinen thiết kế, ông là đại diện lớn nhất của Chủ nghĩa Lãng mạn dân tộc Phần Lan, mở đường cho phong cách kiến trúc và thiết kế gợi nhắc văn hóa Karelia cổ. Các mô-típ trên công trình này lấy cảm hứng từ đâu?**
+**244. Gian trưng bày Phần Lan do kiến trúc sư Eliel Saarinen thiết kế, ông là đại diện lớn nhất của Chủ nghĩa Lãng mạn dân tộc Phần Lan, mở đường cho phong cách kiến trúc và thiết kế gợi nhắc văn hóa Karelia cổ. Các mô-típ trên công trình này lấy cảm hứng từ đâu?**
+![hình câu 244](../../assets/hod/q244.jpg)
 - A. Phong cách Viking-revival
 - B. Mô-típ rồng
 - C. Thiên nhiên
@@ -2221,7 +2250,8 @@
 
 > 💡 Eliel Saarinen dùng mô-típ từ nghệ thuật dân gian và kiến trúc bản địa Bắc Âu (Karelia).
 
-**245. (Câu gốc kèm hình) Ghế bành Viking-revival do Lars Kinsarvik thiết kế, thể hiện quan niệm lãng mạn về quá khứ Na Uy với mô-típ rồng. Phong cách nào?**
+**245. Ghế bành Viking-revival do Lars Kinsarvik thiết kế, thể hiện quan niệm lãng mạn về quá khứ Na Uy với mô-típ rồng. Phong cách nào?**
+![hình câu 245](../../assets/hod/q245.jpg)
 - A. Cổ điển
 - B. Tân cổ điển
 - C. Hiện đại
@@ -2266,7 +2296,8 @@
 
 > 💡 Arts and Crafts Mỹ dùng cách tiếp cận ‘rough-and-ready’ – mộc mạc, thô sơ, hình khối cơ bản.
 
-**250. (Câu gốc kèm hình) Chiếc ghế bên do Harvey Ellis thiết kế cho Gustav Stickley, khoảng 1903. Đó là phong cách nào?**
+**250. Chiếc ghế bên do Harvey Ellis thiết kế cho Gustav Stickley, khoảng 1903. Đó là phong cách nào?**
+![hình câu 250](../../assets/hod/q250.jpg)
 - A. Tân cổ điển
 - B. Bauhaus
 - C. Arts and Crafts ở Anh
@@ -2275,7 +2306,8 @@
 
 > 💡 Stickley và Ellis là nhà thiết kế Arts and Crafts Mỹ (Mission/Craftsman).
 
-**251. (Câu gốc kèm hình) Chiếc ghế rất đổi mới do Arthur Heygate Mackmurdo thiết kế cho phòng ăn của hội, có lưng ghế với mô-típ bất đối xứng của thân lá cuộn. Nó được thiết kế theo phong cách nào?**
+**251. Chiếc ghế rất đổi mới do Arthur Heygate Mackmurdo thiết kế cho phòng ăn của hội, có lưng ghế với mô-típ bất đối xứng của thân lá cuộn. Nó được thiết kế theo phong cách nào?**
+![hình câu 251](../../assets/hod/q251.jpg)
 - A. Arts and Crafts ở Anh
 - B. Arts and Crafts ở Mỹ
 - C. Phong trào Aesthetic
@@ -2284,7 +2316,8 @@
 
 > 💡 Mackmurdo (Century Guild) thuộc Arts and Crafts Anh, và chiếc ghế với họa tiết lá cuộn là tiền thân của Art Nouveau.
 
-**252. (Câu gốc kèm hình) Công trình Art Nouveau thật sự đầu tiên, nội thất đột phá với mái thép – kính chiếu ánh vàng ấm vào lõi cầu thang và họa tiết hoa uốn lượn trên cầu thang, kết hợp cột kết cấu và đèn chiếu sáng. Tác giả của công trình này là ai?**
+**252. Công trình Art Nouveau thật sự đầu tiên, nội thất đột phá với mái thép – kính chiếu ánh vàng ấm vào lõi cầu thang và họa tiết hoa uốn lượn trên cầu thang, kết hợp cột kết cấu và đèn chiếu sáng. Tác giả của công trình này là ai?**
+![hình câu 252](../../assets/hod/q252.jpg)
 - A. Hector Guimard
 - B. René Lalique
 - C. Antoni Gaudí
@@ -2293,7 +2326,8 @@
 
 > 💡 Hôtel Tassel (Brussels, 1893) của Victor Horta là công trình Art Nouveau đầu tiên.
 
-**253. (Câu gốc kèm hình) Nhà thờ Sagrada Família, công trình Art Nouveau rất nổi tiếng ở Barcelona. Kiến trúc sư mượn mô-típ Gothic và Moorish rồi biến thành những hình khối chảy kỳ lạ như lâu đài cổ tích bằng cát. Tác giả là ai?**
+**253. Nhà thờ Sagrada Família, công trình Art Nouveau rất nổi tiếng ở Barcelona. Kiến trúc sư mượn mô-típ Gothic và Moorish rồi biến thành những hình khối chảy kỳ lạ như lâu đài cổ tích bằng cát. Tác giả là ai?**
+![hình câu 253](../../assets/hod/q253.jpg)
 - A. Hector Guimard
 - B. Henry van de Velde
 - C. Frank Lloyd Wright
@@ -2303,6 +2337,7 @@
 > 💡 Sagrada Família do Antoni Gaudí thiết kế – Art Nouveau Catalan (Modernisme).
 
 **254. Đó là phong cách nhìn lạc quan về tương lai thay vì hoài cổ, lấy cảm hứng chính từ hình thức quyến rũ, giàu xúc giác của thế giới tự nhiên. Nó cũng là phong cách thực sự quốc tế, áp dụng toàn diện trong mọi lĩnh vực mỹ thuật ứng dụng: thủy tinh, nội thất, chiếu sáng, trang sức, đồ họa, chữ. Đó là phong cách nào?**
+![hình câu 254](../../assets/hod/q254.jpg)
 - A. Tân cổ điển
 - B. De Stijl
 - C. Art Nouveau
@@ -2311,7 +2346,8 @@
 
 > 💡 Mô tả: lạc quan hướng tương lai, cảm hứng từ thiên nhiên, quốc tế – Art Nouveau.
 
-**255. (Câu gốc kèm hình) Casa Batlló ở Barcelona, do Antoni Gaudí thiết kế lại, 1904–06. Đó là phong cách nào?**
+**255. Casa Batlló ở Barcelona, do Antoni Gaudí thiết kế lại, 1904–06. Đó là phong cách nào?**
+![hình câu 255](../../assets/hod/q255.jpg)
 - A. Art Nouveau
 - B. Tân cổ điển
 - C. Phong cách Memphis
@@ -2577,6 +2613,7 @@
 > 💡 Trung Quốc cổ đại có cày sắt, nỏ, chong chóng và la bàn – đáp án là sắt (iron). (Câu gốc bị cắt cụt ở cuối.)
 
 **284. Những nguyên tắc bất biến nào được nghệ sĩ người Anh William Hogarth đề ra trong cuốn The Analysis of Beauty (xuất bản 1753)? (Chọn tất cả đáp án đúng)**
+![hình câu 284](../../assets/hod/q284.jpg)
 - A. sự đơn giản
 - B. sự hài hòa
 - C. thiên nhiên
@@ -2667,14 +2704,15 @@
 
 > 💡 Henry Cole – nhà cải cách thiết kế, một trong những nhà thiết kế công nghiệp đầu tiên.
 
-**295. (Câu gốc kèm hình) Thiết kế này thuộc phong cách nào?**
+**295. Thiết kế này thuộc phong cách nào?**
+![hình câu 295](../../assets/hod/q295.jpg)
 - A. Art and Craft
 - B. Nghệ thuật hiện đại
 - C. Art Nouveau
 - D. Aesthetic
 - **Đáp án: C. Art Nouveau**
 
-> 💡 Theo đề: Art Nouveau (đường cong thiên nhiên). (Câu gốc có hình, không kèm trong đề.)
+> 💡 Theo đề: Art Nouveau (đường cong thiên nhiên).
 
 **296. Trong các xã hội cổ đại, thiết kế công cụ và đồ dùng chủ yếu chịu ảnh hưởng bởi:**
 - A. Yêu cầu chức năng và sự sẵn có của nguyên liệu

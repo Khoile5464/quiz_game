@@ -25,7 +25,7 @@ const RunUI = (() => {
     X.toast = mk("div", "rtoast hidden"); X.over = mk("div", "rover hidden");
     stage.append(X.cv, X.toast, X.over);
     const tm = mk("div", "rtimer"); X.tbar = mk("div", "rtbar"); X.tnum = mk("span", "rtnum", "20"); const track = mk("div", "rtrack"); track.append(X.tbar); tm.append(track, X.tnum);
-    X.qcard = mk("div", "rq"); X.qtext = mk("p", "qtext"); X.qvi = mk("p", "qvi vi"); X.opts = mk("div", "opts"); X.qcard.append(X.qtext, X.qvi, X.opts);
+    X.qcard = mk("div", "rq"); X.qtext = mk("p", "qtext"); X.qvi = mk("p", "qvi vi"); X.qfig = mk("figure", "qfig hidden"); X.qimg = mk("img"); X.qimg.alt = "Hình minh họa của câu hỏi"; X.qfig.append(X.qimg, mk("figcaption", "", "Hình trong đề gốc · bấm để phóng to")); X.opts = mk("div", "opts"); X.qcard.append(X.qtext, X.qvi, X.qfig, X.opts);
     X.net = mk("div", "rnet hidden", "📡 Mất mạng: tạm dừng tại câu này (tối đa 30 giây)");
     X.game.append(hud, stage, tm, X.net, X.qcard);
     body.append(X.intro, X.game, X.sum); win.append(bar, body); root.replaceChildren(win);
@@ -82,7 +82,7 @@ const RunUI = (() => {
   /* ---------- câu hỏi + đếm ngược (chỉ hiển thị; server mới là bên đo giờ và chấm) ---------- */
   function present(q){
     G.q = q; G.busy = false; G.issuedAt = performance.now(); G.pausedTotal = 0; G.pauseAt = null; G.autoSent = false;
-    X.qtext.textContent = q.text; X.qvi.textContent = q.textVi || ""; X.vi.classList.toggle("hidden", !q.textVi); X.vi.classList.toggle("on", viOn);
+    X.qtext.textContent = q.text; X.qvi.textContent = q.textVi || ""; setQFig(X.qfig, X.qimg, q.img); X.vi.classList.toggle("hidden", !q.textVi); X.vi.classList.toggle("on", viOn);
     X.opts.replaceChildren(...q.options.map((o, i) => {
       const b = mk("button", "opt"); b.type = "button"; b.dataset.id = o.id;
       const t = mk("span", "ot"); t.append(mk("span", "", o.text)); if (o.vi) t.append(mk("small", "vi", o.vi));

@@ -80,7 +80,7 @@ const RunLocal = (() => {
       for (const k of keys){ r -= (W[k] || 1); if (r < 0){ key = k; break; } }
       const list = buckets[key], q = list[Math.floor(Math.random() * list.length)]; lastId = q.id;
       ensureRecent(); S.rf.recent.push(q.id); if (S.rf.recent.length > CFG_.runRecentMemory) S.rf.recent.splice(0, S.rf.recent.length - CFG_.runRecentMemory);
-      return {id: q.id, text: q.q, options: q.o.slice(), correct: q.a[0], ordered: !!q.f, ...(q.vi ? {textVi: q.vi.q, optionsVi: q.vi.o.slice()} : {})};
+      return {id: q.id, text: q.q, options: q.o.slice(), correct: q.a[0], ordered: !!q.f, ...(q.vi ? {textVi: q.vi.q, optionsVi: q.vi.o.slice()} : {}), ...(q.img ? {img: q.img} : {})};
     },
     /* giống hệt nhánh cập nhật của submit() trong session.js (khi không phải chế độ «làm lại câu sai») */
     recordAnswer(id, ok){

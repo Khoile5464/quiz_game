@@ -47,7 +47,7 @@
     function log(run, type, payload) { run.events.push({ type, payload, at: now() }); if (run.events.length > 300) run.events.splice(0, run.events.length - 300); }
 
     function questionPayload(run) {
-      const q = run.pending; return { token: q.token, index: q.index, text: q.text, ...(q.textVi ? { textVi: q.textVi } : {}), options: q.options.map((o) => ({ id: o.id, text: o.text, ...(o.vi ? { vi: o.vi } : {}) })), ordered: !!q.ordered, deadlineMs: C.questionTimeMs };
+      const q = run.pending; return { token: q.token, index: q.index, text: q.text, ...(q.textVi ? { textVi: q.textVi } : {}), ...(q.img ? { img: q.img } : {}), options: q.options.map((o) => ({ id: o.id, text: o.text, ...(o.vi ? { vi: o.vi } : {}) })), ordered: !!q.ordered, deadlineMs: C.questionTimeMs };
     }
     /* phát câu hỏi kế tiếp; hết câu (kho cạn) thì kết thúc run kiểu "complete" */
     function issueQuestion(draft, run) {
@@ -59,7 +59,7 @@
       const ids = idx.map(() => mkId("o"));
       run.askedIds.push(q.id);
       const token = mkId("q");
-      run.pending = { token, index: run.askedIds.length, qid: q.id, text: q.text, textVi: q.textVi || null, ordered: !!q.ordered,
+      run.pending = { token, index: run.askedIds.length, qid: q.id, text: q.text, textVi: q.textVi || null, img: q.img || null, ordered: !!q.ordered,
         options: idx.map((oi, pos) => ({ id: ids[pos], text: q.options[oi], ...(q.optionsVi ? { vi: q.optionsVi[oi] } : {}) })), correctId: ids[idx.indexOf(q.correct)], sentAt: now(), pausedMs: 0, pausedAt: null };
       run.tokens.push(token);
       log(run, "question", { index: run.pending.index, qid: q.id });

@@ -104,6 +104,7 @@ function renderQ(){
 
   $("qText").textContent = q.q;
   $("qVi").textContent = q.vi ? q.vi.q : ""; applyVi(q);
+  setQFig($("qFig"), $("qImg"), q.img);
   const box = $("opts"); box.replaceChildren();
   run.order.forEach((oi, pos) => {
     const b = el("button","opt"); b.dataset.oi = oi;
@@ -119,6 +120,12 @@ function renderQ(){
   $("nextBtn").disabled = multi;
 }
 
+/* hình minh họa trích từ đề gốc (q.img): hiện dưới đề, bấm để phóng to; hình lỗi/không tải được thì ẩn khung */
+function setQFig(fig, img, src){
+  fig.classList.remove("zoom"); img.onerror = () => fig.classList.add("hidden");
+  if (!src){ fig.classList.add("hidden"); img.removeAttribute("src"); return; }
+  img.src = src; fig.classList.remove("hidden"); fig.onclick = () => fig.classList.toggle("zoom");
+}
 function choose(oi){
   if (run.answered) return;
   const q = run.qs[run.i];
