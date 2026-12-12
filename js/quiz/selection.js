@@ -6,6 +6,8 @@ const SCOPES_BY = {
   "ipr": [["c1","Ch.1 · Tổng quan, điều ước & chuyển giao",[1]],["c2","Ch.2 · Bản quyền: đối tượng & thời hạn",[2]],["c3","Ch.3 · Bản quyền: vi phạm & ngoại lệ",[3]],["c4","Ch.4 · Nhãn hiệu: đăng ký & phân loại",[4]],["c5","Ch.5 · Passing off, tên miền & xâm phạm NH",[5]],["c6","Ch.6 · Kiểu dáng & sáng chế",[6]],["cr","📘 Cả phần Bản quyền · Ch.2–3",[2,3]],["tm","🏷 Cả phần Nhãn hiệu · Ch.4–5",[4,5]],["all","Cuối kỳ · Ch.1–6",null]],
   /* HOD102 (Lịch sử thiết kế): 5 chương theo dòng thời gian; không có Schedule riêng nên cuối kỳ = cả 5 chương */
   "hod": [["c1","Ch.1 · Cổ đại, Trung cổ & Phục hưng",[1]],["c2","Ch.2 · Khai sáng & Cách mạng công nghiệp",[2]],["c3","Ch.3 · Aesthetic, Arts & Crafts, Art Nouveau",[3]],["c4","Ch.4 · Bauhaus, De Stijl, Art Deco…",[4]],["c5","Ch.5 · Sau 1945: Pop, Hậu hiện đại, số",[5]],["cb","🏛 Nền tảng · Ch.1–2",[1,2]],["ck","📐 Hiện đại hóa · Ch.3–4",[3,4]],["all","Cuối kỳ · Ch.1–5",null]],
+  /* MLN131 (CNXH khoa học): 7 chương theo giáo trình */
+  "131": [["c1","Ch.1 · Nhập môn CNXH khoa học",[1]],["c2","Ch.2 · Sứ mệnh giai cấp công nhân",[2]],["c3","Ch.3 · CNXH & thời kỳ quá độ",[3]],["c4","Ch.4 · Dân chủ & nhà nước XHCN",[4]],["c5","Ch.5 · Cơ cấu giai cấp & liên minh",[5]],["c6","Ch.6 · Dân tộc & tôn giáo",[6]],["c7","Ch.7 · Gia đình",[7]],["all","Cuối kỳ · Ch.1–7",null]],
   "122": [["p25","Progress Test · Ch.2–5",[2,3,4,5]],["c1","Ch.1 · Đối tượng & phương pháp",[1]],["c2","Ch.2 · Hàng hóa, thị trường",[2]],["c3","Ch.3 · Giá trị thặng dư",[3]],["c4","Ch.4 · Cạnh tranh & độc quyền",[4]],["c5","Ch.5 · KTTT định hướng XHCN",[5]],["c6","Ch.6 · CNH, HĐH & hội nhập",[6]],["all","Cuối kỳ · Ch.1–6",null]],
 };
 /* «✚ Tự chọn»: người học tick nhiều chương một lúc; danh sách lưu theo môn, chèn trước mục «Tất cả» */
@@ -30,6 +32,7 @@ function applySubject(){
 function setSubject(k){
   if (k === subject || !SUBJECTS.some(s => s[0] === k)) return;
   if (run || (typeof RunUI !== "undefined" && RunUI.active)) return toast("Thoát bài đang làm rồi hãy đổi môn nha ✦");
+  if (k === Paid.SUBJ && !Paid.unlocked) return Paid.ask(() => setSubject(k));
   subject = k; try{localStorage.setItem("mln111_subject", k)}catch(e){}
   Q = ALLQ.filter(q => subjOf(q) === subject); SCOPES = SCOPES_BY[subject]; scope = SCOPES[0][0];
   try{const v=localStorage.getItem(SCOPE_KEY());if(SCOPES.some(s=>s[0]===v))scope=v}catch(e){}
@@ -50,9 +53,10 @@ const onsaiLeft = () => D.onsai.run && D.onsai.run.i < D.onsai.run.ids.length ? 
 function renderScope(){
   $("subjectChips").replaceChildren(...SUBJECTS.map(([k, label]) => {
     const [code, name] = label.split(" · ");
-    const b = el("button", "subj-tab" + (k === subject ? " on" : ""));
+    const locked = k === Paid.SUBJ && !Paid.unlocked;
+    const b = el("button", "subj-tab" + (k === subject ? " on" : "") + (k === Paid.SUBJ ? " paid" : ""));
     b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", k === subject);
-    b.append(el("b", "st-code", code), el("span", "st-name", name), el("small", "st-n", ALLQ.filter(q => subjOf(q) === k).length + " câu"));
+    b.append(el("b", "st-code", code), el("span", "st-name", name), el("small", "st-n", locked ? "🔒 cần mật khẩu" : ALLQ.filter(q => subjOf(q) === k).length + " câu"));
     b.onclick = () => setSubject(k);
     return b;
   }));
@@ -84,9 +88,10 @@ function renderScope(){
   $("reviewSub").textContent = rn ? `${Math.min(SESSION_SIZE, rn)} câu đã học · xu cơ bản` : "chưa có câu nào để ôn";
   const g = giaideLeft();
   $("giaideMain").textContent = g ? "📖 Giải đề tiếp" : "📖 Giải đề";
-  $("giaideSub").textContent = g ? `câu ${g.i + 1}/${g.ids.length} · ${scopeLabel(g.sc)}` : `${n} câu · ${(subject === "ipr" || subject === "hod") ? "kèm bản dịch tiếng Việt" : "kèm trích Study Guide"}`;
+  $("giaideSub").textContent = g ? `câu ${g.i + 1}/${g.ids.length} · ${scopeLabel(g.sc)}` : `${n} câu · ${(subject === "ipr" || subject === "hod") ? "kèm bản dịch tiếng Việt" : subject === Paid.SUBJ ? "kèm lời giải" : "kèm trích Study Guide"}`;
   $("giaideBtn").disabled = !g && !n;
   $("storyBtn").classList.toggle("hidden", subject !== "122");
+  $("paidLock").classList.toggle("hidden", subject !== Paid.SUBJ);
   $("hodSumBtn").classList.toggle("hidden", subject !== "hod");
   $("hodTlBtn").classList.toggle("hidden", subject !== "hod");
   $("giaideReset").classList.toggle("hidden", !g);

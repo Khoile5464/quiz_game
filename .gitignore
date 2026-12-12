@@ -8,3 +8,5 @@ mln111-progress-*.json
 .DS_Store
 Thumbs.db
 .claude/
+# MLN131 = tài liệu trả phí: nguồn chưa mã hóa và mật khẩu KHÔNG được đưa lên git
+/data/mln131/

@@ -45,6 +45,10 @@ const NEWS = [
   {id: "hod102-images", ic: "🖼", t: "HOD102: câu có hình đã hiện hình", go: "hod", goText: "Xem HOD102 ✦", li: [
     "<b>38 câu</b> của HOD102 vốn nhìn vào hình trong PDF nay đã có hình ngay dưới đề (bấm để phóng to), cả khi học thường lẫn Chạy rừng",
     "Còn 4 câu PDF gốc không có hình (đã ghi chú trong đề)"]},
+  {id: "mln131", ic: "🔒", t: "Môn MLN131 · Tài liệu trả phí", go: "131", goText: "Mở MLN131 ✦", li: [
+    "<b>464 câu</b> Chủ nghĩa xã hội khoa học chia 7 chương, mỗi câu có khung <b>💡 Vì sao đúng?</b>",
+    "Cần <b>mật khẩu</b> để mở. Máy đã mở khóa thì lần sau vào thẳng; bấm «khóa lại» nếu dùng máy chung",
+    "Tiến trình các môn cũ giữ nguyên; Giải đề và kho câu sai của MLN131 tách riêng"]},
 ];
 const newsUnseen = () => { const i = NEWS.findIndex(n => n.id === S.seenNews); return NEWS.slice(i + 1); }; // seenNews lạ hoặc rỗng → i = -1 → tất cả
 function closeNews(){ $("newsModal").classList.add("hidden"); S.seenNews = NEWS[NEWS.length - 1].id; save(); }

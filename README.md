@@ -1,6 +1,6 @@
 # Thành Quiz Game (trước là MLN111 ♡ Quiz Y2K)
 
-Web app ôn trắc nghiệm MLN111, MLN122, IPR102, HOD102 (không cần build, chạy offline).
+Web app ôn trắc nghiệm MLN111, MLN122, IPR102, HOD102 và MLN131 (tài liệu trả phí) (không cần build, chạy offline).
 
 - Học mới 30 câu chưa làm · Đền ôn tập theo mức ghi nhớ · Ngôi đền huyền thoại (100 câu, HighScore)
 - **Giải đề**: làm lần lượt toàn bộ câu trong phạm vi; tiến độ tự lưu để làm tiếp
@@ -10,6 +10,7 @@ Web app ôn trắc nghiệm MLN111, MLN122, IPR102, HOD102 (không cần build, 
 - **Bốn môn** (IPR102 mới ở v0.3.28, HOD102 mới ở v0.3.36): chip **MLN111 · Triết học** / **MLN122 · KTCT Mác-Lênin** / **IPR102 · Sở hữu trí tuệ** / **HOD102 · Lịch sử thiết kế** ở trang chủ; mỗi môn có phạm vi chương, Giải đề và kho câu sai riêng (xu, nông trại, huy hiệu dùng chung). MLN122: 525 câu chia 6 chương theo Schedule môn, đủ giải thích đáp án + Study Guide riêng (`study-guide-mln122.html`)
 - **⚖️ IPR102 · Quyền sở hữu trí tuệ**: 372 câu (đề tiếng Anh đã đối chiếu với PDF gốc) chia 6 chương theo chủ đề, kèm lộ trình học trong `data/ipr102/KE-HOACH-HOC.md`. Mỗi câu có **bản dịch tiếng Việt**: nút **🇻🇳 Dịch** hiện dưới đề và từng phương án khi đang làm; sau khi chọn luôn có khung dịch kèm ✓/✗. Cả 372 câu có lời giải «Vì sao đúng». 27 câu mà đáp án của đề có nghi vấn được gắn ⚠️. Chưa có Study Guide riêng
 - **🎨 HOD102 · Lịch sử thiết kế** (mới ở v0.3.36): 296 câu (đề tiếng Anh trích từ HOD102.pdf bằng toạ độ cột, nguồn Quizlet «HOD102 by Dan Chu Be») chia 5 chương theo dòng thời gian: Ch.1 Cổ đại, Trung cổ & Phục hưng (36) · Ch.2 Khai sáng & Cách mạng công nghiệp (56) · Ch.3 Aesthetic, Arts & Crafts, Art Nouveau (57) · Ch.4 Bauhaus, De Stijl, Constructivism, Art Deco (67) · Ch.5 Sau 1945: Good Design, Pop, Hậu hiện đại, số (80). Có bản dịch tiếng Việt (`q.vi`) và lời giải 💡 cho từng câu; 11 câu nhiều đáp án («Check two options» / «all that apply»); 8 câu có `k` (đáp án của đề nghi vấn). Câu 293 (đề không có đáp án) và 298 (PDF bị cắt cụt) không đưa vào; 27 câu gốc kèm hình minh họa (đề không có hình) được đánh dấu trong lời dịch. Có nút **🕰 Timeline HOD102** (v0.3.38) mở `hod-timeline.html`: đường thời gian 9 mốc, bấm mốc xem sự kiện, phong cách, nhân vật; bấm nhân vật xem ảnh tác phẩm (ảnh Wikipedia, cần mạng; dữ liệu `data/hod102/timeline-spec.json` → `python tools/build-hod-timeline.py` sinh `js/hod/timeline-data.js`; khi sửa JS/CSS nhớ tăng `?v=` trong hod-timeline.html). Có nút **📄 Tóm tắt HOD102** ở trang chủ (v0.3.37) mở `study-guide-hod102.html`: tóm tắt 1 trang (mốc thời gian, bảng phong cách, ai–làm gì, câu chốt). **Hình trong đề** (v0.3.40): 38 câu có `q.img` (ảnh trích từ HOD102.pdf bằng PyMuPDF, lưu `assets/hod/q<n>.jpg`, ánh xạ ở `data/hod102/images.json`); hiện dưới đề, bấm để phóng to; PDF không có hình cho câu 99, 103, 125, 145, 235 và hình câu 141 trong PDF bị nhầm (không dùng). Nguồn: `data/hod102/questions.json` + `data/hod102/vi/p*.jsonl` → `node tools/build-hod102.js` sinh `js/data/questions-hod102.js` + `data/hod102/HOD102_VI.md`.
+- **🔒 MLN131 · Tài liệu trả phí** (mới ở v0.3.41): 464 câu Chủ nghĩa xã hội khoa học (chỉ tiếng Việt, trích từ Quiz_MLN131.pdf, nguồn Quizlet «MLN131 - CHUẨN NHUNG HOÀNG») chia 7 chương, có lời giải 💡. Phải nhập mật khẩu mới mở. Vì repo công khai nên ngân hàng đề được **mã hóa** (AES-256-GCM, khóa PBKDF2) trong `js/data/mln131.enc.js`; nguồn chưa mã hóa và mật khẩu nằm ở `data/mln131/` **không đưa lên git** (nhớ tự sao lưu thư mục này). Sửa nội dung hoặc đổi mật khẩu (`data/mln131/password.txt`) → `node tools/build-mln131.js`. Người đã biết mật khẩu vẫn đọc và chép được nội dung; đổi mật khẩu không thu hồi được bản đã phát hành trong lịch sử git
 - **🏃 Chạy rừng** (Endless Run Quiz, mới ở v0.3.31): nhân vật tự chạy, mỗi chướng ngại là một câu đã học (45 giây); đúng thì né, sai/hết giờ thì ngã (khiên cứu 1 lần); hộp bí mật sau 3–5 câu đúng ra khiên / điểm ×2 / thú map **Rừng nhiệt đới** (30 thú, 3 tầng). Engine server-authoritative tách riêng (`js/run/run-server.js`, 28 unit test: `node tools/test-run-server.js`). Tài liệu, giả định, API, cân bằng: `docs/ENDLESS-RUN.md`; schema backend: `docs/run-schema.sql`
 - **🔁 Làm lại câu sai**: cuối lượt Học mới / Ôn tập / Ngôi đền, làm lại đúng những câu vừa sai; sai nữa thì xếp cuối hàng, xong khi đúng hết (không đổi thống kê, xu)
 - **Chọn nhiều chương**: chip **✚ Tự chọn nhiều chương** cho tick bất kỳ chương nào để học mới, ôn tập, giải đề; danh sách nhớ riêng từng môn
@@ -50,7 +51,7 @@ Các file JS là script thường (không dùng ES module) và dùng chung phạ
 ## Chạy / triển khai
 Mở `index.html` bằng trình duyệt. GitHub Pages: Settings → Pages → Deploy from branch → `main` / `(root)`.
 
-Phiên bản hiện tại: v0.3.40
+Phiên bản hiện tại: v0.3.41
 
 ## Quy tắc: cập nhật KHÔNG được làm mất dữ liệu người dùng
 Khách từng báo mất sạch thú nông trại sau khi cập nhật app/môn học, nên bắt buộc:

@@ -69,3 +69,9 @@ h3{margin:0 0 10px;font-size:18px}
 .pwa-hint{margin:0 0 12px;padding:10px 12px;border:3px solid var(--ink);border-radius:16px;background:var(--lemon);font-size:14px;line-height:1.5;text-align:left}
 .pwa-hint .pwa-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 [data-theme="night"] .pwa-hint{background:#2a2108;border-color:#6e5a26;color:#f7dc9c;border-radius:6px}
+/* tài liệu trả phí: hộp nhập mật khẩu */
+.paid-box{width:min(380px,100%)}
+.paid-box input{font:inherit;width:100%;box-sizing:border-box;padding:10px 12px;border:3px solid var(--ink);border-radius:12px;background:var(--white);color:var(--ink);text-align:center}
+.paid-box input:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.paid-err{min-height:20px;margin-top:6px;font-size:13px;font-weight:700;color:#c2185b}
+[data-theme="night"] .paid-err{color:var(--pink)}
