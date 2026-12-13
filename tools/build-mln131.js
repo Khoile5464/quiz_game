@@ -1,6 +1,8 @@
 /* Sinh js/data/mln131.enc.js (môn MLN131 · Tài liệu trả phí, m = "131", c = 1–7 theo chương) ở dạng MÃ HÓA từ:
    - data/mln131/questions.json: đề trích từ Quiz_MLN131.pdf (n, q, o, a = chỉ số đáp án đúng, note = «Kiểu hỏi khác»)
    - data/mln131/notes/p*.txt: mỗi dòng «n|chương|vì sao đúng|lưu ý đáp án (nếu có)»
+   - data/mln131/notes/w*.txt: «n|mục giáo trình|vì sao sai từng phương án sai (ngăn bằng ~, theo thứ tự đề)|lưu ý đáp án bổ sung»
+   - data/mln131/guide.json: Study Guide (S, TRAPS, FLASH), mã hóa chung với đề
    - data/mln131/password.txt (hoặc biến môi trường MLN131_PASSWORD): mật khẩu mở tài liệu
    CẢ THƯ MỤC data/mln131/ KHÔNG đưa lên git (xem .gitignore): repo công khai, chỉ bản mã hóa được phát hành.
    Id câu cố định m131-<n> (tiến trình người học lưu theo id): đừng đánh số lại câu đã phát hành.
@@ -19,6 +21,25 @@ for (const f of fs.readdirSync(path.join(dir, "notes")).filter(f => /^p\d+\.txt$
     notes.set(+n, {c: +c, e, k});
   }
 
+const GT = "GT Chủ nghĩa xã hội khoa học (Bộ GD&ĐT)";
+const SEC = {
+  "1.1": "Sự ra đời của chủ nghĩa xã hội khoa học", "1.2": "Các giai đoạn phát triển cơ bản", "1.3": "Đối tượng, phương pháp và ý nghĩa nghiên cứu",
+  "2.1": "Quan điểm của chủ nghĩa Mác - Lênin về giai cấp công nhân và sứ mệnh lịch sử", "2.2": "Giai cấp công nhân và việc thực hiện sứ mệnh lịch sử hiện nay", "2.3": "Sứ mệnh lịch sử của giai cấp công nhân Việt Nam",
+  "3.1": "Chủ nghĩa xã hội", "3.2": "Thời kỳ quá độ lên chủ nghĩa xã hội", "3.3": "Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+  "4.1": "Dân chủ và dân chủ xã hội chủ nghĩa", "4.2": "Nhà nước xã hội chủ nghĩa", "4.3": "Dân chủ XHCN và nhà nước pháp quyền XHCN ở Việt Nam",
+  "5.1": "Cơ cấu xã hội - giai cấp trong thời kỳ quá độ", "5.2": "Liên minh giai cấp, tầng lớp trong thời kỳ quá độ", "5.3": "Cơ cấu xã hội - giai cấp và liên minh ở Việt Nam",
+  "6.1": "Dân tộc trong thời kỳ quá độ", "6.2": "Tôn giáo trong thời kỳ quá độ", "6.3": "Quan hệ dân tộc và tôn giáo ở Việt Nam",
+  "7.1": "Khái niệm, vị trí và chức năng của gia đình", "7.2": "Cơ sở xây dựng gia đình trong thời kỳ quá độ", "7.3": "Xây dựng gia đình Việt Nam trong thời kỳ quá độ"};
+
+const whys = new Map();
+for (const f of fs.readdirSync(path.join(dir, "notes")).filter(f => /^w\d+\.txt$/.test(f)).sort())
+  for (const line of read("notes/" + f).split(/\r?\n/).filter(l => l.trim())) {
+    const [n, s, w, k] = line.split("|");
+    if (whys.has(+n)) errs.push("trùng lý do sai #" + n);
+    whys.set(+n, {s, w: (w || "").split("~"), k});
+  }
+const guide = JSON.parse(read("guide.json"));
+
 const CROSS = /tất cả|đều đúng|cả [a-e]\b|\b[a-e] (và|,) ?[a-e]\b/i;
 /* «Kiểu hỏi khác» của đề: chỉ giữ phần câu hỏi, bỏ các phương án A./B. đi kèm; ghi chú nhắc chữ cái đáp án thì bỏ (đề được xáo) */
 function variant(note) {
@@ -33,9 +54,15 @@ const rows = src.map(r => {
   if (!v) { errs.push(tag + ": thiếu lời giải"); return null; }
   if (!(v.c >= 1 && v.c <= 7)) errs.push(tag + ": chương không hợp lệ");
   if (!v.e || v.e.length < 20) errs.push(tag + ": lời giải quá ngắn");
-  const alt = variant(r.note);
+  const alt = variant(r.note), x = whys.get(r.n);
+  if (!x) { errs.push(tag + ": thiếu lý do phương án sai"); return null; }
+  if (!SEC[x.s]) errs.push(tag + ": không có mục " + x.s);
+  else if (+x.s[0] !== v.c) errs.push(`${tag}: mục ${x.s} lệch chương ${v.c}`);
+  if (x.w.length !== r.o.length - r.a.length || x.w.some(t => !t.trim())) errs.push(`${tag}: cần ${r.o.length - r.a.length} lý do sai, có ${x.w.length}`);
+  let i = 0; const w = r.o.map((_, j) => r.a.includes(j) ? "" : x.w[i++] || "");
+  const k = [v.k, x.k].filter(Boolean).join(" ");
   return {id: "m131-" + r.n, q: r.q, o: r.o, a: r.a, m: "131", c: v.c, n: r.n, ...(r.o.some(o => CROSS.test(o)) ? {f: 1} : {}),
-    e: v.e + (alt ? ` Đề còn hỏi kiểu: «${alt}»` : ""), ...(v.k ? {k: v.k} : {})};
+    e: v.e + (alt ? ` Đề còn hỏi kiểu: «${alt}»` : ""), w, s: `${GT}, Ch.${x.s[0]}, mục ${x.s} (${SEC[x.s]})`, ...(k ? {k} : {})};
 });
 for (const n of notes.keys()) if (!src.some(r => r.n === n)) errs.push(`lời giải #${n}: không có câu`);
 if (errs.length) { console.error(errs.join("\n")); process.exit(1); }
@@ -49,7 +76,7 @@ const salt = old ? Buffer.from(old[1], "base64") : crypto.randomBytes(16);
 const iter = 600000, iv = crypto.randomBytes(12);
 const key = crypto.pbkdf2Sync(password, salt, iter, 32, "sha256");
 const enc = crypto.createCipheriv("aes-256-gcm", key, iv);
-const data = Buffer.concat([enc.update(JSON.stringify(rows), "utf8"), enc.final(), enc.getAuthTag()]);
+const data = Buffer.concat([enc.update(JSON.stringify({rows, guide}), "utf8"), enc.final(), enc.getAuthTag()]);
 const b = x => x.toString("base64");
 fs.writeFileSync(outPath,
   `/* SINH TỰ ĐỘNG bởi tools/build-mln131.js — đừng sửa tay. Môn MLN131 (Tài liệu trả phí), mã hóa AES-256-GCM + PBKDF2; mở bằng js/core/paid.js */\nconst PAID_MLN131 = {count:${rows.length}, iter:${iter}, salt:"${b(salt)}", iv:"${b(iv)}", data:"${b(data)}"};\n`);

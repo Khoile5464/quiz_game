@@ -272,7 +272,7 @@ function guideEl(q){
       if (tx[0] === "!" || tx[0] === "+"){ cls += tx[0] === "!" ? " trap" : " sure"; tx = tx.slice(1); }
       const li = el("li", cls.trim()); li.append(guideText(tx)); ul.append(li);
     }
-    const a = el("a","sg-open","mở trong Study Guide ↗"); a.href = (subjOf(q) === "122" ? "study-guide-mln122.html#" : "study-guide.html#") + m.c.k; a.target = "_blank"; a.rel = "noopener";
+    const a = el("a","sg-open","mở trong Study Guide ↗"); a.href = ({"122": "study-guide-mln122.html#", "131": "study-guide-mln131.html#"}[subjOf(q)] || "study-guide.html#") + m.c.k; a.target = "_blank"; a.rel = "noopener";
     card.append(t, ul, a); box.append(card);
   });
   return box;

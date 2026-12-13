@@ -49,6 +49,9 @@ const NEWS = [
     "<b>464 câu</b> Chủ nghĩa xã hội khoa học chia 7 chương, mỗi câu có khung <b>💡 Vì sao đúng?</b>",
     "Cần <b>mật khẩu</b> để mở. Máy đã mở khóa thì lần sau vào thẳng; bấm «khóa lại» nếu dùng máy chung",
     "Tiến trình các môn cũ giữ nguyên; Giải đề và kho câu sai của MLN131 tách riêng"]},
+  {id: "mln131-guide", ic: "📚", t: "MLN131: thêm lý do sai và Study Guide", go: "131", goText: "Mở MLN131 ✦", li: [
+    "Mỗi câu có thêm <b>vì sao các phương án khác sai</b> và mục giáo trình để tra lại",
+    "<b>Study Guide</b> 7 chương: chọn môn MLN131 rồi bấm <b>📚 Study Guide MLN131</b>"]},
 ];
 const newsUnseen = () => { const i = NEWS.findIndex(n => n.id === S.seenNews); return NEWS.slice(i + 1); }; // seenNews lạ hoặc rỗng → i = -1 → tất cả
 function closeNews(){ $("newsModal").classList.add("hidden"); S.seenNews = NEWS[NEWS.length - 1].id; save(); }

@@ -74,5 +74,9 @@ const Guide = (() => {
   const g = {"111": makeGuide(GUIDE), "122": makeGuide(GUIDE122, {KTTT:"kinh tế thị trường", GTTD:"giá trị thặng dư", GTSD:"giá trị sử dụng", SXHH:"sản xuất hàng hóa",
     XKTB:"xuất khẩu tư bản", "ĐQNN":"độc quyền nhà nước", CNH:"công nghiệp hóa", "HĐH":"hiện đại hóa", CMCN:"cách mạng công nghiệp", TB:"tư bản", DN:"doanh nghiệp",
     KT:"kinh tế", VN:"Việt Nam", "SLĐ":"sức lao động", "CSVC–KT":"cơ sở vật chất kỹ thuật", "KH-CN":"khoa học công nghệ", KHCN:"khoa học công nghệ", "ĐH":"Đại hội"})};
-  return {has: q => !!g[subjOf(q)], match: q => g[subjOf(q)] ? g[subjOf(q)].match(q) : []}; // IPR102 chưa có Study Guide: hiện bản dịch thay thế
+  /* Study Guide của môn trả phí chỉ có sau khi mở khóa (Paid gọi set), dựng cùng cấu trúc với tools/build-guide.js */
+  const cardsOf = data => data.S.map(s => ({id: s.id, ic: s.ic, t: s.t, cards: s.cards.map(([t, b], j) => ({t, b, k: `${s.id}-${j}`}))}))
+    .concat({id: "traps", ic: "🪤", t: "Bẫy hay gặp & mẹo nhớ", cards: data.TRAPS.map(([t, d]) => ({t, b: [d], k: "traps"}))});
+  const set = (m, data) => { if (data) g[m] = makeGuide(cardsOf(data), {GCCN:"giai cấp công nhân", CNCS:"chủ nghĩa cộng sản", LLSX:"lực lượng sản xuất"}); else delete g[m]; };
+  return {set, has: q => !!g[subjOf(q)], match: q => g[subjOf(q)] ? g[subjOf(q)].match(q) : []}; // IPR102 chưa có Study Guide: hiện bản dịch thay thế
 })();

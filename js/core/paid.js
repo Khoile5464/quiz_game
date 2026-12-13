@@ -1,5 +1,5 @@
 /* ---------- Tài liệu trả phí (MLN131) ----------
-   Ngân hàng đề nằm ở dạng mã hóa trong js/data/mln131.enc.js; đúng mật khẩu mới giải mã được rồi đưa vào ALLQ.
+   Ngân hàng đề và Study Guide nằm ở dạng mã hóa trong js/data/mln131.enc.js; đúng mật khẩu mới giải mã được rồi đưa vào ALLQ.
    Máy đã mở khóa nhớ khóa dẫn xuất (không nhớ mật khẩu) để lần sau vào thẳng; «Khóa lại» thì quên.
    Đổi mật khẩu = build lại (tools/build-mln131.js) → khóa đã nhớ không còn mở được, người dùng phải nhập mật khẩu mới. */
 const Paid = (() => {
@@ -16,7 +16,9 @@ const Paid = (() => {
     const key = await crypto.subtle.importKey("raw", bits, "AES-GCM", false, ["decrypt"]);
     const plain = await crypto.subtle.decrypt({name: "AES-GCM", iv: bytes(PAID_MLN131.iv)}, key, bytes(PAID_MLN131.data));
     if (unlocked) return;
-    ALLQ.push(...JSON.parse(new TextDecoder().decode(plain)));
+    const data = JSON.parse(new TextDecoder().decode(plain));
+    ALLQ.push(...data.rows);
+    Guide.set(SUBJ, data.guide);
     unlocked = true;
   }
   function ask(after){
@@ -55,6 +57,7 @@ const Paid = (() => {
     if (subject === SUBJ) return; // đang làm bài dở, setSubject đã từ chối
     for (let i = ALLQ.length - 1; i >= 0; i--) if (ALLQ[i].m === SUBJ) ALLQ.splice(i, 1);
     unlocked = false;
+    Guide.set(SUBJ, null);
     try{ localStorage.removeItem(STORE); }catch(e){}
     renderHome();
   }

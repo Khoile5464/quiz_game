@@ -92,6 +92,7 @@ function renderScope(){
   $("giaideBtn").disabled = !g && !n;
   $("storyBtn").classList.toggle("hidden", subject !== "122");
   $("paidLock").classList.toggle("hidden", subject !== Paid.SUBJ);
+  $("mln131GuideBtn").classList.toggle("hidden", subject !== Paid.SUBJ);
   $("hodSumBtn").classList.toggle("hidden", subject !== "hod");
   $("hodTlBtn").classList.toggle("hidden", subject !== "hod");
   $("giaideReset").classList.toggle("hidden", !g);

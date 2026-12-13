@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MLN131 Study Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6efff;--bg2:#fffafe;--card:#ffffff;--ink:#4b2b73;--ink2:#7a5aa6;--line:#e1d3fa;
+  --pink:#ff8fd0;--lav:#c9a7ff;--sky:#9fe3ff;--mint:#a8f5cf;--lemon:#fff3a3;--peach:#ffc9a8;
+  --ok:#3ddc97;--bad:#ff5c8a;--shadow:0 5px 0 #b48ce8,0 10px 22px rgba(120,60,180,.18);
+  --hl:#fff0a8;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#150f2c;--bg2:#1d1544;--card:#241a52;--ink:#f1e8ff;--ink2:#b9a4e6;--line:#3b2d78;
+    --pink:#ff3fa4;--lav:#8f5cff;--sky:#27e6ff;--mint:#2bff9e;--lemon:#ffcf5c;--peach:#ff9f6b;
+    --shadow:0 5px 0 #5a38b8,0 10px 22px rgba(0,0,0,.4);--hl:#6b4d00;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#150f2c;--bg2:#1d1544;--card:#241a52;--ink:#f1e8ff;--ink2:#b9a4e6;--line:#3b2d78;
+  --pink:#ff3fa4;--lav:#8f5cff;--sky:#27e6ff;--mint:#2bff9e;--lemon:#ffcf5c;--peach:#ff9f6b;
+  --shadow:0 5px 0 #5a38b8,0 10px 22px rgba(0,0,0,.4);--hl:#6b4d00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo 2",system-ui,sans-serif;font-size:17px;line-height:1.55;
+  background-image:radial-gradient(var(--line) 1.2px,transparent 1.2px);background-size:22px 22px}
+.pix{font-family:"Silkscreen",monospace;letter-spacing:.5px}
+header.hero{padding:34px 16px 26px;text-align:center;background:linear-gradient(135deg,var(--pink),var(--lav) 55%,var(--sky));color:#fff;border-bottom:4px solid var(--ink);position:relative;overflow:hidden}
+header.hero h1{margin:0;font-size:clamp(28px,6vw,52px);text-shadow:3px 3px 0 var(--ink);line-height:1.1}
+header.hero p{margin:8px auto 0;max-width:640px;text-shadow:1px 1px 0 rgba(0,0,0,.35);font-weight:600}
+.stars span{position:absolute;font-size:26px;opacity:.8;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{transform:scale(1.4) rotate(20deg);opacity:.3}}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.stat{background:var(--bg2);color:var(--ink);border:3px solid var(--ink);border-radius:14px;padding:4px 14px;box-shadow:3px 3px 0 var(--ink);font-weight:800}
+.stat b{font-size:20px}
+.bar{position:sticky;top:0;z-index:20;background:var(--bg2);border-bottom:3px solid var(--ink);padding:8px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.bar input{flex:1;min-width:160px;padding:8px 14px;border-radius:999px;border:3px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;outline:none}
+.bar input:focus{box-shadow:0 0 0 3px var(--pink)}
+.btn{border:3px solid var(--ink);background:var(--lemon);color:#4b2b73;border-radius:999px;padding:6px 14px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
+.btn:active{transform:translateY(3px);box-shadow:none}
+.prog{height:10px;background:var(--line);border-radius:99px;overflow:hidden;flex-basis:100%}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--mint),var(--sky));transition:width .4s}
+.layout{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:230px 1fr;gap:22px;padding:22px 16px 60px}
+nav.toc{position:sticky;top:96px;align-self:start;max-height:calc(100vh - 120px);overflow:auto;display:flex;flex-direction:column;gap:6px}
+nav.toc a{display:flex;gap:8px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:14px;padding:5px 10px;font-weight:600;font-size:15px;box-shadow:0 3px 0 var(--ink);transition:.15s}
+nav.toc a:hover,nav.toc a.on{transform:translateX(4px);background:var(--c,var(--pink));color:#4b2b73}
+nav.toc .n{font-family:"Silkscreen",monospace;font-size:11px;opacity:.7}
+.sec{margin-bottom:34px}
+.sec-h{display:flex;align-items:center;gap:12px;padding:10px 16px;border:3px solid var(--ink);border-radius:20px;background:var(--c);color:#4b2b73;box-shadow:var(--shadow);margin-bottom:16px}
+.sec-h .ic{font-size:34px}
+.sec-h h2{margin:0;font-size:clamp(20px,3.4vw,28px);line-height:1.15}
+.sec-h small{display:block;font-weight:600;opacity:.8}
+.sec-h .heat{margin-left:auto;font-family:"Silkscreen",monospace;font-size:11px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:0;box-shadow:0 4px 0 var(--ink);overflow:hidden}
+.card>summary{list-style:none;cursor:pointer;padding:10px 14px;font-weight:800;background:linear-gradient(90deg,var(--c),transparent 130%);color:#4b2b73;display:flex;gap:8px;align-items:center}
+.card>summary::-webkit-details-marker{display:none}
+.card>summary::after{content:"▾";margin-left:auto;transition:.2s}
+.card[open]>summary::after{transform:rotate(180deg)}
+.card .body{padding:8px 14px 14px}
+.card.focus{animation:focus 1.6s ease-out 2}
+@keyframes focus{30%{box-shadow:0 0 0 6px var(--pink),0 4px 0 var(--ink)}}
+.card ul{margin:0;padding-left:0;list-style:none}
+.card li{position:relative;padding:3px 0 3px 22px}
+.card li::before{content:"✦";position:absolute;left:2px;color:var(--c);filter:saturate(1.6) brightness(.85)}
+.card li.warn::before{content:"⚠";color:var(--bad)}
+.card li.ok::before{content:"✔";color:var(--ok)}
+.card li ul{margin-top:2px}
+b{color:var(--bad)}
+:root[data-theme="dark"] b{color:var(--lemon)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) b{color:var(--lemon)}}
+mark{background:var(--hl);color:inherit;border-radius:4px;padding:0 2px}
+.tag{display:inline-block;font-size:12px;font-weight:800;background:var(--c);color:#4b2b73;border:2px solid var(--ink);border-radius:999px;padding:0 8px;margin-right:2px}
+.tbl{overflow:auto;border:3px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);background:var(--card);margin-bottom:14px}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th{background:var(--c);color:#4b2b73;text-align:left;padding:8px 12px;font-family:"Silkscreen",monospace;font-size:13px}
+td{padding:8px 12px;border-top:2px dashed var(--line);vertical-align:top}
+tr:nth-child(even) td{background:rgba(180,140,232,.08)}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center;margin:6px 0 16px}
+.node{background:var(--c);color:#4b2b73;border:3px solid var(--ink);border-radius:14px;padding:6px 14px;font-weight:800;box-shadow:0 3px 0 var(--ink);text-align:center}
+.node small{display:block;font-weight:600;font-size:12px}
+.arrow{font-size:22px;color:var(--ink2)}
+.tip{border:3px dashed var(--ink);border-radius:16px;padding:10px 14px;background:var(--bg2);margin:0 0 14px}
+.tip strong{font-family:"Silkscreen",monospace;font-size:13px;color:var(--bad)}
+.eq{font-family:"Silkscreen",monospace;font-size:14px;text-align:center;margin:0 0 14px}
+.eq span{display:inline-block;background:var(--card);border:3px solid var(--ink);border-radius:12px;padding:4px 12px;margin:3px;box-shadow:0 3px 0 var(--ink)}
+.flash{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.fc{perspective:900px;height:150px;cursor:pointer}
+.fc div{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip div{transform:rotateY(180deg)}
+.fc p{position:absolute;inset:0;margin:0;backface-visibility:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;border:3px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);font-weight:800}
+.fc .q{background:var(--sky);color:#4b2b73}
+.fc .a{background:var(--mint);color:#4b2b73;transform:rotateY(180deg)}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:14px;color:var(--ink2);font-weight:600}
+.chk input{width:18px;height:18px;accent-color:var(--ok);margin-top:3px}
+.done .card{opacity:.75}
+.hide{display:none!important}
+footer{text-align:center;padding:24px;color:var(--ink2);font-weight:600}
+#top{position:fixed;right:16px;bottom:16px;z-index:30}
+@media(max-width:860px){
+  .layout{grid-template-columns:1fr}
+  nav.toc{position:static;flex-direction:row;overflow-x:auto;max-height:none;padding-bottom:6px}
+  nav.toc a{white-space:nowrap}
+}
+@media print{.bar,nav.toc,#top{display:none}.layout{display:block}.card{break-inside:avoid}details>*{display:block}}
+.gate{max-width:420px;margin:28px auto;text-align:center}
+.gate input{width:100%;padding:10px 14px;border-radius:999px;border:3px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="pix" style="font-size:13px;opacity:.9">★ MLN131 · TÀI LIỆU TRẢ PHÍ ★</div>
+  <h1>Study Guide ôn thi</h1>
+  <p>Chủ nghĩa xã hội khoa học · 7 chương · bấm vào thẻ để mở/đóng · tick “Đã thuộc” để theo dõi tiến độ</p>
+  <div class="stats">
+    <div class="stat"><b id="nSec">0</b> chủ đề</div>
+    <div class="stat"><b id="nCard">0</b> thẻ kiến thức</div>
+    <div class="stat">Đã thuộc <b id="nDone">0</b></div>
+  </div>
+</header>
+
+<form class="tip gate hidden" id="gate">
+  <p>🔒 Nhập mật khẩu tài liệu trả phí để xem Study Guide.</p>
+  <input id="pw" type="password" autocomplete="current-password" aria-label="Mật khẩu" required>
+  <button class="btn" type="submit">Mở khóa</button>
+  <p id="err" role="alert"></p>
+</form>
+
+<div class="bar">
+  <input id="q" type="search" placeholder="🔍 Tìm nhanh: ví dụ “quá độ”, “dân chủ”, “gia đình”…" aria-label="Tìm kiếm">
+  <button class="btn" id="openAll">Mở hết</button>
+  <button class="btn" id="closeAll">Đóng hết</button>
+  <button class="btn" id="theme">🌓</button>
+  <div class="prog"><i id="pb"></i></div>
+</div>
+
+<div class="layout">
+  <nav class="toc" id="toc"></nav>
+  <main id="main"></main>
+</div>
+<footer>Tài liệu trả phí · đối chiếu theo giáo trình Chủ nghĩa xã hội khoa học ✦</footer>
+<button class="btn" id="top" onclick="scrollTo({top:0})">⬆ Lên đầu</button>
+<script src="js/data/mln131.enc.js"></script>
+<script>
+/* Dữ liệu nằm trong bản mã hóa (sửa ở data/mln131/guide.json rồi chạy tools/build-mln131.js) */
+const COLORS=['var(--pink)','var(--sky)','var(--mint)','var(--lemon)','var(--lav)','var(--peach)'];
+const $=s=>document.querySelector(s);
+const fmt=t=>t.replace(/\*\*\*(.+?)\*\*\*/g,'<i><b>$1</b></i>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
+const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+const li=t=>{let c='';if(t[0]==='!'){c=' class="warn"';t=t.slice(1)}else if(t[0]==='+'){c=' class="ok"';t=t.slice(1)}return `<li${c}>${fmt(t)}</li>`};
+function show(S,TRAPS,FLASH){
+let done=store.get('mln131-guide-done')||{};
+let html='',toc='',total=0;
+S.forEach((s,i)=>{
+  const c=COLORS[i%COLORS.length];
+  toc+=`<a href="#${s.id}" style="--c:${c}" data-id="${s.id}"><span>${s.ic}</span><span>${s.t.split('·')[0].trim()}</span></a>`;
+  let h=`<section class="sec" id="${s.id}" style="--c:${c}"><div class="sec-h"><span class="ic">${s.ic}</span><div><h2><span class="pix" style="font-size:.6em;opacity:.6">0${i+1}</span> ${s.t}</h2><small>${s.sub}</small></div><span class="heat">${s.heat}</span></div>`;
+  if(s.eq) h+=`<div class="eq">${s.eq.map(e=>`<span>${e}</span>`).join('')}</div>`;
+  if(s.flow) h+=`<div class="flow">${s.flow.map((n,k)=>(k?'<span class="arrow">➜</span>':'')+(n[0]==='⇄'?'':`<div class="node">${n[1]?n[0]+' · ':''}${n[1]||n[0]}${n[2]?`<small>${n[2]}</small>`:''}</div>`)).join('')}</div>`;
+  if(s.table) h+=`<div class="tbl"><table><thead><tr>${s.table.h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${s.table.r.map(r=>`<tr>${r.map(x=>`<td>${fmt(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  h+='<div class="grid">';
+  s.cards.forEach((cd,j)=>{
+    total++;const key=s.id+'-'+j;
+    h+=`<details class="card ${done[key]?'done':''}" open id="${key}" data-key="${key}" style="--c:${c}"><summary>${cd[0]}</summary><div class="body"><ul>${cd[1].map(li).join('')}</ul><label class="chk"><input type="checkbox" ${done[key]?'checked':''}> Đã thuộc</label></div></details>`;
+  });
+  h+='</div></section>';
+  html+=h;
+});
+/* traps */
+toc+=`<a href="#traps" style="--c:var(--bad)"><span>🪤</span><span>Bẫy hay gặp</span></a><a href="#flash" style="--c:var(--mint)"><span>🃏</span><span>Flashcard</span></a>`;
+html+=`<section class="sec" id="traps" style="--c:var(--bad)"><div class="sec-h" style="color:#fff"><span class="ic">🪤</span><div><h2>Bẫy hay gặp & mẹo nhớ</h2><small>Đọc kỹ trước khi thi</small></div></div><div class="grid">${TRAPS.map(t=>`<div class="tip"><strong>⚠ ${t[0]}</strong><br>${t[1]}</div>`).join('')}</div></section>`;
+html+=`<section class="sec" id="flash" style="--c:var(--mint)"><div class="sec-h"><span class="ic">🃏</span><div><h2>Flashcard tự kiểm tra</h2><small>Bấm để lật thẻ</small></div></div><div class="flash">${FLASH.map(f=>`<div class="fc"><div><p class="q">${f[0]}</p><p class="a">${f[1]}</p></div></div>`).join('')}</div></section>`;
+$('#main').innerHTML=html;$('#toc').innerHTML=toc;
+$('#nSec').textContent=S.length;$('#nCard').textContent=total;
+
+function upd(){
+  const n=Object.values(done).filter(Boolean).length;
+  $('#nDone').textContent=n+'/'+total;$('#pb').style.width=(n/total*100)+'%';
+}
+upd();
+document.addEventListener('change',e=>{
+  if(!e.target.matches('.chk input'))return;
+  const card=e.target.closest('.card');done[card.dataset.key]=e.target.checked;
+  card.classList.toggle('done',e.target.checked);store.set('mln131-guide-done',done);upd();
+});
+document.addEventListener('click',e=>{const f=e.target.closest('.fc');if(f)f.classList.toggle('flip')});
+$('#openAll').onclick=()=>document.querySelectorAll('details.card').forEach(d=>d.open=true);
+$('#closeAll').onclick=()=>document.querySelectorAll('details.card').forEach(d=>d.open=false);
+$('#theme').onclick=()=>{const r=document.documentElement;const dark=getComputedStyle(r).getPropertyValue('--bg').trim()==='#150f2c';r.dataset.theme=dark?'light':'dark'};
+
+/* search */
+const orig=new Map();document.querySelectorAll('.card li').forEach(l=>orig.set(l,l.innerHTML));
+$('#q').addEventListener('input',e=>{
+  const v=e.target.value.trim().toLowerCase();
+  document.querySelectorAll('.card').forEach(c=>{
+    const lis=[...c.querySelectorAll('li')];
+    lis.forEach(l=>l.innerHTML=orig.get(l));
+    if(!v){c.classList.remove('hide');return}
+    const hit=(c.querySelector('summary').textContent+' '+lis.map(l=>l.textContent).join(' ')).toLowerCase().includes(v);
+    c.classList.toggle('hide',!hit);
+    if(hit){c.open=true;const re=new RegExp('('+v.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![^<]*>)','gi');lis.forEach(l=>l.innerHTML=l.innerHTML.replace(re,'<mark>$1</mark>'))}
+  });
+  document.querySelectorAll('.sec').forEach(s=>{if(s.querySelector('.card'))s.classList.toggle('hide',!!v&&![...s.querySelectorAll('.card')].some(c=>!c.classList.contains('hide')))});
+});
+/* toc highlight */
+const links=[...document.querySelectorAll('nav.toc a')];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('.sec').forEach(s=>io.observe(s));
+/* mở từ quiz (study-guide.html#tc-0): cuộn tới thẻ và nháy sáng */
+const jump=()=>{const t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!t||!t.classList.contains('card'))return;t.open=true;t.classList.remove('focus');void t.offsetWidth;t.classList.add('focus');t.scrollIntoView({block:'center'})};
+addEventListener('hashchange',jump);setTimeout(jump,60);
+}
+
+const STORE='mln131_key', bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function open_(bits){
+  const key=await crypto.subtle.importKey('raw',bits,'AES-GCM',false,['decrypt']);
+  const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(PAID_MLN131.iv)},key,bytes(PAID_MLN131.data));
+  const g=JSON.parse(new TextDecoder().decode(plain)).guide;
+  $('#gate').classList.add('hidden');show(g.S,g.TRAPS,g.FLASH);
+}
+$('#gate').addEventListener('submit',async e=>{
+  e.preventDefault();$('#err').textContent='Đang kiểm tra…';
+  try{
+    const base=await crypto.subtle.importKey('raw',new TextEncoder().encode($('#pw').value.trim().normalize('NFC')),'PBKDF2',false,['deriveBits']);
+    const bits=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:bytes(PAID_MLN131.salt),iterations:PAID_MLN131.iter},base,256));
+    await open_(bits);
+    try{localStorage.setItem(STORE,btoa(String.fromCharCode(...bits)))}catch(x){}
+  }catch(x){$('#err').textContent='Sai mật khẩu rồi nha 🥺'}
+});
+(async()=>{
+  try{const saved=localStorage.getItem(STORE);if(saved){await open_(bytes(saved));return}}catch(e){}
+  $('#gate').classList.remove('hidden');$('#pw').focus();
+})();
+</script>
+</body>
+</html>
