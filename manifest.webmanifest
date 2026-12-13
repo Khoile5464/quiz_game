@@ -1,6 +1,6 @@
 {
-  "name": "Thành Quiz Game",
-  "short_name": "Thành Quiz",
+  "name": "QuizGame",
+  "short_name": "QuizGame",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

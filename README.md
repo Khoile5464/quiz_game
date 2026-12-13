@@ -1,4 +1,4 @@
-# Thành Quiz Game (trước là MLN111 ♡ Quiz Y2K)
+# QuizGame (trước là Thành Quiz Game, MLN111 ♡ Quiz Y2K)
 
 Web app ôn trắc nghiệm MLN111, MLN122, IPR102, HOD102 và MLN131 (tài liệu trả phí) (không cần build, chạy offline).
 
@@ -51,7 +51,7 @@ Các file JS là script thường (không dùng ES module) và dùng chung phạ
 ## Chạy / triển khai
 Mở `index.html` bằng trình duyệt. GitHub Pages: Settings → Pages → Deploy from branch → `main` / `(root)`.
 
-Phiên bản hiện tại: v0.3.42
+Phiên bản hiện tại: v0.3.43
 
 ## Quy tắc: cập nhật KHÔNG được làm mất dữ liệu người dùng
 Khách từng báo mất sạch thú nông trại sau khi cập nhật app/môn học, nên bắt buộc:
